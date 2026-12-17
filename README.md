@@ -38,4 +38,6 @@ node scripts/validate_mg_assets.mjs
 - 本地路径：`output/mcu-atlas/`（130 个文件，与原包一致）
 - 网页入口：`avengers-atlas.html`（主图谱）、`mg-asset-library.html`（MG 素材工作台）
 - 部署入口（2026-12-17 发布）：https://mcu-atlas-64666.app.workbuddy.host/?sharecode=GCB6JWHLQ6 （主图谱 `avengers-atlas.html`，已验证可访问）
+- GitHub 仓库：https://github.com/konjure233/mcu-atlas （public，main 分支，131 个文件含 Pages 入口 `index.html`）
+- GitHub Pages：https://konjure233.github.io/mcu-atlas/ （根路径 `index.html` 自动跳转到主图谱；已验证入口与 `avengers-atlas.html` 均返回 200）
 - 数据版本：`mcu-avengers-research-v0.3.json`（SSOT v0.3）
