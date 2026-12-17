@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="john-walker-legs" data-part="legs">
+    <polygon points="216,396 254,396 246,536 208,536" fill="#18181B" />
+    <polygon points="208,536 246,536 242,654 202,654" fill="#27272A" />
+    <path d="M192,654 L244,654 L246,682 L182,682 C182,668 186,658 192,654 Z" fill="#09090B" />
+    <polygon points="266,396 304,396 312,536 274,536" fill="#27272A" />
+    <polygon points="274,536 312,536 318,654 278,654" fill="#18181B" />
+    <path d="M276,654 L328,654 C334,658 338,668 338,682 L274,682 Z" fill="#09090B" />
+  </g>
+  <g id="john-walker-torso" data-part="torso">
+    <polygon points="184,184 336,184 316,398 204,398" fill="#18181B" />
+    <polygon points="208,236 312,236 302,344 218,344" fill="#B91C1C" />
+    <polygon points="230,236 290,236 284,344 236,344" fill="#F8FAFC" />
+    <polygon points="248,236 272,236 270,344 250,344" fill="#B91C1C" />
+    <rect x="204" y="346" width="112" height="20" rx="4" fill="#3F3F46" />
+  </g>
+  <g id="john-walker-left-arm" data-part="arm-l">
+    <polygon points="184,192 208,214 176,326 148,318" fill="#27272A" />
+    <polygon points="148,318 176,326 168,412 140,406" fill="#18181B" />
+    <circle cx="152" cy="348" r="64" fill="#B91C1C" />
+    <circle cx="152" cy="348" r="48" fill="#E4E4E7" />
+    <circle cx="152" cy="348" r="32" fill="#18181B" />
+    <polygon points="152,324 159,341 176,341 162,351 167,368 152,358 137,368 142,351 128,341 145,341" fill="#F8FAFC" />
+  </g>
+  <g id="john-walker-right-arm" data-part="arm-r">
+    <polygon points="336,192 312,214 344,326 372,318" fill="#18181B" />
+    <polygon points="344,326 372,318 380,406 352,412" fill="#27272A" />
+    <circle cx="368" cy="420" r="14" fill="#09090B" />
+  </g>
+  <g id="john-walker-head" data-part="head">
+    <rect x="244" y="152" width="32" height="34" rx="10" fill="#D9A78A" />
+    <ellipse cx="260" cy="116" rx="38" ry="48" fill="#18181B" />
+    <path d="M232,126 L288,126 L282,158 C274,168 246,168 238,158 Z" fill="#E8BEA2" />
+    <circle cx="245" cy="116" r="3.5" fill="#F8FAFC" />
+    <circle cx="275" cy="116" r="3.5" fill="#F8FAFC" />
+  </g>
+</svg>

@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="heimdall-cape" data-part="cape">
+    <polygon points="186,192 334,192 368,648 152,648" fill="#78350F" />
+  </g>
+  <g id="heimdall-legs" data-part="legs">
+    <polygon points="218,398 254,398 248,546 212,546" fill="#92400E" />
+    <polygon points="212,546 248,546 244,658 206,658" fill="#D97706" />
+    <path d="M196,658 L246,658 L248,682 L188,682 Z" fill="#451A03" />
+    <polygon points="266,398 302,398 308,546 272,546" fill="#92400E" />
+    <polygon points="272,546 308,546 314,658 276,658" fill="#D97706" />
+    <path d="M274,658 L324,658 L332,682 L272,682 Z" fill="#451A03" />
+  </g>
+  <g id="heimdall-torso" data-part="torso">
+    <polygon points="188,186 332,186 316,400 204,400" fill="#D97706" />
+    <polygon points="212,198 308,198 294,344 226,344" fill="#F59E0B" />
+    <rect x="206" y="346" width="108" height="20" rx="4" fill="#78350F" />
+  </g>
+  <g id="heimdall-left-arm" data-part="arm-l">
+    <polygon points="188,194 208,218 172,324 146,316" fill="#B45309" />
+    <polygon points="146,316 172,324 160,402 136,396" fill="#F59E0B" />
+    <circle cx="146" cy="410" r="13" fill="#78350F" />
+  </g>
+  <g id="heimdall-right-arm" data-part="arm-r">
+    <polygon points="332,194 312,218 348,324 374,316" fill="#B45309" />
+    <polygon points="348,324 374,316 384,396 360,402" fill="#F59E0B" />
+    <circle cx="374" cy="410" r="13" fill="#78350F" />
+    <polygon points="370,188 386,188 382,420 374,420" fill="#FDE68A" />
+    <rect x="354" y="408" width="48" height="10" rx="4" fill="#B45309" />
+  </g>
+  <g id="heimdall-head" data-part="head">
+    <rect x="244" y="156" width="32" height="34" rx="10" fill="#78350F" />
+    <path d="M224,96 C192,76 190,46 218,36 C210,56 216,74 236,84 Z" fill="#F59E0B" />
+    <path d="M296,96 C328,76 330,46 302,36 C310,56 304,74 284,84 Z" fill="#F59E0B" />
+    <path d="M222,102 C222,70 298,70 298,102 L294,148 C292,164 276,174 260,174 C244,174 228,164 226,148 Z" fill="#D97706" />
+    <rect x="234" y="114" width="52" height="22" rx="6" fill="#78350F" />
+    <circle cx="246" cy="125" r="4.5" fill="#FACC15" />
+    <circle cx="274" cy="125" r="4.5" fill="#FACC15" />
+  </g>
+</svg>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="otto-octavius-back" data-part="back">
+    <!-- Four Iconic Mechanical Tentacles locked behind torso -->
+    <path d="M224,256 C130,220 90,140 66,110" fill="none" stroke="#64748B" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="66" cy="110" r="14" fill="#DC2626"/>
+    <path d="M224,306 C120,330 84,390 56,430" fill="none" stroke="#64748B" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="56" cy="430" r="14" fill="#DC2626"/>
+    <path d="M296,256 C390,220 430,140 454,110" fill="none" stroke="#64748B" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="454" cy="110" r="14" fill="#DC2626"/>
+    <path d="M296,306 C400,330 436,390 464,430" fill="none" stroke="#64748B" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="464" cy="430" r="14" fill="#DC2626"/>
+  </g>
+  <g id="otto-octavius-legs" data-part="legs">
+    <polygon points="214,402 254,402 248,554 208,554" fill="#18181B"/>
+    <polygon points="208,554 248,554 244,658 204,658" fill="#27272A"/>
+    <path d="M192,658 L246,658 L248,682 L186,682 Z" fill="#0F172A"/>
+    <polygon points="266,402 306,402 312,554 272,554" fill="#18181B"/>
+    <polygon points="272,554 312,554 316,658 276,658" fill="#27272A"/>
+    <path d="M274,658 L328,658 L334,682 L272,682 Z" fill="#0F172A"/>
+  </g>
+  <g id="otto-octavius-torso" data-part="torso">
+    <!-- Long dark green/brown trench coat -->
+    <polygon points="184,188 336,188 346,520 174,520" fill="#3F3F46"/>
+    <polygon points="222,190 298,190 290,400 230,400" fill="#14532D"/>
+    <rect x="234" y="210" width="52" height="140" rx="6" fill="#18181B"/>
+  </g>
+  <g id="otto-octavius-left-arm" data-part="arm-l">
+    <polygon points="184,194 206,218 172,324 146,316" fill="#3F3F46"/>
+    <polygon points="146,316 172,324 162,400 136,394" fill="#27272A"/>
+    <circle cx="148" cy="408" r="13" fill="#FDBA74"/>
+  </g>
+  <g id="otto-octavius-right-arm" data-part="arm-r">
+    <polygon points="336,194 314,218 348,324 374,316" fill="#3F3F46"/>
+    <polygon points="348,324 374,316 384,394 358,400" fill="#27272A"/>
+    <circle cx="372" cy="408" r="13" fill="#FDBA74"/>
+  </g>
+  <g id="otto-octavius-head" data-part="head">
+    <rect x="244" y="156" width="32" height="34" rx="10" fill="#FDBA74"/>
+    <path d="M222,102 C222,70 298,70 298,102 L294,148 C292,164 276,174 260,174 C244,174 228,164 226,148 Z" fill="#FDBA74"/>
+    <!-- Bowl-cut brown hair + round dark sunglasses -->
+    <path d="M216,112 C216,66 304,66 304,112 L292,100 L228,100 Z" fill="#451A03"/>
+    <circle cx="244" cy="122" r="10" fill="#18181B" stroke="#94A3B8" stroke-width="2.5"/>
+    <circle cx="276" cy="122" r="10" fill="#18181B" stroke="#94A3B8" stroke-width="2.5"/>
+    <line x1="254" y1="122" x2="266" y2="122" stroke="#94A3B8" stroke-width="2.5"/>
+  </g>
+</svg>

@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="nebula-legs" data-part="legs">
+    <polygon points="222,398 254,398 248,542 214,542" fill="#7F1D1D" />
+    <polygon points="214,542 248,542 244,656 206,656" fill="#1E293B" />
+    <path d="M196,656 L246,656 L248,682 L188,682 C188,668 192,660 196,656 Z" fill="#0F172A" />
+    <polygon points="266,398 298,398 306,542 272,542" fill="#991B1B" />
+    <polygon points="272,542 306,542 314,656 276,656" fill="#0F172A" />
+    <path d="M274,656 L324,656 C328,660 332,668 332,682 L272,682 Z" fill="#0F172A" />
+  </g>
+  <g id="nebula-torso" data-part="torso">
+    <polygon points="198,188 322,188 306,398 214,398" fill="#991B1B" />
+    <polygon points="214,196 306,196 294,352 226,352" fill="#7F1D1D" />
+    <polygon points="224,224 260,256 296,224 292,240 260,270 228,240" fill="#1E293B" />
+    <rect x="212" y="346" width="96" height="18" rx="4" fill="#1E293B" />
+  </g>
+  <g id="nebula-left-arm" data-part="arm-l">
+    <polygon points="198,194 214,216 178,320 152,312" fill="#64748B" />
+    <polygon points="152,312 178,320 168,402 144,396" fill="#475569" />
+    <circle cx="154" cy="408" r="13" fill="#94A3B8" />
+  </g>
+  <g id="nebula-right-arm" data-part="arm-r">
+    <polygon points="322,194 306,216 342,320 368,312" fill="#7F1D1D" />
+    <polygon points="342,320 368,312 376,396 352,402" fill="#1E293B" />
+    <circle cx="366" cy="408" r="13" fill="#3B82F6" />
+    <line x1="368" y1="406" x2="424" y2="274" stroke="#334155" stroke-width="9" stroke-linecap="round" />
+    <line x1="404" y1="320" x2="428" y2="264" stroke="#FB923C" stroke-width="6" stroke-linecap="round" />
+  </g>
+  <g id="nebula-head" data-part="head">
+    <rect x="246" y="152" width="28" height="34" rx="10" fill="#2563EB" />
+    <ellipse cx="260" cy="114" rx="36" ry="48" fill="#3B82F6" />
+    <polygon points="224,96 254,108 250,144 226,134" fill="#6D28D9" />
+    <polygon points="262,68 294,96 286,124 262,108" fill="#94A3B8" />
+    <circle cx="245" cy="122" r="4" fill="#09090B" />
+    <circle cx="275" cy="122" r="4" fill="#09090B" />
+  </g>
+</svg>

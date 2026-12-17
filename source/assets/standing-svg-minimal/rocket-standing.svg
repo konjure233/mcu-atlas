@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="rocket-cape" data-part="cape">
+    <path d="M214,548 C134,554 114,492 146,458 C176,432 204,478 220,524 Z" fill="#78716C" />
+    <path d="M138,494 L172,516" stroke="#292524" stroke-width="12" stroke-linecap="round" />
+    <path d="M158,468 L190,492" stroke="#292524" stroke-width="12" stroke-linecap="round" />
+  </g>
+  <g id="rocket-legs" data-part="legs">
+    <polygon points="214,552 252,552 246,656 206,656" fill="#1E3A8A" />
+    <path d="M192,656 L248,656 L250,682 L182,682 C182,668 186,660 192,656 Z" fill="#57534E" />
+    <polygon points="268,552 306,552 314,656 274,656" fill="#172554" />
+    <path d="M272,656 L328,656 C334,660 338,668 338,682 L270,682 Z" fill="#57534E" />
+  </g>
+  <g id="rocket-torso" data-part="torso">
+    <polygon points="192,386 328,386 312,556 208,556" fill="#1E3A8A" />
+    <polygon points="208,396 312,396 300,518 220,518" fill="#B91C1C" />
+    <rect x="208" y="512" width="104" height="18" rx="4" fill="#334155" />
+  </g>
+  <g id="rocket-left-arm" data-part="arm-l">
+    <polygon points="192,394 214,414 176,474 152,462" fill="#1E3A8A" />
+    <circle cx="160" cy="472" r="14" fill="#57534E" />
+  </g>
+  <g id="rocket-right-arm" data-part="arm-r">
+    <polygon points="328,394 306,414 344,474 368,462" fill="#172554" />
+    <circle cx="360" cy="472" r="14" fill="#57534E" />
+    <rect x="284" y="424" width="154" height="44" rx="8" fill="#475569" />
+    <rect x="424" y="432" width="38" height="28" rx="4" fill="#94A3B8" />
+    <circle cx="464" cy="446" r="10" fill="#38BDF8" />
+  </g>
+  <g id="rocket-head" data-part="head">
+    <polygon points="212,286 206,246 242,272" fill="#57534E" />
+    <polygon points="308,286 314,246 278,272" fill="#57534E" />
+    <ellipse cx="260" cy="322" rx="48" ry="44" fill="#78716C" />
+    <ellipse cx="238" cy="318" rx="18" ry="13" fill="#1C1917" />
+    <ellipse cx="282" cy="318" rx="18" ry="13" fill="#1C1917" />
+    <circle cx="240" cy="318" r="4" fill="#F8FAFC" />
+    <circle cx="280" cy="318" r="4" fill="#F8FAFC" />
+    <polygon points="246,338 274,338 260,354" fill="#E7E5E4" />
+    <circle cx="260" cy="340" r="6" fill="#09090B" />
+  </g>
+</svg>

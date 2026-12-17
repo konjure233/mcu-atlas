@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="rogue-marie-legs" data-part="legs">
+    <polygon points="220,400 254,400 248,554 214,554" fill="#15803D"/>
+    <polygon points="214,554 248,554 244,658 208,658" fill="#166534"/>
+    <path d="M196,658 L246,658 L248,682 L190,682 Z" fill="#78350F"/>
+    <polygon points="266,400 300,400 306,554 272,554" fill="#15803D"/>
+    <polygon points="272,554 306,554 312,658 276,658" fill="#166534"/>
+    <path d="M274,658 L324,658 L330,682 L272,682 Z" fill="#78350F"/>
+  </g>
+  <g id="rogue-marie-torso" data-part="torso">
+    <polygon points="194,192 326,192 308,402 212,402" fill="#FACC15"/>
+    <!-- Iconic brown leather bomber jacket lapels -->
+    <polygon points="194,192 232,192 224,352 204,352" fill="#92400E"/>
+    <polygon points="326,192 288,192 296,352 316,352" fill="#92400E"/>
+    <polygon points="236,246 284,246 274,344 246,344" fill="#15803D"/>
+    <rect x="210" y="348" width="100" height="18" rx="4" fill="#18181B"/>
+    <circle cx="260" cy="357" r="9" fill="#EF4444"/>
+  </g>
+  <g id="rogue-marie-left-arm" data-part="arm-l">
+    <polygon points="194,196 212,218 176,324 150,316" fill="#92400E"/>
+    <polygon points="150,316 176,324 164,400 140,394" fill="#15803D"/>
+    <!-- Protective yellow glove -->
+    <circle cx="150" cy="408" r="13" fill="#FACC15"/>
+  </g>
+  <g id="rogue-marie-right-arm" data-part="arm-r">
+    <polygon points="326,196 308,218 344,324 370,316" fill="#92400E"/>
+    <polygon points="344,324 370,316 380,394 356,400" fill="#15803D"/>
+    <circle cx="370" cy="408" r="13" fill="#FACC15"/>
+  </g>
+  <g id="rogue-marie-head" data-part="head">
+    <path d="M210,108 C208,64 312,64 310,108 L322,194 L198,194 Z" fill="#5C2D16"/>
+    <rect x="246" y="156" width="28" height="34" rx="10" fill="#FDBA74"/>
+    <path d="M226,104 C226,74 294,74 294,104 L290,148 C288,164 274,174 260,174 C246,174 232,164 230,148 Z" fill="#FDBA74"/>
+    <!-- Signature white hair streak -->
+    <path d="M224,100 C236,72 254,70 264,84 L242,146 L222,138 Z" fill="#F8FAFC"/>
+    <circle cx="246" cy="122" r="4" fill="#18181B"/>
+    <circle cx="274" cy="122" r="4" fill="#18181B"/>
+  </g>
+</svg>

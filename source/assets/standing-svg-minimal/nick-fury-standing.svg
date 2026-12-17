@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+<g id="nick-fury-cape" data-part="cape">
+    <!-- Long black leather trench coat -->
+    <polygon points="172,188 348,188 374,606 146,606" fill="#18181B"/>
+    <polygon points="172,188 232,188 214,606 146,606" fill="#27272A"/>
+    <polygon points="288,188 348,188 374,606 306,606" fill="#09090B"/>
+  </g>
+  <g id="nick-fury-legs" data-part="legs">
+    <polygon points="216,406 254,406 248,654 206,654" fill="#27272A"/>
+    <path d="M196,654 L248,654 L250,682 L184,682 C184,668 190,658 196,654 Z" fill="#09090B"/>
+    <polygon points="266,406 304,406 314,654 272,654" fill="#18181B"/>
+    <path d="M272,654 L324,654 C330,658 336,668 336,682 L270,682 Z" fill="#09090B"/>
+  </g>
+  <g id="nick-fury-torso" data-part="torso">
+    <polygon points="198,184 322,184 306,408 214,408" fill="#27272A"/>
+    <!-- Coat lapels -->
+    <polygon points="196,184 242,184 230,308 188,284" fill="#18181B"/>
+    <polygon points="324,184 278,184 290,308 332,284" fill="#18181B"/>
+    <!-- Tactical turtleneck & harness -->
+    <rect x="234" y="176" width="52" height="176" fill="#3F3F46"/>
+    <polygon points="222,226 298,226 294,244 226,244" fill="#18181B"/>
+    <rect x="212" y="346" width="96" height="18" rx="4" fill="#09090B"/>
+    <rect x="250" y="344" width="20" height="22" rx="3" fill="#71717A"/>
+  </g>
+  <g id="nick-fury-left-arm" data-part="arm-l">
+    <polygon points="184,192 206,214 176,348 148,342" fill="#27272A"/>
+    <polygon points="148,342 176,348 170,418 144,414" fill="#18181B"/>
+    <circle cx="156" cy="426" r="14" fill="#7C4A2D"/>
+  </g>
+  <g id="nick-fury-right-arm" data-part="arm-r">
+    <polygon points="336,192 314,214 344,348 372,342" fill="#18181B"/>
+    <polygon points="344,348 372,342 376,414 350,418" fill="#09090B"/>
+    <circle cx="364" cy="426" r="14" fill="#7C4A2D"/>
+  </g>
+  <g id="nick-fury-head" data-part="head">
+    <rect x="242" y="152" width="36" height="34" rx="10" fill="#6B3D24"/>
+    <ellipse cx="260" cy="116" rx="40" ry="52" fill="#7C4A2D"/>
+    <!-- Goatee -->
+    <path d="M242,146 C246,164 274,164 278,146 L274,154 C266,162 254,162 246,154 Z" fill="#18181B"/>
+    <rect x="246" y="142" width="28" height="5" rx="2" fill="#18181B"/>
+    <!-- Iconic Eyepatch over left eye -->
+    <line x1="220" y1="104" x2="298" y2="124" stroke="#09090B" stroke-width="6"/>
+    <ellipse cx="243" cy="116" rx="14" ry="11" fill="#09090B"/>
+    <!-- Right eye -->
+    <rect x="268" y="106" width="16" height="4" rx="2" fill="#18181B"/>
+    <circle cx="276" cy="118" r="4" fill="#09090B"/>
+  </g>
+</svg>

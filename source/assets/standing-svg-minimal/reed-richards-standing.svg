@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+<g id="reed-richards-legs" data-part="legs">
+    <polygon points="218,396 254,396 246,540 210,540" fill="#0284C7"/>
+    <polygon points="210,540 246,540 242,654 204,654" fill="#0369A1"/>
+    <path d="M194,654 L244,654 L246,682 L184,682 C184,668 188,658 194,654 Z" fill="#F8FAFC"/>
+    <polygon points="266,396 302,396 310,540 274,540" fill="#0369A1"/>
+    <polygon points="274,540 310,540 316,654 278,654" fill="#0284C7"/>
+    <path d="M276,654 L326,654 C332,658 336,668 336,682 L274,682 Z" fill="#F8FAFC"/>
+  </g>
+  <g id="reed-richards-torso" data-part="torso">
+    <polygon points="188,184 332,184 312,398 208,398" fill="#0284C7"/>
+    <!-- Retro-futuristic white collar & shoulder yoke -->
+    <polygon points="188,184 332,184 322,226 198,226" fill="#F8FAFC"/>
+    <!-- Fantastic Four circle emblem -->
+    <circle cx="260" cy="264" r="24" fill="#F8FAFC"/>
+    <circle cx="260" cy="264" r="19" fill="#0284C7"/>
+    <polygon points="256,250 266,250 266,278 260,278 260,268 248,268 248,263" fill="#F8FAFC"/>
+    <rect x="208" y="348" width="104" height="18" rx="4" fill="#F8FAFC"/>
+  </g>
+  <g id="reed-richards-left-arm" data-part="arm-l">
+    <polygon points="188,192 208,214 176,326 148,318" fill="#0284C7"/>
+    <polygon points="148,318 176,326 168,412 140,406" fill="#F8FAFC"/>
+    <circle cx="152" cy="420" r="14" fill="#E8BEA2"/>
+  </g>
+  <g id="reed-richards-right-arm" data-part="arm-r">
+    <!-- Elastic stretching right arm! -->
+    <path d="M326,204 C378,222 414,274 456,244" fill="none" stroke="#0284C7" stroke-width="26" stroke-linecap="round"/>
+    <path d="M432,258 C448,252 464,240 478,226" fill="none" stroke="#F8FAFC" stroke-width="24" stroke-linecap="round"/>
+    <circle cx="484" cy="220" r="15" fill="#E8BEA2"/>
+  </g>
+  <g id="reed-richards-head" data-part="head">
+    <rect x="246" y="152" width="28" height="34" rx="10" fill="#D9A78A"/>
+    <path d="M224,98 C224,68 296,68 296,98 L292,144 C290,162 276,172 260,172 C244,172 230,162 228,144 Z" fill="#E8BEA2"/>
+    <!-- Dark hair with classic silver temples -->
+    <path d="M220,100 C220,62 252,52 276,56 C298,60 302,80 298,100 L290,84 C274,74 246,74 230,86 Z" fill="#3F2A1A"/>
+    <rect x="220" y="96" width="8" height="22" rx="3" fill="#E2E8F0"/>
+    <rect x="292" y="96" width="8" height="22" rx="3" fill="#E2E8F0"/>
+    <!-- Mustache & beard -->
+    <path d="M242,144 Q260,138 278,144 L274,154 Q260,162 246,154 Z" fill="#3F2A1A"/>
+    <circle cx="245" cy="120" r="3.5" fill="#18181B"/>
+    <circle cx="275" cy="120" r="3.5" fill="#18181B"/>
+  </g>
+</svg>

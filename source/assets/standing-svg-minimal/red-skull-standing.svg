@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="red-skull-cape" data-part="cape">
+    <polygon points="184,196 336,196 364,634 156,634" fill="#18181B" />
+  </g>
+  <g id="red-skull-legs" data-part="legs">
+    <polygon points="218,398 254,398 248,546 212,546" fill="#09090B" />
+    <polygon points="212,546 248,546 244,658 206,658" fill="#18181B" />
+    <path d="M196,658 L246,658 L248,682 L188,682 Z" fill="#09090B" />
+    <polygon points="266,398 302,398 308,546 272,546" fill="#09090B" />
+    <polygon points="272,546 308,546 314,658 276,658" fill="#18181B" />
+    <path d="M274,658 L324,658 L332,682 L272,682 Z" fill="#09090B" />
+  </g>
+  <g id="red-skull-torso" data-part="torso">
+    <polygon points="190,188 330,188 314,400 206,400" fill="#18181B" />
+    <polygon points="212,202 260,290 308,202 296,202 260,264 224,202" fill="#3F3F46" />
+    <rect x="206" y="348" width="108" height="18" rx="4" fill="#991B1B" />
+    <rect x="250" y="346" width="20" height="22" rx="3" fill="#CBD5E1" />
+  </g>
+  <g id="red-skull-left-arm" data-part="arm-l">
+    <polygon points="190,194 210,216 174,320 148,312" fill="#18181B" />
+    <polygon points="148,312 174,320 162,400 138,394" fill="#09090B" />
+    <circle cx="148" cy="408" r="12" fill="#27272A" />
+  </g>
+  <g id="red-skull-right-arm" data-part="arm-r">
+    <polygon points="330,194 310,216 346,320 372,312" fill="#18181B" />
+    <polygon points="346,320 372,312 382,394 358,400" fill="#09090B" />
+    <circle cx="372" cy="408" r="12" fill="#27272A" />
+    <rect x="356" y="352" width="32" height="32" rx="4" fill="#38BDF8" />
+    <rect x="362" y="358" width="20" height="20" rx="2" fill="#E0F2FE" />
+  </g>
+  <g id="red-skull-head" data-part="head">
+    <rect x="246" y="156" width="28" height="34" rx="10" fill="#991B1B" />
+    <path d="M224,102 C224,70 296,70 296,102 L292,146 C288,162 276,172 260,172 C244,172 232,162 228,146 Z" fill="#DC2626" />
+    <ellipse cx="244" cy="120" rx="8" ry="6" fill="#18181B" />
+    <ellipse cx="276" cy="120" rx="8" ry="6" fill="#18181B" />
+    <polygon points="260,128 255,140 265,140" fill="#450A0A" />
+    <rect x="246" y="150" width="28" height="5" rx="2" fill="#7F1D1D" />
+  </g>
+</svg>

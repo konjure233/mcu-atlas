@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="alexei-shostakov-legs" data-part="legs">
+    <polygon points="208,402 252,402 244,542 198,542" fill="#991B1B" />
+    <polygon points="198,542 244,542 240,654 192,654" fill="#7F1D1D" />
+    <path d="M182,654 L242,654 L244,682 L172,682 C172,668 176,658 182,654 Z" fill="#18181B" />
+    <polygon points="268,402 312,402 322,542 276,542" fill="#B91C1C" />
+    <polygon points="276,542 322,542 328,654 280,654" fill="#7F1D1D" />
+    <path d="M278,654 L338,654 C344,658 348,668 348,682 L276,682 Z" fill="#18181B" />
+  </g>
+  <g id="alexei-shostakov-torso" data-part="torso">
+    <polygon points="164,178 356,178 332,406 188,406" fill="#B91C1C" />
+    <polygon points="164,178 260,178 260,406 188,406" fill="#991B1B" />
+    <rect x="190" y="294" width="140" height="22" fill="#F8FAFC" />
+    <polygon points="260,210 269,234 294,234 274,248 281,272 260,258 239,272 246,248 226,234 251,234" fill="#F8FAFC" />
+    <rect x="190" y="352" width="140" height="22" rx="4" fill="#18181B" />
+  </g>
+  <g id="alexei-shostakov-left-arm" data-part="arm-l">
+    <polygon points="164,186 196,216 158,332 122,320" fill="#991B1B" />
+    <polygon points="122,320 158,332 150,416 116,408" fill="#F8FAFC" />
+    <circle cx="144" cy="354" r="62" fill="#DC2626" />
+    <circle cx="144" cy="354" r="44" fill="#F8FAFC" />
+    <circle cx="144" cy="354" r="28" fill="#B91C1C" />
+    <polygon points="144,334 150,348 164,348 152,356 156,370 144,362 132,370 136,356 124,348 138,348" fill="#F8FAFC" />
+  </g>
+  <g id="alexei-shostakov-right-arm" data-part="arm-r">
+    <polygon points="356,186 324,216 362,332 398,320" fill="#B91C1C" />
+    <polygon points="362,332 398,320 404,408 370,416" fill="#F8FAFC" />
+    <circle cx="388" cy="424" r="15" fill="#7F1D1D" />
+  </g>
+  <g id="alexei-shostakov-head" data-part="head">
+    <rect x="240" y="150" width="40" height="34" rx="10" fill="#D9A78A" />
+    <ellipse cx="260" cy="114" rx="40" ry="48" fill="#B91C1C" />
+    <path d="M228,124 L292,124 L286,162 C276,174 244,174 234,162 Z" fill="#E8BEA2" />
+    <path d="M228,136 C236,174 284,174 292,136 L282,164 C270,176 250,176 238,164 Z" fill="#573B26" />
+    <circle cx="245" cy="116" r="3.5" fill="#F8FAFC" />
+    <circle cx="275" cy="116" r="3.5" fill="#F8FAFC" />
+  </g>
+</svg>

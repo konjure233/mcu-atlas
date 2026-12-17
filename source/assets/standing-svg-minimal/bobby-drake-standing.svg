@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="bobby-drake-fx" data-part="prop">
+    <!-- Frosted ice mist under boots -->
+    <ellipse cx="260" cy="682" rx="124" ry="16" fill="#BAE6FD" fill-opacity="0.45"/>
+  </g>
+  <g id="bobby-drake-legs" data-part="legs">
+    <polygon points="218,400 254,400 248,552 212,552" fill="#7DD3FC"/>
+    <polygon points="212,552 248,552 244,658 206,658" fill="#38BDF8"/>
+    <path d="M194,658 L246,658 L248,682 L188,682 Z" fill="#E0F2FE"/>
+    <polygon points="266,400 302,400 308,552 272,552" fill="#7DD3FC"/>
+    <polygon points="272,552 308,552 314,658 276,658" fill="#38BDF8"/>
+    <path d="M274,658 L326,658 L332,682 L272,682 Z" fill="#E0F2FE"/>
+  </g>
+  <g id="bobby-drake-torso" data-part="torso">
+    <polygon points="190,190 330,190 310,402 210,402" fill="#BAE6FD"/>
+    <!-- Crystalline ice facets -->
+    <polygon points="260,194 316,250 260,322 204,250" fill="#E0F2FE" opacity="0.8"/>
+    <polygon points="212,350 308,350 304,372 216,372" fill="#0284C7"/>
+    <circle cx="260" cy="361" r="8" fill="#F8FAFC"/>
+  </g>
+  <g id="bobby-drake-left-arm" data-part="arm-l">
+    <polygon points="190,194 210,218 174,324 146,316" fill="#7DD3FC"/>
+    <polygon points="146,316 174,324 162,402 136,396" fill="#BAE6FD"/>
+    <circle cx="148" cy="408" r="13" fill="#E0F2FE"/>
+    <polygon points="140,418 106,472 134,458" fill="#E0F2FE" opacity="0.85"/>
+  </g>
+  <g id="bobby-drake-right-arm" data-part="arm-r">
+    <polygon points="330,194 310,218 346,324 374,316" fill="#7DD3FC"/>
+    <polygon points="346,324 374,316 384,396 358,402" fill="#BAE6FD"/>
+    <circle cx="372" cy="408" r="13" fill="#E0F2FE"/>
+    <polygon points="380,418 414,472 386,458" fill="#E0F2FE" opacity="0.85"/>
+  </g>
+  <g id="bobby-drake-head" data-part="head">
+    <rect x="246" y="156" width="28" height="34" rx="10" fill="#7DD3FC"/>
+    <path d="M224,102 C224,72 296,72 296,102 L292,148 C290,164 276,174 260,174 C244,174 230,164 228,148 Z" fill="#E0F2FE"/>
+    <!-- Spiky frost hair -->
+    <polygon points="226,96 240,62 256,82 272,58 286,84 296,96" fill="#7DD3FC"/>
+    <polygon points="236,118 254,122 238,126" fill="#0369A1"/>
+    <polygon points="284,118 266,122 282,126" fill="#0369A1"/>
+  </g>
+</svg>

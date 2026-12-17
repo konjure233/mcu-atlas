@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="high-evolutionary-legs" data-part="legs">
+    <polygon points="216,400 254,400 248,554 210,554" fill="#581C87"/>
+    <polygon points="210,554 248,554 244,658 206,658" fill="#3B0764"/>
+    <path d="M194,658 L246,658 L248,682 L188,682 Z" fill="#1E1B4B"/>
+    <polygon points="266,400 304,400 310,554 272,554" fill="#581C87"/>
+    <polygon points="272,554 310,554 316,658 276,658" fill="#3B0764"/>
+    <path d="M274,658 L326,658 L332,682 L272,682 Z" fill="#1E1B4B"/>
+  </g>
+  <g id="high-evolutionary-torso" data-part="torso">
+    <!-- Plum cybernetic armor with metallic collar -->
+    <polygon points="188,188 332,188 312,402 208,402" fill="#6B21A8"/>
+    <polygon points="204,188 316,188 296,238 224,238" fill="#94A3B8"/>
+    <rect x="242" y="246" width="36" height="96" rx="8" fill="#3B0764"/>
+    <circle cx="260" cy="276" r="10" fill="#C084FC"/>
+  </g>
+  <g id="high-evolutionary-left-arm" data-part="arm-l">
+    <polygon points="188,192 208,216 172,324 144,316" fill="#6B21A8"/>
+    <polygon points="144,316 172,324 160,400 134,394" fill="#94A3B8"/>
+    <circle cx="146" cy="408" r="13" fill="#581C87"/>
+    <circle cx="146" cy="408" r="22" fill="#C084FC" fill-opacity="0.34"/>
+  </g>
+  <g id="high-evolutionary-right-arm" data-part="arm-r">
+    <polygon points="332,192 312,216 348,324 376,316" fill="#6B21A8"/>
+    <polygon points="348,324 376,316 386,394 360,400" fill="#94A3B8"/>
+    <circle cx="374" cy="408" r="13" fill="#581C87"/>
+    <circle cx="374" cy="408" r="22" fill="#C084FC" fill-opacity="0.34"/>
+  </g>
+  <g id="high-evolutionary-head" data-part="head">
+    <rect x="246" y="156" width="28" height="34" rx="10" fill="#94A3B8"/>
+    <path d="M222,102 C222,70 298,70 298,102 L294,148 C292,164 276,174 260,174 C244,174 228,164 226,148 Z" fill="#92400E"/>
+    <!-- Metallic cybernetic side-clamps -->
+    <rect x="218" y="96" width="12" height="52" rx="4" fill="#CBD5E1"/>
+    <rect x="290" y="96" width="12" height="52" rx="4" fill="#CBD5E1"/>
+    <circle cx="246" cy="122" r="4" fill="#18181B"/>
+    <circle cx="274" cy="122" r="4" fill="#18181B"/>
+  </g>
+</svg>

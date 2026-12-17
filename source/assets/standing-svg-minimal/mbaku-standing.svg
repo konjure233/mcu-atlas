@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="mbaku-legs" data-part="legs">
+    <polygon points="208,404 252,404 244,544 198,544" fill="#451A03" />
+    <polygon points="198,544 244,544 240,654 192,654" fill="#78350F" />
+    <path d="M182,654 L242,654 L244,682 L172,682 C172,668 176,658 182,654 Z" fill="#292524" />
+    <polygon points="268,404 312,404 322,544 276,544" fill="#78350F" />
+    <polygon points="276,544 322,544 328,654 280,654" fill="#451A03" />
+    <path d="M278,654 L338,654 C344,658 348,668 348,682 L276,682 Z" fill="#292524" />
+  </g>
+  <g id="mbaku-torso" data-part="torso">
+    <polygon points="164,176 356,176 326,408 194,408" fill="#78350F" />
+    <polygon points="154,174 366,174 344,232 176,232" fill="#D6D3D1" />
+    <polygon points="204,236 316,236 302,354 218,354" fill="#92400E" />
+    <rect x="196" y="350" width="128" height="22" rx="4" fill="#D97706" />
+  </g>
+  <g id="mbaku-left-arm" data-part="arm-l">
+    <polygon points="164,186 196,216 156,332 118,320" fill="#6B3D24" />
+    <polygon points="118,320 156,332 146,418 110,408" fill="#78350F" />
+    <circle cx="126" cy="426" r="16" fill="#6B3D24" />
+  </g>
+  <g id="mbaku-right-arm" data-part="arm-r">
+    <polygon points="356,186 324,216 364,332 402,320" fill="#6B3D24" />
+    <polygon points="364,332 402,320 410,408 374,418" fill="#78350F" />
+    <circle cx="394" cy="426" r="16" fill="#6B3D24" />
+    <line x1="404" y1="158" x2="386" y2="668" stroke="#92400E" stroke-width="14" stroke-linecap="round" />
+    <circle cx="404" cy="154" r="18" fill="#78350F" />
+  </g>
+  <g id="mbaku-head" data-part="head">
+    <rect x="240" y="150" width="40" height="34" rx="10" fill="#5C331D" />
+    <ellipse cx="260" cy="114" rx="40" ry="48" fill="#6B3D24" />
+    <path d="M226,136 C234,168 286,168 294,136 L284,158 C272,170 248,170 236,158 Z" fill="#18181B" />
+    <circle cx="245" cy="118" r="3.5" fill="#09090B" />
+    <circle cx="275" cy="118" r="3.5" fill="#09090B" />
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="mysterio-cape" data-part="cape">
+    <polygon points="184,194 336,194 374,648 146,648" fill="#7F1D1D" />
+  </g>
+  <g id="mysterio-legs" data-part="legs">
+    <polygon points="220,398 254,398 248,546 214,546" fill="#065F46" />
+    <polygon points="214,546 248,546 244,658 206,658" fill="#D97706" />
+    <path d="M196,658 L246,658 L248,682 L188,682 Z" fill="#78350F" />
+    <polygon points="266,398 300,398 306,546 272,546" fill="#065F46" />
+    <polygon points="272,546 306,546 314,658 276,658" fill="#D97706" />
+    <path d="M274,658 L324,658 L332,682 L272,682 Z" fill="#78350F" />
+  </g>
+  <g id="mysterio-torso" data-part="torso">
+    <polygon points="192,188 328,188 312,400 208,400" fill="#047857" />
+    <polygon points="208,196 312,196 296,318 224,318" fill="#D97706" />
+    <polygon points="260,218 286,258 260,298 234,258" fill="#10B981" />
+    <rect x="208" y="348" width="104" height="18" rx="4" fill="#92400E" />
+  </g>
+  <g id="mysterio-left-arm" data-part="arm-l">
+    <polygon points="192,194 212,216 176,320 150,312" fill="#047857" />
+    <polygon points="150,312 176,320 164,400 140,394" fill="#D97706" />
+    <circle cx="150" cy="408" r="13" fill="#34D399" />
+    <polygon points="148,370 176,422 120,422" fill="none" stroke="#34D399" stroke-width="4" />
+  </g>
+  <g id="mysterio-right-arm" data-part="arm-r">
+    <polygon points="328,194 308,216 344,320 370,312" fill="#047857" />
+    <polygon points="344,320 370,312 380,394 356,400" fill="#D97706" />
+    <circle cx="370" cy="408" r="13" fill="#34D399" />
+    <polygon points="372,370 400,422 344,422" fill="none" stroke="#34D399" stroke-width="4" />
+  </g>
+  <g id="mysterio-head" data-part="head">
+    <rect x="234" y="168" width="52" height="22" rx="6" fill="#D97706" />
+    <circle cx="260" cy="120" r="52" fill="#CBD5E1" />
+    <circle cx="260" cy="120" r="46" fill="#E2E8F0" />
+    <path d="M230,104 C240,86 274,84 288,100 C272,96 244,98 230,104 Z" fill="#FFFFFF" opacity="0.8" />
+    <ellipse cx="260" cy="134" rx="28" ry="14" fill="#94A3B8" opacity="0.35" />
+  </g>
+</svg>

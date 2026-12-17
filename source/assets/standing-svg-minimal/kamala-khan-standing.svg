@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="kamala-khan-legs" data-part="legs">
+    <polygon points="224,400 254,400 248,546 216,546" fill="#1D4ED8" />
+    <polygon points="216,546 248,546 244,658 210,658" fill="#1E3A8A" />
+    <path d="M198,658 L246,658 L248,682 L190,682 Z" fill="#DC2626" />
+    <polygon points="266,400 296,400 304,546 272,546" fill="#1D4ED8" />
+    <polygon points="272,546 304,546 310,658 276,658" fill="#1E3A8A" />
+    <path d="M274,658 L322,658 L330,682 L272,682 Z" fill="#DC2626" />
+  </g>
+  <g id="kamala-khan-torso" data-part="torso">
+    <polygon points="198,190 322,190 308,402 212,402" fill="#1D4ED8" />
+    <polygon points="214,196 306,196 294,344 226,344" fill="#DC2626" />
+    <polygon points="268,208 238,264 260,264 248,324 284,254 262,254" fill="#FACC15" />
+    <rect x="212" y="346" width="96" height="16" rx="4" fill="#B91C1C" />
+  </g>
+  <g id="kamala-khan-left-arm" data-part="arm-l">
+    <polygon points="198,196 214,218 176,320 150,312" fill="#1D4ED8" />
+    <polygon points="150,312 176,320 164,400 140,394" fill="#1E3A8A" />
+    <circle cx="150" cy="408" r="12" fill="#D97706" />
+  </g>
+  <g id="kamala-khan-right-arm" data-part="arm-r">
+    <polygon points="322,196 306,218 344,320 370,312" fill="#1D4ED8" />
+    <polygon points="344,320 370,312 380,394 356,400" fill="#1E3A8A" />
+    <rect x="352" y="374" width="28" height="14" rx="4" fill="#FACC15" />
+    <circle cx="370" cy="408" r="12" fill="#D97706" />
+    <rect x="346" y="388" width="66" height="62" rx="16" fill="#C084FC" opacity="0.65" />
+    <rect x="354" y="396" width="50" height="46" rx="12" fill="#E9D5FF" opacity="0.55" />
+  </g>
+  <g id="kamala-khan-head" data-part="head">
+    <path d="M206,104 C204,58 316,58 314,104 L320,198 L200,198 Z" fill="#18181B" />
+    <rect x="246" y="156" width="28" height="34" rx="10" fill="#D97706" />
+    <path d="M226,104 C226,76 294,76 294,104 L290,146 C288,162 276,172 260,172 C244,172 232,162 230,146 Z" fill="#D97706" />
+    <rect x="230" y="114" width="60" height="16" rx="6" fill="#B91C1C" />
+    <circle cx="245" cy="122" r="3.5" fill="#FFFFFF" />
+    <circle cx="275" cy="122" r="3.5" fill="#FFFFFF" />
+  </g>
+</svg>

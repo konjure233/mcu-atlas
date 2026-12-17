@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="mobius-m-mobius-legs" data-part="legs">
+    <polygon points="216,400 254,400 248,554 210,554" fill="#78716C"/>
+    <polygon points="210,554 248,554 244,658 206,658" fill="#57534E"/>
+    <path d="M194,658 L246,658 L248,682 L188,682 Z" fill="#451A03"/>
+    <polygon points="266,400 304,400 310,554 272,554" fill="#78716C"/>
+    <polygon points="272,554 310,554 316,658 276,658" fill="#57534E"/>
+    <path d="M274,658 L326,658 L332,682 L272,682 Z" fill="#451A03"/>
+  </g>
+  <g id="mobius-m-mobius-torso" data-part="torso">
+    <!-- Classic TVA retro brown suit + burnt orange tie -->
+    <polygon points="190,190 330,190 312,402 208,402" fill="#78716C"/>
+    <polygon points="234,190 286,190 260,268" fill="#F8FAFC"/>
+    <polygon points="254,202 266,202 264,274 256,274" fill="#C2410C"/>
+    <rect x="208" y="352" width="104" height="14" rx="3" fill="#451A03"/>
+  </g>
+  <g id="mobius-m-mobius-left-arm" data-part="arm-l">
+    <polygon points="190,194 210,218 174,324 146,316" fill="#78716C"/>
+    <polygon points="146,316 174,324 162,400 138,394" fill="#57534E"/>
+    <circle cx="148" cy="408" r="12" fill="#FDBA74"/>
+  </g>
+  <g id="mobius-m-mobius-right-arm" data-part="arm-r">
+    <polygon points="330,194 310,218 346,324 374,316" fill="#78716C"/>
+    <polygon points="346,324 374,316 382,394 358,400" fill="#57534E"/>
+    <circle cx="372" cy="408" r="12" fill="#FDBA74"/>
+    <!-- TVA TemPad locked to right hand -->
+    <rect x="364" y="370" width="30" height="40" rx="5" fill="#292524"/>
+    <rect x="369" y="376" width="20" height="18" rx="2" fill="#F59E0B"/>
+  </g>
+  <g id="mobius-m-mobius-head" data-part="head">
+    <rect x="246" y="156" width="28" height="34" rx="10" fill="#FDBA74"/>
+    <path d="M224,102 C224,72 296,72 296,102 L292,148 C290,164 276,174 260,174 C244,174 230,164 228,148 Z" fill="#FDBA74"/>
+    <!-- Silver swept hair & signature mustache -->
+    <path d="M220,104 C224,64 296,64 300,104 L288,92 L232,92 Z" fill="#CBD5E1"/>
+    <circle cx="246" cy="122" r="4" fill="#18181B"/>
+    <circle cx="274" cy="122" r="4" fill="#18181B"/>
+    <path d="M244,144 Q260,138 276,144" fill="none" stroke="#94A3B8" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

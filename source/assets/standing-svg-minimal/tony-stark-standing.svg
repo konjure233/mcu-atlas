@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+<g id="tony-stark-legs" data-part="legs">
+    <!-- Left leg -->
+    <polygon points="214,398 252,398 246,530 206,530" fill="#A61C1C"/>
+    <polygon points="218,412 246,412 242,482 214,482" fill="#E3B23C"/>
+    <polygon points="206,530 246,530 244,650 200,650" fill="#B91C1C"/>
+    <polygon points="206,530 226,530 224,650 200,650" fill="#8C1616"/>
+    <rect x="205" y="520" width="42" height="18" rx="6" fill="#D9A42C"/>
+    <path d="M192,650 L246,650 L248,682 L180,682 C180,666 186,656 192,650 Z" fill="#991B1B"/>
+    <rect x="184" y="674" width="64" height="8" rx="3" fill="#6E1111"/>
+    <!-- Right leg -->
+    <polygon points="268,398 306,398 314,530 274,530" fill="#B91C1C"/>
+    <polygon points="274,412 302,412 306,482 278,482" fill="#F2C94C"/>
+    <polygon points="274,530 314,530 320,650 276,650" fill="#C81E1E"/>
+    <polygon points="294,530 314,530 320,650 298,650" fill="#991B1B"/>
+    <rect x="273" y="520" width="42" height="18" rx="6" fill="#F2C94C"/>
+    <path d="M274,650 L328,650 C334,656 340,666 340,682 L272,682 Z" fill="#B91C1C"/>
+    <rect x="272" y="674" width="64" height="8" rx="3" fill="#7F1D1D"/>
+  </g>
+  <g id="tony-stark-torso" data-part="torso">
+    <!-- Pelvis -->
+    <polygon points="204,358 316,358 304,406 260,420 216,406" fill="#991B1B"/>
+    <polygon points="222,364 298,364 290,396 260,406 230,396" fill="#D9A42C"/>
+    <!-- Core chest -->
+    <polygon points="178,184 342,184 322,358 198,358" fill="#B91C1C"/>
+    <polygon points="178,184 260,184 260,358 198,358" fill="#9E1717"/>
+    <!-- Gold rib accents -->
+    <polygon points="196,266 234,274 230,336 204,336" fill="#E3B23C"/>
+    <polygon points="324,266 286,274 290,336 316,336" fill="#F2C94C"/>
+    <!-- Chest plates -->
+    <polygon points="186,192 256,198 254,260 194,250" fill="#C81E1E"/>
+    <polygon points="334,192 264,198 266,260 326,250" fill="#DC2626"/>
+    <!-- Collar -->
+    <polygon points="222,168 298,168 312,188 208,188" fill="#7F1D1D"/>
+    <!-- Arc reactor -->
+    <polygon points="242,216 278,216 260,250" fill="#1F2937"/>
+    <polygon points="247,220 273,220 260,244" fill="#38BDF8"/>
+    <polygon points="253,224 267,224 260,237" fill="#E0F2FE"/>
+  </g>
+  <g id="tony-stark-left-arm" data-part="arm-l">
+    <ellipse cx="174" cy="204" rx="28" ry="26" fill="#B91C1C"/>
+    <path d="M150,206 L192,212 L182,306 L142,300 Z" fill="#E3B23C"/>
+    <path d="M142,300 L182,306 L172,396 L136,390 Z" fill="#B91C1C"/>
+    <path d="M136,390 L170,394 L164,432 L134,426 Z" fill="#991B1B"/>
+    <circle cx="150" cy="414" r="9" fill="#38BDF8"/>
+    <circle cx="150" cy="414" r="4" fill="#E0F2FE"/>
+  </g>
+  <g id="tony-stark-right-arm" data-part="arm-r">
+    <ellipse cx="346" cy="204" rx="28" ry="26" fill="#DC2626"/>
+    <path d="M328,212 L370,206 L378,300 L338,306 Z" fill="#F2C94C"/>
+    <path d="M338,306 L378,300 L384,390 L348,396 Z" fill="#C81E1E"/>
+    <path d="M350,394 L384,390 L386,426 L356,432 Z" fill="#B91C1C"/>
+    <circle cx="370" cy="414" r="9" fill="#38BDF8"/>
+    <circle cx="370" cy="414" r="4" fill="#E0F2FE"/>
+  </g>
+  <g id="tony-stark-head" data-part="head">
+    <rect x="242" y="148" width="36" height="26" rx="8" fill="#6E1111"/>
+    <path d="M218,100 C218,62 302,62 302,100 L298,144 C294,162 278,170 260,170 C242,170 226,162 222,144 Z" fill="#B91C1C"/>
+    <path d="M230,94 L250,94 L252,106 L268,106 L270,94 L290,94 L290,138 L276,158 L244,158 L230,138 Z" fill="#F2C94C"/>
+    <path d="M230,94 L250,94 L252,106 L260,106 L260,158 L244,158 L230,138 Z" fill="#E3B23C"/>
+    <!-- Eyes -->
+    <polygon points="236,116 254,119 252,126 238,124" fill="#38BDF8"/>
+    <polygon points="284,116 266,119 268,126 282,124" fill="#38BDF8"/>
+    <rect x="246" y="144" width="28" height="4" rx="2" fill="#8C1616"/>
+  </g>
+</svg>

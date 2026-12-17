@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="maria-hill-legs" data-part="legs">
+    <polygon points="222,398 254,398 248,548 216,548" fill="#1E293B" />
+    <polygon points="216,548 248,548 244,658 210,658" fill="#0F172A" />
+    <path d="M200,658 L246,658 L248,682 L192,682 Z" fill="#020617" />
+    <polygon points="266,398 298,398 304,548 272,548" fill="#1E293B" />
+    <polygon points="272,548 304,548 310,658 276,658" fill="#0F172A" />
+    <path d="M274,658 L320,658 L328,682 L272,682 Z" fill="#020617" />
+  </g>
+  <g id="maria-hill-torso" data-part="torso">
+    <polygon points="200,192 320,192 306,398 214,398" fill="#1E3A5F" />
+    <polygon points="236,192 284,192 276,374 244,374" fill="#0F172A" />
+    <polygon points="248,192 272,192 260,262" fill="#334155" />
+    <circle cx="290" cy="236" r="8" fill="#94A3B8" />
+    <circle cx="290" cy="236" r="4" fill="#38BDF8" />
+    <rect x="212" y="376" width="96" height="16" rx="3" fill="#0F172A" />
+    <rect x="248" y="378" width="24" height="12" rx="2" fill="#94A3B8" />
+  </g>
+  <g id="maria-hill-left-arm" data-part="arm-l">
+    <polygon points="200,196 218,218 182,320 156,312" fill="#1E3A5F" />
+    <polygon points="156,312 182,320 170,400 146,394" fill="#0F172A" />
+    <circle cx="156" cy="408" r="11" fill="#FDBA74" />
+  </g>
+  <g id="maria-hill-right-arm" data-part="arm-r">
+    <polygon points="320,196 302,218 338,320 364,312" fill="#1E3A5F" />
+    <polygon points="338,320 364,312 374,394 350,400" fill="#0F172A" />
+    <circle cx="364" cy="408" r="11" fill="#FDBA74" />
+    <rect x="352" y="374" width="32" height="12" rx="3" fill="#334155" />
+    <rect x="358" y="384" width="10" height="18" rx="2" fill="#1E293B" />
+  </g>
+  <g id="maria-hill-head" data-part="head">
+    <path d="M214,108 C214,66 306,66 306,108 L312,174 L208,174 Z" fill="#1E1B18" />
+    <rect x="247" y="156" width="26" height="36" rx="10" fill="#FDBA74" />
+    <path d="M226,106 C226,76 294,76 294,106 L290,146 C288,162 275,172 260,172 C245,172 232,162 230,146 Z" fill="#FDBA74" />
+    <path d="M224,104 C228,74 292,74 296,104 C282,88 238,88 224,104 Z" fill="#1E1B18" />
+    <circle cx="246" cy="124" r="3.5" fill="#0F172A" />
+    <circle cx="274" cy="124" r="3.5" fill="#0F172A" />
+    <circle cx="294" cy="130" r="4" fill="#38BDF8" />
+  </g>
+</svg>

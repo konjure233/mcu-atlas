@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="namora-legs" data-part="legs">
+    <polygon points="222,398 254,398 248,542 214,542" fill="#0284C7" />
+    <polygon points="214,542 248,542 244,656 206,656" fill="#0369A1" />
+    <path d="M196,656 L246,656 L248,682 L188,682 C188,668 192,660 196,656 Z" fill="#0F766E" />
+    <polygon points="266,398 298,398 306,542 272,542" fill="#0369A1" />
+    <polygon points="272,542 306,542 314,656 276,656" fill="#0284C7" />
+    <path d="M274,656 L324,656 C328,660 332,668 332,682 L272,682 Z" fill="#0F766E" />
+  </g>
+  <g id="namora-torso" data-part="torso">
+    <polygon points="198,188 322,188 306,398 214,398" fill="#0EA5E9" />
+    <polygon points="208,202 312,202 296,350 224,350" fill="#0F766E" />
+    <path d="M206,196 Q260,244 314,196" fill="none" stroke="#F59E0B" stroke-width="8" stroke-linecap="round" />
+    <rect x="212" y="346" width="96" height="18" rx="4" fill="#D97706" />
+  </g>
+  <g id="namora-left-arm" data-part="arm-l">
+    <polygon points="198,194 214,216 178,320 152,312" fill="#0EA5E9" />
+    <polygon points="152,312 178,320 166,400 142,394" fill="#0284C7" />
+    <circle cx="152" cy="408" r="12" fill="#0EA5E9" />
+  </g>
+  <g id="namora-right-arm" data-part="arm-r">
+    <polygon points="322,194 306,216 342,320 368,312" fill="#0EA5E9" />
+    <polygon points="342,320 368,312 378,394 354,400" fill="#0284C7" />
+    <circle cx="368" cy="408" r="12" fill="#0EA5E9" />
+    <line x1="382" y1="156" x2="366" y2="668" stroke="#94A3B8" stroke-width="8" stroke-linecap="round" />
+    <polygon points="382,116 396,164 368,164" fill="#10B981" />
+  </g>
+  <g id="namora-head" data-part="head">
+    <path d="M210,102 C208,58 312,58 310,102 L318,184 L202,184 Z" fill="#0F172A" />
+    <rect x="246" y="154" width="28" height="34" rx="10" fill="#0284C7" />
+    <path d="M226,102 C226,74 294,74 294,102 L290,144 C288,160 276,170 260,170 C244,170 232,160 230,144 Z" fill="#0EA5E9" />
+    <polygon points="218,86 240,50 260,72 280,50 302,86" fill="#F59E0B" />
+    <circle cx="245" cy="122" r="3.5" fill="#09090B" />
+    <circle cx="275" cy="122" r="3.5" fill="#09090B" />
+  </g>
+</svg>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="norman-osborn-fx" data-part="prop">
+    <!-- Goblin Glider under boots -->
+    <polygon points="140,680 260,664 380,680 340,698 180,698" fill="#475569"/>
+    <circle cx="204" cy="686" r="6" fill="#F97316"/>
+    <circle cx="316" cy="686" r="6" fill="#F97316"/>
+  </g>
+  <g id="norman-osborn-legs" data-part="legs">
+    <polygon points="216,400 254,400 248,554 210,554" fill="#15803D"/>
+    <polygon points="210,554 248,554 244,658 206,658" fill="#166534"/>
+    <path d="M194,658 L246,658 L248,678 L188,678 Z" fill="#14532D"/>
+    <polygon points="266,400 304,400 310,554 272,554" fill="#15803D"/>
+    <polygon points="272,554 310,554 316,658 276,658" fill="#166534"/>
+    <path d="M274,658 L326,658 L332,678 L272,678 Z" fill="#14532D"/>
+  </g>
+  <g id="norman-osborn-torso" data-part="torso">
+    <polygon points="188,188 332,188 312,402 208,402" fill="#15803D"/>
+    <!-- Tattered purple hoodie sash (NWH) + armor plates -->
+    <polygon points="196,192 246,192 310,368 276,376" fill="#6B21A8" opacity="0.88"/>
+    <polygon points="222,226 298,226 286,294 234,294" fill="#166534"/>
+    <rect x="208" y="348" width="104" height="18" rx="4" fill="#18181B"/>
+  </g>
+  <g id="norman-osborn-left-arm" data-part="arm-l">
+    <polygon points="188,192 208,216 172,324 144,316" fill="#15803D"/>
+    <polygon points="144,316 172,324 160,400 134,394" fill="#166534"/>
+    <circle cx="146" cy="408" r="13" fill="#14532D"/>
+  </g>
+  <g id="norman-osborn-right-arm" data-part="arm-r">
+    <polygon points="332,192 312,216 348,324 376,316" fill="#15803D"/>
+    <polygon points="348,324 376,316 386,394 360,400" fill="#166534"/>
+    <circle cx="374" cy="408" r="13" fill="#14532D"/>
+    <!-- Glowing Pumpkin Bomb locked to right hand -->
+    <circle cx="386" cy="396" r="16" fill="#F97316"/>
+    <circle cx="386" cy="396" r="7" fill="#FEF08A"/>
+  </g>
+  <g id="norman-osborn-head" data-part="head">
+    <rect x="246" y="156" width="28" height="34" rx="10" fill="#166534"/>
+    <!-- Angular Goblin helmet with pointed ears -->
+    <polygon points="222,102 198,66 232,86" fill="#15803D"/>
+    <polygon points="298,102 322,66 288,86" fill="#15803D"/>
+    <path d="M222,102 C222,70 298,70 298,102 L292,150 C288,166 274,176 260,176 C246,176 232,166 228,150 Z" fill="#15803D"/>
+    <polygon points="232,110 254,118 236,126" fill="#FACC15"/>
+    <polygon points="288,110 266,118 284,126" fill="#FACC15"/>
+    <path d="M238,144 Q260,158 282,144" fill="none" stroke="#14532D" stroke-width="5"/>
+  </g>
+</svg>

@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="shang-chi-legs" data-part="legs">
+    <polygon points="218,396 254,396 246,536 210,536" fill="#18181B" />
+    <polygon points="210,536 246,536 242,654 204,654" fill="#27272A" />
+    <path d="M194,654 L244,654 L246,682 L184,682 C184,668 188,658 194,654 Z" fill="#09090B" />
+    <polygon points="266,396 302,396 310,536 274,536" fill="#27272A" />
+    <polygon points="274,536 310,536 316,654 278,654" fill="#18181B" />
+    <path d="M276,654 L326,654 C332,658 336,668 336,682 L274,682 Z" fill="#09090B" />
+  </g>
+  <g id="shang-chi-torso" data-part="torso">
+    <polygon points="188,184 332,184 314,404 206,404" fill="#B91C1C" />
+    <polygon points="188,184 260,184 260,404 206,404" fill="#991B1B" />
+    <polygon points="204,192 260,256 316,192 310,214 260,274 210,214" fill="#18181B" />
+    <rect x="206" y="348" width="108" height="18" rx="4" fill="#18181B" />
+  </g>
+  <g id="shang-chi-left-arm" data-part="arm-l">
+    <polygon points="188,192 208,214 172,306 146,296" fill="#18181B" />
+    <polygon points="146,296 172,306 134,352 114,338" fill="#E8BEA2" />
+    <circle cx="122" cy="348" r="13" fill="#E8BEA2" />
+    <ellipse cx="144" cy="328" rx="22" ry="8" fill="none" stroke="#F59E0B" stroke-width="5" transform="rotate(-35 144 328)" />
+    <ellipse cx="134" cy="340" rx="22" ry="8" fill="none" stroke="#FACC15" stroke-width="5" transform="rotate(-35 134 340)" />
+    <circle cx="122" cy="348" r="24" fill="#F59E0B" fill-opacity="0.22" />
+  </g>
+  <g id="shang-chi-right-arm" data-part="arm-r">
+    <polygon points="332,192 312,214 348,306 374,296" fill="#18181B" />
+    <polygon points="348,306 374,296 406,338 386,352" fill="#E8BEA2" />
+    <circle cx="398" cy="348" r="13" fill="#E8BEA2" />
+    <ellipse cx="376" cy="328" rx="22" ry="8" fill="none" stroke="#F59E0B" stroke-width="5" transform="rotate(35 376 328)" />
+    <ellipse cx="386" cy="340" rx="22" ry="8" fill="none" stroke="#FACC15" stroke-width="5" transform="rotate(35 386 340)" />
+    <circle cx="398" cy="348" r="24" fill="#F59E0B" fill-opacity="0.22" />
+  </g>
+  <g id="shang-chi-head" data-part="head">
+    <rect x="246" y="152" width="28" height="34" rx="10" fill="#D9A78A" />
+    <path d="M224,98 C224,68 296,68 296,98 L292,144 C290,162 276,172 260,172 C244,172 230,162 228,144 Z" fill="#E8BEA2" />
+    <path d="M222,100 C220,60 256,50 282,56 C298,62 302,80 298,100 L290,84 C272,74 246,74 230,88 Z" fill="#18181B" />
+    <circle cx="245" cy="122" r="3.5" fill="#18181B" />
+    <circle cx="275" cy="122" r="3.5" fill="#18181B" />
+  </g>
+</svg>

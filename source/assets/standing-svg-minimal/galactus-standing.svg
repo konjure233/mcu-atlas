@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="galactus-fx" data-part="prop">
+    <circle cx="260" cy="280" r="160" fill="#9333EA" fill-opacity="0.14"/>
+  </g>
+  <g id="galactus-legs" data-part="legs">
+    <polygon points="200,398 254,398 248,554 194,554" fill="#7E22CE"/>
+    <polygon points="194,554 248,554 244,658 188,658" fill="#1D4ED8"/>
+    <path d="M174,658 L246,658 L248,684 L166,684 Z" fill="#6B21A8"/>
+    <polygon points="266,398 320,398 326,554 272,554" fill="#7E22CE"/>
+    <polygon points="272,554 326,554 332,658 276,658" fill="#1D4ED8"/>
+    <path d="M274,658 L346,658 L354,684 L272,684 Z" fill="#6B21A8"/>
+  </g>
+  <g id="galactus-torso" data-part="torso">
+    <!-- Towering Cosmic Purple & Blue Armor -->
+    <polygon points="168,184 352,184 328,402 192,402" fill="#7E22CE"/>
+    <polygon points="206,194 314,194 298,352 222,352" fill="#1E3A8A"/>
+    <circle cx="260" cy="264" r="24" fill="#C084FC" stroke="#F8FAFC" stroke-width="3"/>
+    <rect x="192" y="348" width="136" height="22" rx="4" fill="#A855F7"/>
+  </g>
+  <g id="galactus-left-arm" data-part="arm-l">
+    <polygon points="168,188 196,218 154,330 120,320" fill="#7E22CE"/>
+    <polygon points="120,320 154,330 142,414 108,406" fill="#1D4ED8"/>
+    <circle cx="124" cy="422" r="17" fill="#A855F7"/>
+  </g>
+  <g id="galactus-right-arm" data-part="arm-r">
+    <polygon points="352,188 324,218 366,330 400,320" fill="#7E22CE"/>
+    <polygon points="366,330 400,320 412,406 378,414" fill="#1D4ED8"/>
+    <circle cx="396" cy="422" r="17" fill="#A855F7"/>
+  </g>
+  <g id="galactus-head" data-part="head">
+    <rect x="242" y="156" width="36" height="34" rx="8" fill="#6B21A8"/>
+    <!-- Iconic Galactus Giant Forked Helmet -->
+    <polygon points="222,124 150,42 184,38 238,104" fill="#9333EA"/>
+    <polygon points="298,124 370,42 336,38 282,104" fill="#9333EA"/>
+    <rect x="218" y="84" width="84" height="84" rx="16" fill="#7E22CE"/>
+    <rect x="234" y="106" width="52" height="48" rx="10" fill="#CBD5E1"/>
+    <rect x="240" y="120" width="14" height="6" rx="2" fill="#E879F9"/>
+    <rect x="266" y="120" width="14" height="6" rx="2" fill="#E879F9"/>
+  </g>
+</svg>

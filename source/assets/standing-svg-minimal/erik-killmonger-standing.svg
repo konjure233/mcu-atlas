@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="erik-killmonger-legs" data-part="legs">
+    <polygon points="220,398 254,398 248,546 212,546" fill="#18181B" />
+    <polygon points="212,546 248,546 244,658 206,658" fill="#27272A" />
+    <path d="M196,658 L246,658 L248,682 L188,682 Z" fill="#09090B" />
+    <polygon points="266,398 300,398 308,546 272,546" fill="#18181B" />
+    <polygon points="272,546 308,546 314,658 276,658" fill="#27272A" />
+    <path d="M274,658 L324,658 L332,682 L272,682 Z" fill="#09090B" />
+  </g>
+  <g id="erik-killmonger-torso" data-part="torso">
+    <polygon points="194,188 326,188 310,400 210,400" fill="#18181B" />
+    <path d="M214,202 Q260,248 306,202 L298,224 Q260,264 222,224 Z" fill="#F59E0B" />
+    <polygon points="230,256 290,256 278,342 242,342" fill="#D97706" />
+    <rect x="210" y="348" width="100" height="16" rx="4" fill="#F59E0B" />
+  </g>
+  <g id="erik-killmonger-left-arm" data-part="arm-l">
+    <polygon points="194,194 212,216 176,320 150,312" fill="#18181B" />
+    <polygon points="150,312 176,320 164,400 140,394" fill="#27272A" />
+    <circle cx="150" cy="408" r="12" fill="#F59E0B" />
+  </g>
+  <g id="erik-killmonger-right-arm" data-part="arm-r">
+    <polygon points="326,194 308,216 344,320 370,312" fill="#18181B" />
+    <polygon points="344,320 370,312 380,394 356,400" fill="#27272A" />
+    <circle cx="370" cy="408" r="12" fill="#F59E0B" />
+    <rect x="372" y="246" width="8" height="236" rx="3" fill="#B45309" />
+    <polygon points="376,194 390,250 362,250" fill="#FDE68A" />
+  </g>
+  <g id="erik-killmonger-head" data-part="head">
+    <rect x="246" y="156" width="28" height="34" rx="10" fill="#78350F" />
+    <polygon points="224,96 218,64 244,82" fill="#18181B" />
+    <polygon points="296,96 302,64 276,82" fill="#18181B" />
+    <path d="M224,102 C224,72 296,72 296,102 L292,148 C290,164 276,174 260,174 C244,174 230,164 228,148 Z" fill="#18181B" />
+    <polygon points="234,116 254,122 238,128" fill="#FACC15" />
+    <polygon points="286,116 266,122 282,128" fill="#FACC15" />
+    <path d="M236,144 L260,154 L284,144" fill="none" stroke="#D97706" stroke-width="4" />
+  </g>
+</svg>

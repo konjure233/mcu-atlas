@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="wanda-maximoff-cape" data-part="cape">
+    <polygon points="204,358 316,358 358,610 296,610 276,436 244,436 224,610 162,610" fill="#7F1D1D" />
+    <polygon points="204,358 244,358 224,610 162,610" fill="#991B1B" />
+  </g>
+  <g id="wanda-maximoff-legs" data-part="legs">
+    <polygon points="224,398 254,398 248,546 218,546" fill="#18181B" />
+    <polygon points="218,546 248,546 244,656 210,656" fill="#450A0A" />
+    <path d="M200,656 L246,656 L248,682 L192,682 C192,668 196,660 200,656 Z" fill="#18181B" />
+    <polygon points="266,398 296,398 302,546 272,546" fill="#27272A" />
+    <polygon points="272,546 302,546 310,656 276,656" fill="#450A0A" />
+    <path d="M274,656 L320,656 C324,660 328,668 328,682 L272,682 Z" fill="#18181B" />
+  </g>
+  <g id="wanda-maximoff-torso" data-part="torso">
+    <polygon points="200,190 320,190 302,364 218,364" fill="#991B1B" />
+    <polygon points="214,204 306,204 292,352 228,352" fill="#B91C1C" />
+    <polygon points="234,204 260,254 286,204 274,204 260,234 246,204" fill="#450A0A" />
+    <polygon points="218,348 302,348 296,368 224,368" fill="#450A0A" />
+  </g>
+  <g id="wanda-maximoff-left-arm" data-part="arm-l">
+    <polygon points="200,196 216,216 174,302 150,290" fill="#7F1D1D" />
+    <polygon points="174,302 150,290 118,330 140,344" fill="#450A0A" />
+    <circle cx="122" cy="340" r="13" fill="#F2C9B2" />
+    <circle cx="108" cy="342" r="28" fill="#EF4444" fill-opacity="0.28" />
+    <circle cx="108" cy="342" r="16" fill="#DC2626" fill-opacity="0.72" />
+    <circle cx="108" cy="342" r="7" fill="#FCA5A5" />
+  </g>
+  <g id="wanda-maximoff-right-arm" data-part="arm-r">
+    <polygon points="320,196 304,216 346,302 370,290" fill="#7F1D1D" />
+    <polygon points="346,302 370,290 402,330 380,344" fill="#450A0A" />
+    <circle cx="398" cy="340" r="13" fill="#F2C9B2" />
+    <circle cx="412" cy="342" r="28" fill="#EF4444" fill-opacity="0.28" />
+    <circle cx="412" cy="342" r="16" fill="#DC2626" fill-opacity="0.72" />
+    <circle cx="412" cy="342" r="7" fill="#FCA5A5" />
+  </g>
+  <g id="wanda-maximoff-head" data-part="head">
+    <path d="M204,104 C202,58 318,58 316,104 L326,212 L194,212 Z" fill="#9A3412" />
+    <rect x="246" y="156" width="28" height="34" rx="10" fill="#E6B89C" />
+    <path d="M226,104 C226,74 294,74 294,104 L290,144 C288,160 276,170 260,170 C244,170 232,160 230,144 Z" fill="#F2C9B2" />
+    <polygon points="222,102 234,68 250,92 260,54 270,92 286,68 298,102 286,108 260,96 234,108" fill="#DC2626" />
+    <polygon points="236,98 260,64 284,98 260,90" fill="#EF4444" />
+    <circle cx="245" cy="126" r="3.5" fill="#EF4444" />
+    <circle cx="275" cy="126" r="3.5" fill="#EF4444" />
+    <path d="M250,150 Q260,156 270,150" fill="none" stroke="#991B1B" stroke-width="3" stroke-linecap="round" />
+  </g>
+</svg>

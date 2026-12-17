@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="thanos-legs" data-part="legs">
+    <polygon points="184,412 246,412 238,554 176,554" fill="#312E81" />
+    <polygon points="274,412 336,412 344,554 282,554" fill="#3730A3" />
+    <polygon points="172,554 240,554 236,654 166,654" fill="#B48A2C" />
+    <path d="M156,654 L238,654 L238,682 L146,682 C146,666 150,658 156,654 Z" fill="#8C691F" />
+    <polygon points="280,554 348,554 354,654 284,654" fill="#CA9E36" />
+    <path d="M282,654 L364,654 C370,658 374,666 374,682 L282,682 Z" fill="#A17B25" />
+  </g>
+  <g id="thanos-torso" data-part="torso">
+    <polygon points="154,174 366,174 340,418 180,418" fill="#1E293B" />
+    <polygon points="154,174 260,174 260,418 180,418" fill="#162030" />
+    <polygon points="168,184 352,184 334,296 260,322 186,296" fill="#CA9E36" />
+    <polygon points="168,184 260,184 260,322 186,296" fill="#A88024" />
+    <polygon points="184,354 336,354 328,414 260,434 192,414" fill="#B48A2C" />
+    <polygon points="222,196 298,196 286,276 260,290 234,276" fill="#312E81" />
+  </g>
+  <g id="thanos-left-arm" data-part="arm-l">
+    <polygon points="122,174 176,174 176,238 112,226" fill="#B48A2C" />
+    <polygon points="116,228 170,236 158,348 104,342" fill="#8B6B9E" />
+    <polygon points="104,342 158,348 148,434 98,426" fill="#A88024" />
+    <rect x="96" y="422" width="52" height="44" rx="14" fill="#7D5C91" />
+  </g>
+  <g id="thanos-right-arm" data-part="arm-r">
+    <polygon points="344,174 398,174 408,226 344,238" fill="#D4AA42" />
+    <polygon points="350,236 404,228 416,342 362,348" fill="#9D7BB0" />
+    <polygon points="362,348 416,342 426,434 370,438" fill="#E3B23C" />
+    <rect x="372" y="428" width="56" height="48" rx="14" fill="#F2C94C" />
+    <circle cx="382" cy="436" r="5" fill="#A855F7" />
+    <circle cx="394" cy="434" r="5" fill="#3B82F6" />
+    <circle cx="406" cy="434" r="5" fill="#EF4444" />
+    <circle cx="418" cy="436" r="5" fill="#F97316" />
+    <circle cx="400" cy="450" r="6" fill="#FACC15" />
+    <circle cx="378" cy="454" r="5" fill="#22C55E" />
+  </g>
+  <g id="thanos-head" data-part="head">
+    <rect x="234" y="144" width="52" height="34" rx="8" fill="#7D5C91" />
+    <path d="M214,88 C214,48 306,48 306,88 L302,146 C298,166 282,176 260,176 C238,176 222,166 218,146 Z" fill="#9D7BB0" />
+    <path d="M214,88 C214,48 260,48 260,48 L260,176 C238,176 222,166 218,146 Z" fill="#866499" />
+    <path d="M212,92 C214,44 306,44 308,92 L292,84 L260,96 L228,84 Z" fill="#CA9E36" />
+    <rect x="238" y="106" width="12" height="5" rx="2" fill="#1E293B" />
+    <rect x="270" y="106" width="12" height="5" rx="2" fill="#1E293B" />
+    <rect x="242" y="142" width="36" height="5" rx="2" fill="#5D3E70" />
+    <rect x="248" y="154" width="4" height="18" rx="2" fill="#6E4E82" />
+    <rect x="258" y="156" width="4" height="18" rx="2" fill="#6E4E82" />
+    <rect x="268" y="154" width="4" height="18" rx="2" fill="#6E4E82" />
+  </g>
+</svg>

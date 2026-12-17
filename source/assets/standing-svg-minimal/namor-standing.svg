@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="namor-legs" data-part="legs">
+    <polygon points="218,402 254,402 246,536 210,536" fill="#047857" />
+    <polygon points="210,536 246,536 242,654 204,654" fill="#C68B59" />
+    <path d="M194,654 L244,654 L246,682 L184,682 C184,668 188,658 194,654 Z" fill="#B57B4C" />
+    <polygon points="204,642 174,620 184,656" fill="#F8FAFC" />
+    <polygon points="266,402 302,402 310,536 274,536" fill="#065F46" />
+    <polygon points="274,536 310,536 316,654 278,654" fill="#C68B59" />
+    <path d="M276,654 L326,654 C332,658 336,668 336,682 L274,682 Z" fill="#B57B4C" />
+    <polygon points="316,642 346,620 336,656" fill="#F8FAFC" />
+  </g>
+  <g id="namor-torso" data-part="torso">
+    <polygon points="186,186 334,186 312,406 208,406" fill="#C68B59" />
+    <path d="M196,192 Q260,256 324,192 L310,224 Q260,276 210,224 Z" fill="#D97706" />
+    <path d="M210,204 Q260,250 310,204" fill="none" stroke="#10B981" stroke-width="8" stroke-linecap="round" />
+    <polygon points="206,356 314,356 306,408 214,408" fill="#047857" />
+    <rect x="206" y="348" width="108" height="18" rx="4" fill="#F59E0B" />
+  </g>
+  <g id="namor-left-arm" data-part="arm-l">
+    <polygon points="186,194 208,216 174,326 146,318" fill="#C68B59" />
+    <polygon points="146,318 174,326 166,408 140,402" fill="#B57B4C" />
+    <rect x="142" y="366" width="26" height="16" rx="4" fill="#F59E0B" />
+  </g>
+  <g id="namor-right-arm" data-part="arm-r">
+    <polygon points="334,194 312,216 346,326 374,318" fill="#C68B59" />
+    <polygon points="346,326 374,318 380,402 354,408" fill="#B57B4C" />
+    <rect x="352" y="366" width="26" height="16" rx="4" fill="#F59E0B" />
+    <line x1="382" y1="156" x2="366" y2="668" stroke="#94A3B8" stroke-width="8" stroke-linecap="round" />
+    <polygon points="382,116 398,166 366,166" fill="#38BDF8" />
+  </g>
+  <g id="namor-head" data-part="head">
+    <rect x="244" y="152" width="32" height="34" rx="10" fill="#B57B4C" />
+    <polygon points="222,112 208,96 226,126" fill="#C68B59" />
+    <polygon points="298,112 312,96 294,126" fill="#C68B59" />
+    <path d="M224,96 C224,68 296,68 296,96 L292,144 C290,162 276,172 260,172 C244,172 230,162 228,144 Z" fill="#C68B59" />
+    <path d="M222,94 C224,60 296,60 298,94 C282,78 238,78 222,94 Z" fill="#18181B" />
+    <polygon points="214,80 236,42 260,70 284,42 306,80 284,88 260,76 236,88" fill="#10B981" />
+    <circle cx="260" cy="72" r="7" fill="#F59E0B" />
+    <circle cx="245" cy="122" r="3.5" fill="#18181B" />
+    <circle cx="275" cy="122" r="3.5" fill="#18181B" />
+  </g>
+</svg>

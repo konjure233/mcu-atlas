@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+<g id="sue-storm-legs" data-part="legs">
+    <polygon points="222,398 254,398 248,542 214,542" fill="#0284C7"/>
+    <polygon points="214,542 248,542 244,656 206,656" fill="#0369A1"/>
+    <path d="M196,656 L246,656 L248,682 L188,682 C188,668 192,660 196,656 Z" fill="#F8FAFC"/>
+    <polygon points="266,398 298,398 306,542 272,542" fill="#0369A1"/>
+    <polygon points="272,542 306,542 314,656 276,656" fill="#0284C7"/>
+    <path d="M274,656 L324,656 C328,660 332,668 332,682 L272,682 Z" fill="#F8FAFC"/>
+  </g>
+  <g id="sue-storm-torso" data-part="torso">
+    <polygon points="198,188 322,188 306,398 214,398" fill="#0284C7"/>
+    <polygon points="198,188 322,188 314,226 206,226" fill="#F8FAFC"/>
+    <circle cx="260" cy="264" r="22" fill="#F8FAFC"/>
+    <circle cx="260" cy="264" r="17" fill="#0284C7"/>
+    <polygon points="256,252 265,252 265,276 260,276 260,267 250,267 250,262" fill="#F8FAFC"/>
+    <rect x="214" y="348" width="92" height="16" rx="4" fill="#F8FAFC"/>
+  </g>
+  <g id="sue-storm-left-arm" data-part="arm-l">
+    <polygon points="198,194 214,216 176,304 152,294" fill="#0284C7"/>
+    <polygon points="152,294 176,304 134,344 116,330" fill="#F8FAFC"/>
+    <circle cx="122" cy="340" r="12" fill="#F2C9B2"/>
+  </g>
+  <g id="sue-storm-right-arm" data-part="arm-r">
+    <polygon points="322,194 306,216 344,304 368,294" fill="#0369A1"/>
+    <polygon points="344,304 368,294 404,330 386,344" fill="#F8FAFC"/>
+    <circle cx="398" cy="340" r="12" fill="#F2C9B2"/>
+  </g>
+  <g id="sue-storm-head" data-part="head">
+    <path d="M210,102 C208,56 312,56 310,102 L320,192 L200,192 Z" fill="#FDE047"/>
+    <rect x="246" y="154" width="28" height="34" rx="10" fill="#E6B89C"/>
+    <path d="M226,102 C226,74 294,74 294,102 L290,144 C288,160 276,170 260,170 C244,170 232,160 230,144 Z" fill="#F2C9B2"/>
+    <circle cx="245" cy="122" r="3.5" fill="#0284C7"/>
+    <circle cx="275" cy="122" r="3.5" fill="#0284C7"/>
+  </g>
+  <g id="sue-storm-fx" data-part="prop">
+    <!-- Translucent cyan psionic force-field rings -->
+    <circle cx="110" cy="340" r="32" fill="#38BDF8" fill-opacity="0.18" stroke="#38BDF8" stroke-width="3.5"/>
+    <circle cx="410" cy="340" r="32" fill="#38BDF8" fill-opacity="0.18" stroke="#38BDF8" stroke-width="3.5"/>
+    <ellipse cx="260" cy="320" rx="164" ry="200" fill="none" stroke="#7DD3FC" stroke-width="3" stroke-dasharray="14 10"/>
+  </g>
+</svg>

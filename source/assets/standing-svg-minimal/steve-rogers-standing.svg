@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="steve-rogers-legs" data-part="legs">
+    <polygon points="212,394 252,394 246,546 206,546" fill="#1E3A5F" />
+    <polygon points="212,394 232,394 228,546 206,546" fill="#162C49" />
+    <polygon points="268,394 308,394 314,546 274,546" fill="#23446E" />
+    <polygon points="290,394 308,394 314,546 294,546" fill="#1A3354" />
+    <polygon points="204,546 246,546 244,656 198,656" fill="#5C2D16" />
+    <path d="M190,656 L246,656 L246,682 L182,682 C182,668 185,660 190,656 Z" fill="#47210F" />
+    <polygon points="274,546 316,546 322,656 276,656" fill="#6E361B" />
+    <path d="M274,656 L330,656 C335,660 338,668 338,682 L274,682 Z" fill="#5C2D16" />
+  </g>
+  <g id="steve-rogers-torso" data-part="torso">
+    <polygon points="184,186 336,186 316,396 204,396" fill="#1E3A5F" />
+    <polygon points="184,186 260,186 260,396 204,396" fill="#172E4D" />
+    <rect x="210" y="294" width="100" height="62" fill="#E5E7EB" />
+    <rect x="218" y="294" width="16" height="62" fill="#B91C1C" />
+    <rect x="252" y="294" width="16" height="62" fill="#B91C1C" />
+    <rect x="286" y="294" width="16" height="62" fill="#B91C1C" />
+    <polygon points="206,186 226,186 234,356 218,356" fill="#6E361B" />
+    <polygon points="294,186 314,186 302,356 286,356" fill="#7C3F20" />
+    <rect x="200" y="352" width="120" height="24" rx="4" fill="#5C2D16" />
+    <rect x="246" y="350" width="28" height="28" rx="4" fill="#9CA3AF" />
+    <polygon points="260,214 267,234 288,234 271,246 277,266 260,254 243,266 249,246 232,234 253,234" fill="#E5E7EB" />
+  </g>
+  <g id="steve-rogers-left-arm" data-part="arm-l">
+    <path d="M186,192 L154,202 L144,306 L178,306 Z" fill="#1E3A5F" />
+    <path d="M144,306 L178,306 L168,396 L138,392 Z" fill="#5C2D16" />
+    <circle cx="152" cy="408" r="16" fill="#47210F" />
+  </g>
+  <g id="steve-rogers-right-arm" data-part="arm-r">
+    <path d="M334,192 L366,202 L378,306 L342,306 Z" fill="#23446E" />
+    <path d="M342,306 L378,306 L386,386 L354,392 Z" fill="#6E361B" />
+    <circle cx="370" cy="404" r="16" fill="#5C2D16" />
+    <circle cx="386" cy="368" r="92" fill="#B91C1C" />
+    <circle cx="386" cy="368" r="72" fill="#F1F5F9" />
+    <circle cx="386" cy="368" r="52" fill="#B91C1C" />
+    <circle cx="386" cy="368" r="32" fill="#1D4ED8" />
+    <polygon points="386,340 393,360 414,360 397,372 403,392 386,380 369,392 375,372 358,360 379,360" fill="#F8FAFC" />
+  </g>
+  <g id="steve-rogers-head" data-part="head">
+    <rect x="242" y="152" width="36" height="34" rx="8" fill="#E7B796" />
+    <path d="M222,108 C222,68 298,68 298,108 L296,136 L224,136 Z" fill="#1E3A5F" />
+    <path d="M222,108 C222,68 260,68 260,68 L260,136 L224,136 Z" fill="#162C49" />
+    <path d="M230,126 L290,126 L286,154 C282,168 272,172 260,172 C248,172 238,168 234,154 Z" fill="#F1C7A8" />
+    <path d="M230,126 L260,126 L260,172 C248,172 238,168 234,154 Z" fill="#E3B391" />
+    <rect x="228" y="128" width="8" height="34" rx="3" fill="#47210F" />
+    <rect x="284" y="128" width="8" height="34" rx="3" fill="#5C2D16" />
+    <rect x="242" y="114" width="12" height="5" rx="2" fill="#F8FAFC" />
+    <rect x="266" y="114" width="12" height="5" rx="2" fill="#F8FAFC" />
+    <polygon points="260,82 270,104 264,104 262,98 258,98 256,104 250,104" fill="#E5E7EB" />
+    <rect x="250" y="152" width="20" height="4" rx="2" fill="#B88463" />
+  </g>
+</svg>

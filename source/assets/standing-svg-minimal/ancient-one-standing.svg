@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="ancient-one-legs" data-part="legs">
+    <polygon points="214,398 306,398 326,668 194,668" fill="#CA8A04" />
+    <polygon points="232,402 288,402 298,668 222,668" fill="#EAB308" />
+    <rect x="206" y="666" width="42" height="16" rx="4" fill="#713F12" />
+    <rect x="272" y="666" width="42" height="16" rx="4" fill="#713F12" />
+  </g>
+  <g id="ancient-one-torso" data-part="torso">
+    <polygon points="196,188 324,188 310,400 210,400" fill="#EAB308" />
+    <polygon points="210,196 310,196 290,350 230,350" fill="#FACC15" />
+    <polygon points="212,200 296,348 278,354 200,214" fill="#A16207" />
+    <rect x="210" y="348" width="100" height="20" rx="4" fill="#854D0E" />
+  </g>
+  <g id="ancient-one-left-arm" data-part="arm-l">
+    <polygon points="196,194 214,218 176,320 148,312" fill="#CA8A04" />
+    <polygon points="148,312 176,320 164,398 138,392" fill="#EAB308" />
+    <circle cx="148" cy="406" r="12" fill="#FDE68A" />
+    <circle cx="144" cy="410" r="38" fill="none" stroke="#F59E0B" stroke-width="5" stroke-dasharray="10,6" />
+  </g>
+  <g id="ancient-one-right-arm" data-part="arm-r">
+    <polygon points="324,194 306,218 344,320 372,312" fill="#CA8A04" />
+    <polygon points="344,320 372,312 382,392 356,398" fill="#EAB308" />
+    <circle cx="372" cy="406" r="12" fill="#FDE68A" />
+    <circle cx="376" cy="410" r="38" fill="none" stroke="#F59E0B" stroke-width="5" stroke-dasharray="10,6" />
+    <circle cx="376" cy="410" r="22" fill="#FEF08A" opacity="0.45" />
+  </g>
+  <g id="ancient-one-head" data-part="head">
+    <rect x="246" y="156" width="28" height="34" rx="10" fill="#FDE68A" />
+    <path d="M226,102 C226,68 294,68 294,102 L290,146 C288,162 276,172 260,172 C244,172 232,162 230,146 Z" fill="#FDE68A" />
+    <circle cx="245" cy="122" r="3.5" fill="#1E293B" />
+    <circle cx="275" cy="122" r="3.5" fill="#1E293B" />
+  </g>
+</svg>

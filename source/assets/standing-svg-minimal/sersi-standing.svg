@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="sersi-legs" data-part="legs">
+    <polygon points="218,400 254,400 248,554 212,554" fill="#047857"/>
+    <polygon points="212,554 248,554 244,658 208,658" fill="#065F46"/>
+    <path d="M196,658 L246,658 L248,682 L190,682 Z" fill="#D97706"/>
+    <polygon points="266,400 302,400 308,554 272,554" fill="#047857"/>
+    <polygon points="272,554 308,554 314,658 276,658" fill="#065F46"/>
+    <path d="M274,658 L324,658 L330,682 L272,682 Z" fill="#D97706"/>
+  </g>
+  <g id="sersi-torso" data-part="torso">
+    <!-- Emerald Green & Gold Celestial Eternals Armor -->
+    <polygon points="196,192 324,192 308,406 212,406" fill="#059669"/>
+    <polygon points="222,208 298,208 260,340" fill="none" stroke="#FACC15" stroke-width="4"/>
+    <circle cx="260" cy="254" r="14" fill="none" stroke="#FDE047" stroke-width="3"/>
+    <rect x="212" y="348" width="96" height="14" rx="4" fill="#F59E0B"/>
+  </g>
+  <g id="sersi-left-arm" data-part="arm-l">
+    <polygon points="196,196 212,218 176,324 150,316" fill="#047857"/>
+    <polygon points="150,316 176,324 164,400 140,394" fill="#059669"/>
+    <circle cx="150" cy="408" r="12" fill="#FDBA74"/>
+    <circle cx="150" cy="408" r="22" fill="#FACC15" fill-opacity="0.34"/>
+  </g>
+  <g id="sersi-right-arm" data-part="arm-r">
+    <polygon points="324,196 308,218 344,324 370,316" fill="#047857"/>
+    <polygon points="344,324 370,316 380,394 356,400" fill="#059669"/>
+    <circle cx="370" cy="408" r="12" fill="#FDBA74"/>
+    <circle cx="370" cy="408" r="22" fill="#FACC15" fill-opacity="0.34"/>
+  </g>
+  <g id="sersi-head" data-part="head">
+    <path d="M210,108 C208,66 312,66 310,108 L322,202 L198,202 Z" fill="#18181B"/>
+    <rect x="246" y="156" width="28" height="34" rx="10" fill="#FDBA74"/>
+    <path d="M226,104 C226,74 294,74 294,104 L290,148 C288,164 274,174 260,174 C246,174 232,164 230,148 Z" fill="#FDBA74"/>
+    <circle cx="246" cy="122" r="4" fill="#18181B"/>
+    <circle cx="274" cy="122" r="4" fill="#18181B"/>
+  </g>
+</svg>

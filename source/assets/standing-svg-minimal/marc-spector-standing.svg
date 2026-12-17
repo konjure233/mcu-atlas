@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="marc-spector-cape" data-part="cape">
+    <polygon points="182,192 338,192 384,648 136,648" fill="#E2E8F0" />
+    <polygon points="196,198 324,198 358,632 162,632" fill="#F8FAFC" />
+  </g>
+  <g id="marc-spector-legs" data-part="legs">
+    <polygon points="220,398 254,398 248,546 212,546" fill="#CBD5E1" />
+    <polygon points="212,546 248,546 244,658 206,658" fill="#94A3B8" />
+    <path d="M196,658 L246,658 L248,682 L188,682 Z" fill="#64748B" />
+    <polygon points="266,398 300,398 308,546 272,546" fill="#CBD5E1" />
+    <polygon points="272,546 308,546 314,658 276,658" fill="#94A3B8" />
+    <path d="M274,658 L324,658 L332,682 L272,682 Z" fill="#64748B" />
+  </g>
+  <g id="marc-spector-torso" data-part="torso">
+    <polygon points="194,188 326,188 310,400 210,400" fill="#F1F5F9" />
+    <line x1="204" y1="224" x2="316" y2="236" stroke="#CBD5E1" stroke-width="5" />
+    <line x1="208" y1="274" x2="312" y2="262" stroke="#CBD5E1" stroke-width="5" />
+    <path d="M268,224 A20,20 0 1,0 268,264 A15,15 0 1,1 268,224 Z" fill="#F59E0B" />
+    <rect x="210" y="346" width="100" height="18" rx="4" fill="#94A3B8" />
+  </g>
+  <g id="marc-spector-left-arm" data-part="arm-l">
+    <polygon points="194,194 212,216 176,320 150,312" fill="#E2E8F0" />
+    <polygon points="150,312 176,320 164,400 140,394" fill="#CBD5E1" />
+    <circle cx="150" cy="408" r="12" fill="#94A3B8" />
+  </g>
+  <g id="marc-spector-right-arm" data-part="arm-r">
+    <polygon points="326,194 308,216 344,320 370,312" fill="#E2E8F0" />
+    <polygon points="344,320 370,312 380,394 356,400" fill="#CBD5E1" />
+    <circle cx="370" cy="408" r="12" fill="#94A3B8" />
+    <path d="M386,374 A24,24 0 1,0 386,426 A16,16 0 1,1 386,374 Z" fill="#F59E0B" />
+  </g>
+  <g id="marc-spector-head" data-part="head">
+    <path d="M206,104 C206,56 314,56 314,104 L322,190 L198,190 Z" fill="#F8FAFC" />
+    <path d="M226,104 C226,76 294,76 294,104 L290,148 C288,162 276,172 260,172 C244,172 232,162 230,148 Z" fill="#334155" />
+    <polygon points="236,118 254,122 238,126" fill="#FFFFFF" />
+    <polygon points="284,118 266,122 282,126" fill="#FFFFFF" />
+  </g>
+</svg>

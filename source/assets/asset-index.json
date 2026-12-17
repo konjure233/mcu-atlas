@@ -1,0 +1,462 @@
+{
+  "version": "0.2.1",
+  "count": 57,
+  "assets": [
+    {
+      "node_id": "alexei-shostakov",
+      "label": "阿列克谢·肖斯塔科夫",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/alexei-shostakov-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2433
+    },
+    {
+      "node_id": "ava-starr",
+      "label": "艾娃·斯塔尔",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/ava-starr-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2204
+    },
+    {
+      "node_id": "ben-grimm",
+      "label": "本·格林",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/ben-grimm-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2307
+    },
+    {
+      "node_id": "bob-reynolds",
+      "label": "鲍勃·雷诺兹",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/bob-reynolds-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2447
+    },
+    {
+      "node_id": "bruce-banner",
+      "label": "布鲁斯·班纳",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/bruce-banner-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2982
+    },
+    {
+      "node_id": "bucky-barnes",
+      "label": "巴基·巴恩斯",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/bucky-barnes-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2627
+    },
+    {
+      "node_id": "carol-danvers",
+      "label": "卡罗尔·丹弗斯",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/carol-danvers-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2229
+    },
+    {
+      "node_id": "cassie-lang",
+      "label": "凯西·朗",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/cassie-lang-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2105
+    },
+    {
+      "node_id": "charles-xavier",
+      "label": "查尔斯·泽维尔",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/charles-xavier-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2263
+    },
+    {
+      "node_id": "clint-barton",
+      "label": "克林特·巴顿",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/clint-barton-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 3378
+    },
+    {
+      "node_id": "drax",
+      "label": "德拉克斯",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/drax-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2199
+    },
+    {
+      "node_id": "erik-lehnsherr",
+      "label": "埃里克·兰谢尔",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/erik-lehnsherr-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2613
+    },
+    {
+      "node_id": "gamora",
+      "label": "卡魔拉",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/gamora-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2263
+    },
+    {
+      "node_id": "groot",
+      "label": "格鲁特",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/groot-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2205
+    },
+    {
+      "node_id": "hank-mccoy",
+      "label": "汉克·麦科伊",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/hank-mccoy-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2129
+    },
+    {
+      "node_id": "hope-van-dyne",
+      "label": "霍普·范·戴因",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/hope-van-dyne-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2518
+    },
+    {
+      "node_id": "james-rhodes",
+      "label": "詹姆斯·罗德",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/james-rhodes-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2153
+    },
+    {
+      "node_id": "joaquin-torres",
+      "label": "华金·托雷斯",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/joaquin-torres-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2410
+    },
+    {
+      "node_id": "john-walker",
+      "label": "约翰·沃克",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/john-walker-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2177
+    },
+    {
+      "node_id": "johnny-storm",
+      "label": "强尼·斯通",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/johnny-storm-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2038
+    },
+    {
+      "node_id": "kurt-wagner",
+      "label": "科特·瓦格纳",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/kurt-wagner-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2488
+    },
+    {
+      "node_id": "loki-sacred",
+      "label": "洛基（主线宇宙）",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/loki-sacred-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2881
+    },
+    {
+      "node_id": "loki-tva",
+      "label": "洛基（2012 分支 / TVA 变体）",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/loki-tva-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2942
+    },
+    {
+      "node_id": "mantis",
+      "label": "螳螂女",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/mantis-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2432
+    },
+    {
+      "node_id": "mbaku",
+      "label": "姆巴库",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/mbaku-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2055
+    },
+    {
+      "node_id": "namor",
+      "label": "纳摩",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/namor-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2755
+    },
+    {
+      "node_id": "namora",
+      "label": "纳摩拉",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/namora-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2180
+    },
+    {
+      "node_id": "natasha-romanoff",
+      "label": "娜塔莎·罗曼诺夫",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/natasha-romanoff-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2878
+    },
+    {
+      "node_id": "nebula",
+      "label": "星云",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/nebula-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2203
+    },
+    {
+      "node_id": "nick-fury",
+      "label": "尼克·弗瑞",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/nick-fury-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2543
+    },
+    {
+      "node_id": "okoye",
+      "label": "奥克耶",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/okoye-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2112
+    },
+    {
+      "node_id": "peggy-carter",
+      "label": "佩吉·卡特",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/peggy-carter-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2198
+    },
+    {
+      "node_id": "peter-parker",
+      "label": "彼得·帕克",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/peter-parker-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2530
+    },
+    {
+      "node_id": "peter-quill",
+      "label": "彼得·奎尔",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/peter-quill-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2597
+    },
+    {
+      "node_id": "raven-darkholme",
+      "label": "瑞雯·达克霍姆",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/raven-darkholme-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2110
+    },
+    {
+      "node_id": "reed-richards",
+      "label": "里德·理查兹",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/reed-richards-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2574
+    },
+    {
+      "node_id": "remy-lebeau",
+      "label": "雷米·勒博",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/remy-lebeau-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2979
+    },
+    {
+      "node_id": "rocket",
+      "label": "火箭浣熊",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/rocket-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2368
+    },
+    {
+      "node_id": "sam-wilson",
+      "label": "山姆·威尔逊",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/sam-wilson-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 3475
+    },
+    {
+      "node_id": "scott-lang",
+      "label": "斯科特·朗",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/scott-lang-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 3117
+    },
+    {
+      "node_id": "scott-summers",
+      "label": "斯科特·萨默斯",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/scott-summers-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2777
+    },
+    {
+      "node_id": "shang-chi",
+      "label": "尚气",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/shang-chi-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2691
+    },
+    {
+      "node_id": "shuri",
+      "label": "苏睿",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/shuri-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2433
+    },
+    {
+      "node_id": "stephen-strange",
+      "label": "史蒂芬·斯特兰奇",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/stephen-strange-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 3124
+    },
+    {
+      "node_id": "steve-rogers",
+      "label": "史蒂夫·罗杰斯",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/steve-rogers-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 3693
+    },
+    {
+      "node_id": "sue-storm",
+      "label": "苏·斯通",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/sue-storm-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2400
+    },
+    {
+      "node_id": "tchalla",
+      "label": "特查拉",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/tchalla-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2660
+    },
+    {
+      "node_id": "thanos",
+      "label": "灭霸",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/thanos-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 3148
+    },
+    {
+      "node_id": "thor",
+      "label": "索尔",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/thor-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 3030
+    },
+    {
+      "node_id": "tony-stark",
+      "label": "托尼·斯塔克",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/tony-stark-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 3779
+    },
+    {
+      "node_id": "ultron",
+      "label": "奥创",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/ultron-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2221
+    },
+    {
+      "node_id": "valkyrie",
+      "label": "瓦尔基里",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/valkyrie-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2411
+    },
+    {
+      "node_id": "victor-von-doom",
+      "label": "维克多·冯·杜姆",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/victor-von-doom-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 3159
+    },
+    {
+      "node_id": "vision",
+      "label": "幻视",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/vision-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2529
+    },
+    {
+      "node_id": "wanda-maximoff",
+      "label": "旺达·马克西莫夫",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/wanda-maximoff-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 3013
+    },
+    {
+      "node_id": "wong",
+      "label": "王",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/wong-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 1978
+    },
+    {
+      "node_id": "yelena-belova",
+      "label": "叶莲娜·贝洛娃",
+      "status": "verified",
+      "asset_path": "assets/standing-svg-minimal/yelena-belova-standing.svg",
+      "viewBox": "0 0 520 720",
+      "bytes": 2888
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="hela-cape" data-part="cape">
+    <polygon points="188,194 332,194 368,648 152,648" fill="#064E3B" />
+  </g>
+  <g id="hela-legs" data-part="legs">
+    <polygon points="222,398 254,398 248,544 214,544" fill="#09090B" />
+    <polygon points="214,544 248,544 244,658 206,658" fill="#065F46" />
+    <path d="M196,658 L246,658 L248,682 L188,682 Z" fill="#020617" />
+    <polygon points="266,398 298,398 306,544 272,544" fill="#09090B" />
+    <polygon points="272,544 306,544 314,658 276,658" fill="#065F46" />
+    <path d="M274,658 L324,658 L332,682 L272,682 Z" fill="#020617" />
+  </g>
+  <g id="hela-torso" data-part="torso">
+    <polygon points="196,188 324,188 306,400 214,400" fill="#09090B" />
+    <polygon points="216,204 260,260 304,204 294,280 260,340 226,280" fill="#059669" />
+    <polygon points="244,244 276,244 260,318" fill="#34D399" />
+  </g>
+  <g id="hela-left-arm" data-part="arm-l">
+    <polygon points="196,194 214,216 176,320 150,312" fill="#09090B" />
+    <polygon points="150,312 176,320 164,400 140,394" fill="#065F46" />
+    <circle cx="150" cy="408" r="12" fill="#F1F5F9" />
+  </g>
+  <g id="hela-right-arm" data-part="arm-r">
+    <polygon points="324,194 306,216 344,320 370,312" fill="#09090B" />
+    <polygon points="344,320 370,312 380,394 356,400" fill="#065F46" />
+    <circle cx="370" cy="408" r="12" fill="#F1F5F9" />
+    <polygon points="376,396 444,210 454,218 386,404" fill="#18181B" />
+    <polygon points="382,384 442,224 446,228 386,388" fill="#10B981" />
+  </g>
+  <g id="hela-head" data-part="head">
+    <polygon points="234,94 176,28 192,24 244,82" fill="#09090B" />
+    <polygon points="228,102 152,66 160,54 236,92" fill="#09090B" />
+    <polygon points="286,94 344,28 328,24 276,82" fill="#09090B" />
+    <polygon points="292,102 368,66 360,54 284,92" fill="#09090B" />
+    <polygon points="250,82 260,34 270,82" fill="#09090B" />
+    <rect x="246" y="156" width="28" height="34" rx="10" fill="#F8FAFC" />
+    <path d="M226,102 C226,74 294,74 294,102 L290,146 C288,162 276,172 260,172 C244,172 232,162 230,146 Z" fill="#F8FAFC" />
+    <path d="M224,100 C236,74 284,74 296,100 L286,96 L234,96 Z" fill="#09090B" />
+    <circle cx="245" cy="122" r="4" fill="#09090B" />
+    <circle cx="275" cy="122" r="4" fill="#09090B" />
+  </g>
+</svg>

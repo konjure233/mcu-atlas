@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="natasha-romanoff-legs" data-part="legs">
+    <polygon points="222,386 254,386 248,546 218,546" fill="#1E293B" />
+    <polygon points="266,386 298,386 302,546 272,546" fill="#273449" />
+    <polygon points="218,546 248,546 244,656 214,656" fill="#0F172A" />
+    <path d="M206,656 L246,656 L246,682 L198,682 C198,670 202,662 206,656 Z" fill="#090D16" />
+    <polygon points="272,546 302,546 306,656 276,656" fill="#111827" />
+    <path d="M274,656 L314,656 C318,662 322,670 322,682 L274,682 Z" fill="#0F172A" />
+  </g>
+  <g id="natasha-romanoff-torso" data-part="torso">
+    <polygon points="200,192 320,192 300,322 308,388 212,388 220,322" fill="#1E293B" />
+    <polygon points="200,192 260,192 260,388 212,388 220,322" fill="#141C2B" />
+    <polygon points="218,200 256,216 256,312 226,312" fill="#273449" />
+    <polygon points="302,200 264,216 264,312 294,312" fill="#334155" />
+    <rect x="212" y="344" width="96" height="18" rx="4" fill="#0F172A" />
+    <polygon points="250,342 270,342 260,353 270,364 250,364 260,353" fill="#DC2626" />
+  </g>
+  <g id="natasha-romanoff-left-arm" data-part="arm-l">
+    <path d="M202,198 L176,208 L166,304 L194,304 Z" fill="#141C2B" />
+    <path d="M166,304 L194,304 L182,388 L158,384 Z" fill="#1E293B" />
+    <rect x="160" y="362" width="24" height="12" rx="3" fill="#64748B" />
+    <circle cx="168" cy="396" r="12" fill="#F1C7A8" />
+    <polygon points="164,394 174,398 140,492 130,488" fill="#475569" />
+    <polygon points="136,474 146,478 140,492 130,488" fill="#38BDF8" />
+  </g>
+  <g id="natasha-romanoff-right-arm" data-part="arm-r">
+    <path d="M318,198 L344,208 L354,304 L326,304 Z" fill="#1E293B" />
+    <path d="M326,304 L354,304 L362,384 L338,388 Z" fill="#273449" />
+    <rect x="336" y="362" width="24" height="12" rx="3" fill="#94A3B8" />
+    <circle cx="352" cy="396" r="12" fill="#F5D0B5" />
+    <polygon points="346,398 356,394 390,488 380,492" fill="#64748B" />
+    <polygon points="374,478 384,474 390,488 380,492" fill="#38BDF8" />
+  </g>
+  <g id="natasha-romanoff-head" data-part="head">
+    <path d="M214,102 C214,56 306,56 306,102 L314,198 L206,198 Z" fill="#9A3412" />
+    <rect x="246" y="152" width="28" height="36" rx="8" fill="#E8B897" />
+    <path d="M228,104 C228,70 292,70 292,104 L288,146 C284,162 272,168 260,168 C248,168 236,162 232,146 Z" fill="#F5D0B5" />
+    <path d="M224,102 C226,64 294,64 296,102 L280,92 L248,96 L228,118 Z" fill="#B45309" />
+    <rect x="244" y="118" width="9" height="4" rx="2" fill="#1E293B" />
+    <rect x="267" y="118" width="9" height="4" rx="2" fill="#1E293B" />
+    <rect x="252" y="148" width="16" height="4" rx="2" fill="#BE123C" />
+  </g>
+</svg>

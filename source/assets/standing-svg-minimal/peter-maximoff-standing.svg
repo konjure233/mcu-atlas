@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="peter-maximoff-fx" data-part="prop">
+    <!-- Silver supersonic speed streaks -->
+    <polygon points="82,236 184,222 176,236 74,248" fill="#CBD5E1" opacity="0.72"/>
+    <polygon points="68,312 172,298 164,312 60,324" fill="#94A3B8" opacity="0.58"/>
+    <polygon points="338,264 442,250 434,264 330,276" fill="#CBD5E1" opacity="0.72"/>
+  </g>
+  <g id="peter-maximoff-legs" data-part="legs">
+    <polygon points="218,400 254,400 248,554 212,554" fill="#1E293B"/>
+    <polygon points="212,554 248,554 244,658 208,658" fill="#0F172A"/>
+    <path d="M196,658 L246,658 L248,682 L190,682 Z" fill="#E2E8F0"/>
+    <polygon points="266,400 302,400 308,554 272,554" fill="#1E293B"/>
+    <polygon points="272,554 308,554 314,658 276,658" fill="#0F172A"/>
+    <path d="M274,658 L324,658 L330,682 L272,682 Z" fill="#E2E8F0"/>
+  </g>
+  <g id="peter-maximoff-torso" data-part="torso">
+    <!-- Iconic reflective silver jacket over graphic tee -->
+    <polygon points="192,190 328,190 310,402 210,402" fill="#CBD5E1"/>
+    <polygon points="236,192 284,192 280,382 240,382" fill="#334155"/>
+    <polygon points="248,256 272,256 260,236" fill="none" stroke="#F8FAFC" stroke-width="3"/>
+    <rect x="210" y="352" width="100" height="16" rx="4" fill="#18181B"/>
+  </g>
+  <g id="peter-maximoff-left-arm" data-part="arm-l">
+    <polygon points="192,194 210,218 174,324 146,316" fill="#CBD5E1"/>
+    <polygon points="146,316 174,324 162,400 138,394" fill="#94A3B8"/>
+    <circle cx="148" cy="408" r="12" fill="#FDBA74"/>
+  </g>
+  <g id="peter-maximoff-right-arm" data-part="arm-r">
+    <polygon points="328,194 310,218 346,324 374,316" fill="#CBD5E1"/>
+    <polygon points="346,324 374,316 382,394 358,400" fill="#94A3B8"/>
+    <circle cx="372" cy="408" r="12" fill="#FDBA74"/>
+  </g>
+  <g id="peter-maximoff-head" data-part="head">
+    <rect x="246" y="156" width="28" height="34" rx="10" fill="#FDBA74"/>
+    <path d="M224,102 C224,72 296,72 296,102 L292,148 C290,164 276,174 260,174 C244,174 230,164 228,148 Z" fill="#FDBA74"/>
+    <!-- Silver swept hair + pushed-up goggles -->
+    <path d="M218,104 C222,60 298,60 302,104 L288,92 L232,92 Z" fill="#E2E8F0"/>
+    <rect x="228" y="84" width="26" height="14" rx="6" fill="#18181B" stroke="#94A3B8" stroke-width="3"/>
+    <rect x="266" y="84" width="26" height="14" rx="6" fill="#18181B" stroke="#94A3B8" stroke-width="3"/>
+    <circle cx="246" cy="122" r="4" fill="#18181B"/>
+    <circle cx="274" cy="122" r="4" fill="#18181B"/>
+  </g>
+</svg>

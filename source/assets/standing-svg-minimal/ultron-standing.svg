@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="ultron-legs" data-part="legs">
+    <polygon points="206,404 252,404 242,544 196,544" fill="#64748B" />
+    <polygon points="196,544 242,544 238,654 190,654" fill="#475569" />
+    <polygon points="178,654 244,654 248,682 170,682" fill="#334155" />
+    <polygon points="268,404 314,404 324,544 278,544" fill="#475569" />
+    <polygon points="278,544 324,544 330,654 282,654" fill="#64748B" />
+    <polygon points="276,654 342,654 350,682 272,682" fill="#334155" />
+  </g>
+  <g id="ultron-torso" data-part="torso">
+    <polygon points="158,176 362,176 328,408 192,408" fill="#64748B" />
+    <polygon points="158,176 260,176 260,408 192,408" fill="#475569" />
+    <polygon points="196,204 324,204 304,300 216,300" fill="#94A3B8" />
+    <polygon points="236,226 284,226 274,264 246,264" fill="#1E293B" />
+    <rect x="248" y="236" width="24" height="16" rx="4" fill="#EF4444" />
+    <circle cx="260" cy="244" r="24" fill="#EF4444" fill-opacity="0.24" />
+  </g>
+  <g id="ultron-left-arm" data-part="arm-l">
+    <polygon points="158,184 188,214 150,336 112,324" fill="#64748B" />
+    <polygon points="112,324 150,336 140,424 102,414" fill="#475569" />
+    <circle cx="118" cy="434" r="18" fill="#334155" />
+  </g>
+  <g id="ultron-right-arm" data-part="arm-r">
+    <polygon points="362,184 332,214 370,336 408,324" fill="#94A3B8" />
+    <polygon points="370,336 408,324 418,414 380,424" fill="#64748B" />
+    <circle cx="402" cy="434" r="18" fill="#334155" />
+  </g>
+  <g id="ultron-head" data-part="head">
+    <rect x="240" y="150" width="40" height="32" rx="6" fill="#334155" />
+    <polygon points="222,68 298,68 310,124 290,166 230,166 210,124" fill="#94A3B8" />
+    <polygon points="210,104 196,120 214,136" fill="#475569" />
+    <polygon points="310,104 324,120 306,136" fill="#475569" />
+    <polygon points="232,140 288,140 278,158 242,158" fill="#1E293B" />
+    <polygon points="228,110 254,116 250,124 230,120" fill="#EF4444" />
+    <polygon points="292,110 266,116 270,124 290,120" fill="#EF4444" />
+  </g>
+</svg>

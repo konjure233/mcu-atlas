@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="wong-legs" data-part="legs">
+    <polygon points="212,412 254,412 248,654 202,654" fill="#450A0A" />
+    <path d="M190,654 L248,654 L250,682 L180,682 C180,668 184,658 190,654 Z" fill="#18181B" />
+    <polygon points="266,412 308,412 318,654 272,654" fill="#7F1D1D" />
+    <path d="M272,654 L330,654 C336,658 340,668 340,682 L270,682 Z" fill="#18181B" />
+  </g>
+  <g id="wong-torso" data-part="torso">
+    <polygon points="178,184 342,184 328,432 192,432" fill="#7F1D1D" />
+    <polygon points="178,184 260,184 260,432 192,432" fill="#991B1B" />
+    <polygon points="204,192 238,192 314,366 282,366" fill="#D97706" />
+    <rect x="196" y="346" width="128" height="24" rx="4" fill="#78350F" />
+  </g>
+  <g id="wong-left-arm" data-part="arm-l">
+    <polygon points="178,192 204,216 170,314 142,304" fill="#7F1D1D" />
+    <polygon points="142,304 170,314 134,352 114,338" fill="#450A0A" />
+    <circle cx="122" cy="348" r="14" fill="#E8BEA2" />
+    <circle cx="108" cy="348" r="34" fill="#F59E0B" fill-opacity="0.18" stroke="#F59E0B" stroke-width="4" />
+  </g>
+  <g id="wong-right-arm" data-part="arm-r">
+    <polygon points="342,192 316,216 350,314 378,304" fill="#991B1B" />
+    <polygon points="350,314 378,304 406,338 386,352" fill="#450A0A" />
+    <circle cx="398" cy="348" r="14" fill="#E8BEA2" />
+    <circle cx="412" cy="348" r="34" fill="#F59E0B" fill-opacity="0.18" stroke="#F59E0B" stroke-width="4" />
+  </g>
+  <g id="wong-head" data-part="head">
+    <rect x="242" y="152" width="36" height="34" rx="10" fill="#D9A78A" />
+    <ellipse cx="260" cy="116" rx="40" ry="48" fill="#E8BEA2" />
+    <path d="M242,146 C246,162 274,162 278,146 L272,154 C266,160 254,160 248,154 Z" fill="#18181B" />
+    <circle cx="245" cy="120" r="3.5" fill="#18181B" />
+    <circle cx="275" cy="120" r="3.5" fill="#18181B" />
+  </g>
+</svg>

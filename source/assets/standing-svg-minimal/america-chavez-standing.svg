@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="america-chavez-legs" data-part="legs">
+    <polygon points="220,408 254,408 248,556 214,556" fill="#1E3A8A"/>
+    <polygon points="214,556 248,556 244,658 210,658" fill="#1E40AF"/>
+    <path d="M198,658 L246,658 L248,682 L192,682 Z" fill="#DC2626"/>
+    <polygon points="266,408 300,408 306,556 272,556" fill="#1E3A8A"/>
+    <polygon points="272,556 306,556 312,658 276,658" fill="#1E40AF"/>
+    <path d="M274,658 L322,658 L328,682 L272,682 Z" fill="#DC2626"/>
+  </g>
+  <g id="america-chavez-torso" data-part="torso">
+    <!-- Iconic Blue Star Denim Jacket -->
+    <polygon points="196,200 324,200 306,410 214,410" fill="#2563EB"/>
+    <rect x="238" y="200" width="44" height="206" fill="#F8FAFC"/>
+    <rect x="238" y="246" width="44" height="14" fill="#DC2626"/>
+    <rect x="238" y="280" width="44" height="14" fill="#DC2626"/>
+    <polygon points="260,214 265,228 280,228 268,236 272,250 260,242 248,250 252,236 240,228 255,228" fill="#1D4ED8"/>
+  </g>
+  <g id="america-chavez-left-arm" data-part="arm-l">
+    <polygon points="196,204 212,226 176,330 150,322" fill="#2563EB"/>
+    <polygon points="150,322 176,330 164,404 140,398" fill="#1D4ED8"/>
+    <circle cx="150" cy="410" r="12" fill="#D97706"/>
+  </g>
+  <g id="america-chavez-right-arm" data-part="arm-r">
+    <polygon points="324,204 308,226 344,330 370,322" fill="#2563EB"/>
+    <polygon points="344,330 370,322 380,398 356,404" fill="#1D4ED8"/>
+    <circle cx="370" cy="410" r="12" fill="#D97706"/>
+    <!-- Glowing Star Multiverse Portal locked to right fist -->
+    <polygon points="396,356 406,386 438,386 412,404 422,434 396,416 370,434 380,404 354,386 386,386" fill="#38BDF8" fill-opacity="0.35" stroke="#E0F2FE" stroke-width="3"/>
+  </g>
+  <g id="america-chavez-head" data-part="head">
+    <path d="M210,118 C208,74 312,74 310,118 L320,200 L200,200 Z" fill="#18181B"/>
+    <rect x="246" y="164" width="28" height="34" rx="10" fill="#D97706"/>
+    <path d="M226,114 C226,84 294,84 294,114 L290,156 C288,172 274,182 260,182 C246,182 232,172 230,156 Z" fill="#D97706"/>
+    <circle cx="246" cy="132" r="4" fill="#18181B"/>
+    <circle cx="274" cy="132" r="4" fill="#18181B"/>
+  </g>
+</svg>

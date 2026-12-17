@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="pietro-maximoff-fx" data-part="prop">
+    <polygon points="104,240 190,224 182,238 96,252" fill="#38BDF8" opacity="0.65" />
+    <polygon points="90,300 176,288 168,302 82,314" fill="#7DD3FC" opacity="0.5" />
+    <polygon points="340,260 424,246 416,260 332,272" fill="#38BDF8" opacity="0.55" />
+  </g>
+  <g id="pietro-maximoff-legs" data-part="legs">
+    <polygon points="222,396 254,396 246,544 212,544" fill="#1E293B" />
+    <polygon points="212,544 246,544 240,656 204,656" fill="#0F172A" />
+    <path d="M194,656 L244,656 L246,682 L186,682 Z" fill="#38BDF8" />
+    <polygon points="266,396 298,396 308,544 274,544" fill="#1E293B" />
+    <polygon points="274,544 308,544 316,656 280,656" fill="#0F172A" />
+    <path d="M276,656 L326,656 L334,682 L274,682 Z" fill="#38BDF8" />
+  </g>
+  <g id="pietro-maximoff-torso" data-part="torso">
+    <polygon points="196,188 324,188 308,398 212,398" fill="#0284C7" />
+    <polygon points="204,218 260,266 316,218 312,246 260,296 208,246" fill="#E0F2FE" />
+    <polygon points="220,310 300,310 294,396 226,396" fill="#0369A1" />
+  </g>
+  <g id="pietro-maximoff-left-arm" data-part="arm-l">
+    <polygon points="196,194 214,216 176,318 150,310" fill="#0284C7" />
+    <polygon points="150,310 176,318 164,398 140,392" fill="#0369A1" />
+    <circle cx="150" cy="408" r="12" fill="#FDBA74" />
+  </g>
+  <g id="pietro-maximoff-right-arm" data-part="arm-r">
+    <polygon points="324,194 306,216 344,318 370,310" fill="#0284C7" />
+    <polygon points="344,318 370,310 380,392 356,398" fill="#0369A1" />
+    <circle cx="370" cy="408" r="12" fill="#FDBA74" />
+  </g>
+  <g id="pietro-maximoff-head" data-part="head">
+    <rect x="246" y="154" width="28" height="34" rx="10" fill="#FDBA74" />
+    <path d="M224,104 C224,72 296,72 296,104 L292,146 C290,162 276,172 260,172 C244,172 230,162 228,146 Z" fill="#FDBA74" />
+    <path d="M218,108 C218,62 298,58 304,102 L292,90 L264,84 L234,94 Z" fill="#E2E8F0" />
+    <circle cx="245" cy="122" r="3.5" fill="#0F172A" />
+    <circle cx="275" cy="122" r="3.5" fill="#0F172A" />
+  </g>
+</svg>

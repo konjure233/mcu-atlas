@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="valkyrie-cape" data-part="cape">
+    <polygon points="184,186 336,186 380,624 140,624" fill="#1D4ED8" />
+    <polygon points="184,186 244,186 198,624 140,624" fill="#2563EB" />
+    <polygon points="276,186 336,186 380,624 322,624" fill="#1E40AF" />
+  </g>
+  <g id="valkyrie-legs" data-part="legs">
+    <polygon points="222,398 254,398 248,542 214,542" fill="#E2E8F0" />
+    <polygon points="214,542 248,542 244,656 206,656" fill="#94A3B8" />
+    <path d="M196,656 L246,656 L248,682 L188,682 C188,668 192,660 196,656 Z" fill="#334155" />
+    <polygon points="266,398 298,398 306,542 272,542" fill="#CBD5E1" />
+    <polygon points="272,542 306,542 314,656 276,656" fill="#94A3B8" />
+    <path d="M274,656 L324,656 C328,660 332,668 332,682 L272,682 Z" fill="#334155" />
+  </g>
+  <g id="valkyrie-torso" data-part="torso">
+    <polygon points="196,188 324,188 308,398 212,398" fill="#F8FAFC" />
+    <polygon points="212,200 308,200 294,344 226,344" fill="#CBD5E1" />
+    <circle cx="234" cy="232" r="10" fill="#64748B" />
+    <circle cx="286" cy="232" r="10" fill="#64748B" />
+    <rect x="212" y="346" width="96" height="18" rx="4" fill="#D97706" />
+  </g>
+  <g id="valkyrie-left-arm" data-part="arm-l">
+    <polygon points="196,194 214,216 178,318 152,310" fill="#F8FAFC" />
+    <polygon points="152,310 178,318 166,400 142,394" fill="#94A3B8" />
+    <circle cx="152" cy="408" r="12" fill="#8C5A3C" />
+  </g>
+  <g id="valkyrie-right-arm" data-part="arm-r">
+    <polygon points="324,194 306,216 342,318 368,310" fill="#E2E8F0" />
+    <polygon points="342,318 368,310 378,394 354,400" fill="#94A3B8" />
+    <circle cx="368" cy="408" r="12" fill="#8C5A3C" />
+    <polygon points="376,394 426,204 436,208 386,398" fill="#E2E8F0" />
+    <rect x="358" y="392" width="38" height="8" rx="3" fill="#D97706" transform="rotate(15 377 396)" />
+  </g>
+  <g id="valkyrie-head" data-part="head">
+    <path d="M214,98 C210,56 310,56 306,98 L314,174 L206,174 Z" fill="#18181B" />
+    <rect x="246" y="154" width="28" height="34" rx="10" fill="#7C4A2D" />
+    <path d="M226,102 C226,74 294,74 294,102 L290,144 C288,160 276,170 260,170 C244,170 232,160 230,144 Z" fill="#8C5A3C" />
+    <circle cx="245" cy="122" r="3.5" fill="#09090B" />
+    <circle cx="275" cy="122" r="3.5" fill="#09090B" />
+  </g>
+</svg>

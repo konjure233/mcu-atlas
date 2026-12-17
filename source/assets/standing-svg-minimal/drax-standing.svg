@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="drax-legs" data-part="legs">
+    <polygon points="208,402 252,402 244,544 198,544" fill="#27272A" />
+    <polygon points="198,544 244,544 240,654 192,654" fill="#18181B" />
+    <path d="M182,654 L242,654 L244,682 L172,682 C172,668 176,658 182,654 Z" fill="#09090B" />
+    <polygon points="268,402 312,402 322,544 276,544" fill="#18181B" />
+    <polygon points="276,544 322,544 328,654 280,654" fill="#27272A" />
+    <path d="M278,654 L338,654 C344,658 348,668 348,682 L276,682 Z" fill="#09090B" />
+  </g>
+  <g id="drax-torso" data-part="torso">
+    <polygon points="164,176 356,176 326,406 194,406" fill="#64748B" />
+    <polygon points="164,176 260,176 260,406 194,406" fill="#475569" />
+    <path d="M188,208 Q224,248 260,218 Q296,248 332,208" fill="none" stroke="#DC2626" stroke-width="10" stroke-linecap="round" />
+    <path d="M204,274 L260,316 L316,274" fill="none" stroke="#B91C1C" stroke-width="9" stroke-linecap="round" />
+    <rect x="194" y="352" width="132" height="22" rx="4" fill="#7F1D1D" />
+  </g>
+  <g id="drax-left-arm" data-part="arm-l">
+    <polygon points="164,186 196,216 156,332 118,320" fill="#475569" />
+    <polygon points="118,320 156,332 146,418 110,408" fill="#64748B" />
+    <circle cx="126" cy="426" r="16" fill="#475569" />
+    <path d="M122,424 L74,486 L96,496 L134,434 Z" fill="#CBD5E1" />
+  </g>
+  <g id="drax-right-arm" data-part="arm-r">
+    <polygon points="356,186 324,216 364,332 402,320" fill="#64748B" />
+    <polygon points="364,332 402,320 410,408 374,418" fill="#475569" />
+    <circle cx="394" cy="426" r="16" fill="#64748B" />
+    <path d="M398,424 L446,486 L424,496 L386,434 Z" fill="#CBD5E1" />
+  </g>
+  <g id="drax-head" data-part="head">
+    <rect x="240" y="150" width="40" height="34" rx="10" fill="#475569" />
+    <ellipse cx="260" cy="114" rx="40" ry="48" fill="#64748B" />
+    <path d="M226,94 L260,108 L294,94" fill="none" stroke="#DC2626" stroke-width="6" />
+    <circle cx="245" cy="122" r="3.5" fill="#09090B" />
+    <circle cx="275" cy="122" r="3.5" fill="#09090B" />
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+<g id="cassie-lang-fx" data-part="prop">
+    <ellipse cx="260" cy="676" rx="108" ry="15" fill="none" stroke="#A855F7" stroke-width="3" stroke-dasharray="10 8"/>
+  </g>
+  <g id="cassie-lang-legs" data-part="legs">
+    <polygon points="222,398 254,398 248,542 214,542" fill="#581C87"/>
+    <polygon points="214,542 248,542 244,656 206,656" fill="#27272A"/>
+    <path d="M196,656 L246,656 L248,682 L188,682 C188,668 192,660 196,656 Z" fill="#18181B"/>
+    <polygon points="266,398 298,398 306,542 272,542" fill="#6B21A8"/>
+    <polygon points="272,542 306,542 314,656 276,656" fill="#18181B"/>
+    <path d="M274,656 L324,656 C328,660 332,668 332,682 L272,682 Z" fill="#18181B"/>
+  </g>
+  <g id="cassie-lang-torso" data-part="torso">
+    <polygon points="198,188 322,188 306,398 214,398" fill="#6B21A8"/>
+    <polygon points="214,196 306,196 292,350 228,350" fill="#7E22CE"/>
+    <circle cx="260" cy="242" r="14" fill="#CBD5E1"/>
+    <circle cx="260" cy="242" r="7" fill="#C084FC"/>
+    <rect x="214" y="348" width="92" height="18" rx="4" fill="#94A3B8"/>
+  </g>
+  <g id="cassie-lang-left-arm" data-part="arm-l">
+    <polygon points="198,194 214,216 178,320 154,312" fill="#6B21A8"/>
+    <polygon points="154,312 178,320 168,402 144,396" fill="#27272A"/>
+    <circle cx="154" cy="408" r="12" fill="#581C87"/>
+  </g>
+  <g id="cassie-lang-right-arm" data-part="arm-r">
+    <polygon points="322,194 306,216 342,320 366,312" fill="#7E22CE"/>
+    <polygon points="342,320 366,312 376,396 352,402" fill="#18181B"/>
+    <circle cx="366" cy="408" r="12" fill="#581C87"/>
+  </g>
+  <g id="cassie-lang-head" data-part="head">
+    <path d="M234,76 L220,46" stroke="#CBD5E1" stroke-width="5" stroke-linecap="round"/>
+    <path d="M286,76 L300,46" stroke="#CBD5E1" stroke-width="5" stroke-linecap="round"/>
+    <rect x="244" y="154" width="32" height="32" rx="10" fill="#27272A"/>
+    <ellipse cx="260" cy="116" rx="38" ry="48" fill="#CBD5E1"/>
+    <polygon points="226,106 256,112 252,130 228,124" fill="#9333EA"/>
+    <polygon points="294,106 264,112 268,130 292,124" fill="#A855F7"/>
+  </g>
+</svg>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="wilson-fisk-legs" data-part="legs">
+    <polygon points="194,404 254,404 248,556 188,556" fill="#E2E8F0"/>
+    <polygon points="188,556 248,556 244,658 184,658" fill="#CBD5E1"/>
+    <path d="M170,658 L246,658 L248,684 L164,684 Z" fill="#18181B"/>
+    <polygon points="266,404 326,404 332,556 272,556" fill="#E2E8F0"/>
+    <polygon points="272,556 332,556 336,658 276,658" fill="#CBD5E1"/>
+    <path d="M274,658 L350,658 L356,684 L272,684 Z" fill="#18181B"/>
+  </g>
+  <g id="wilson-fisk-torso" data-part="torso">
+    <!-- Massive broad white double-breasted Kingpin suit -->
+    <polygon points="154,176 366,176 346,416 174,416" fill="#F8FAFC"/>
+    <polygon points="228,176 292,176 260,264" fill="#6B21A8"/>
+    <polygon points="252,196 268,196 264,262 256,262" fill="#18181B"/>
+    <rect x="174" y="392" width="172" height="16" fill="#E2E8F0"/>
+  </g>
+  <g id="wilson-fisk-left-arm" data-part="arm-l">
+    <polygon points="154,182 186,214 148,330 112,318" fill="#F1F5F9"/>
+    <polygon points="112,318 148,330 138,412 104,404" fill="#E2E8F0"/>
+    <circle cx="122" cy="420" r="18" fill="#FDBA74"/>
+  </g>
+  <g id="wilson-fisk-right-arm" data-part="arm-r">
+    <polygon points="366,182 334,214 372,330 408,318" fill="#F1F5F9"/>
+    <polygon points="372,330 408,318 416,404 382,412" fill="#E2E8F0"/>
+    <circle cx="398" cy="420" r="18" fill="#FDBA74"/>
+    <!-- Diamond-headed Walking Cane locked to right hand -->
+    <line x1="398" y1="422" x2="404" y2="676" stroke="#18181B" stroke-width="10" stroke-linecap="round"/>
+    <polygon points="398,402 410,414 398,426 386,414" fill="#E0F2FE" stroke="#94A3B8" stroke-width="2"/>
+  </g>
+  <g id="wilson-fisk-head" data-part="head">
+    <rect x="236" y="152" width="48" height="34" rx="10" fill="#FDBA74"/>
+    <!-- Iconic bald broad head -->
+    <path d="M218,98 C218,64 302,64 302,98 L298,148 C294,166 278,176 260,176 C242,176 226,166 222,148 Z" fill="#FDBA74"/>
+    <line x1="234" y1="112" x2="254" y2="116" stroke="#78350F" stroke-width="4"/>
+    <line x1="286" y1="112" x2="266" y2="116" stroke="#78350F" stroke-width="4"/>
+    <circle cx="244" cy="122" r="4" fill="#18181B"/>
+    <circle cx="276" cy="122" r="4" fill="#18181B"/>
+  </g>
+</svg>

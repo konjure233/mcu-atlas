@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="groot-legs" data-part="legs">
+    <polygon points="204,404 252,404 244,548 196,548" fill="#78350F" />
+    <polygon points="196,548 244,548 238,658 188,658" fill="#92400E" />
+    <polygon points="172,658 246,658 250,682 164,682" fill="#451A03" />
+    <polygon points="268,404 316,404 324,548 276,548" fill="#92400E" />
+    <polygon points="276,548 324,548 332,658 282,658" fill="#78350F" />
+    <polygon points="274,658 348,658 356,682 270,682" fill="#451A03" />
+  </g>
+  <g id="groot-torso" data-part="torso">
+    <polygon points="164,174 356,174 324,408 196,408" fill="#92400E" />
+    <polygon points="164,174 260,174 260,408 196,408" fill="#78350F" />
+    <path d="M214,200 L226,380 M260,192 L254,394 M304,204 L294,382" stroke="#451A03" stroke-width="5" stroke-linecap="round" />
+  </g>
+  <g id="groot-left-arm" data-part="arm-l">
+    <polygon points="164,184 196,214 152,340 114,328" fill="#78350F" />
+    <polygon points="114,328 152,340 136,448 98,438" fill="#92400E" />
+  </g>
+  <g id="groot-right-arm" data-part="arm-r">
+    <polygon points="356,184 324,214 368,340 406,328" fill="#92400E" />
+    <polygon points="368,340 406,328 422,438 384,448" fill="#78350F" />
+  </g>
+  <g id="groot-head" data-part="head">
+    <polygon points="218,52 242,80 260,42 278,80 302,52 304,158 282,176 238,176 216,158" fill="#92400E" />
+    <circle cx="244" cy="122" r="7" fill="#1C1917" />
+    <circle cx="276" cy="122" r="7" fill="#1C1917" />
+    <circle cx="246" cy="120" r="2" fill="#F8FAFC" />
+    <circle cx="278" cy="120" r="2" fill="#F8FAFC" />
+    <path d="M248,148 Q260,156 272,148" fill="none" stroke="#451A03" stroke-width="4" stroke-linecap="round" />
+    <ellipse cx="210" cy="64" rx="14" ry="8" fill="#22C55E" transform="rotate(-30 210 64)" />
+    <ellipse cx="310" cy="68" rx="14" ry="8" fill="#16A34A" transform="rotate(30 310 68)" />
+    <ellipse cx="164" cy="176" rx="12" ry="7" fill="#22C55E" transform="rotate(-20 164 176)" />
+    <ellipse cx="356" cy="176" rx="12" ry="7" fill="#4ADE80" transform="rotate(20 356 176)" />
+  </g>
+</svg>

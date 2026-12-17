@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="loki-sacred-cape" data-part="cape">
+    <polygon points="182,186 338,186 382,630 138,630" fill="#065F46" />
+    <polygon points="182,186 244,186 198,630 138,630" fill="#047857" />
+    <polygon points="276,186 338,186 382,630 322,630" fill="#022C22" />
+  </g>
+  <g id="loki-sacred-legs" data-part="legs">
+    <polygon points="218,398 254,398 246,654 208,654" fill="#18181B" />
+    <path d="M196,654 L246,654 L248,682 L186,682 C186,668 190,658 196,654 Z" fill="#09090B" />
+    <polygon points="266,398 302,398 312,654 274,654" fill="#27272A" />
+    <path d="M274,654 L324,654 C330,658 334,668 334,682 L272,682 Z" fill="#09090B" />
+  </g>
+  <g id="loki-sacred-torso" data-part="torso">
+    <polygon points="188,184 332,184 312,400 208,400" fill="#18181B" />
+    <polygon points="204,192 316,192 300,358 220,358" fill="#064E3B" />
+    <polygon points="194,188 252,216 246,276 202,254" fill="#D97706" />
+    <polygon points="326,188 268,216 274,276 318,254" fill="#F59E0B" />
+    <rect x="208" y="348" width="104" height="18" rx="4" fill="#D97706" />
+  </g>
+  <g id="loki-sacred-left-arm" data-part="arm-l">
+    <polygon points="188,192 208,214 176,324 148,316" fill="#064E3B" />
+    <polygon points="148,316 176,324 166,408 140,402" fill="#18181B" />
+    <circle cx="152" cy="416" r="13" fill="#F1CBB5" />
+  </g>
+  <g id="loki-sacred-right-arm" data-part="arm-r">
+    <polygon points="332,192 312,214 344,324 372,316" fill="#064E3B" />
+    <polygon points="344,324 372,316 382,392 356,398" fill="#18181B" />
+    <circle cx="372" cy="402" r="13" fill="#F1CBB5" />
+    <line x1="382" y1="168" x2="362" y2="668" stroke="#D97706" stroke-width="10" stroke-linecap="round" />
+    <path d="M362,194 C354,148 394,122 414,154 C400,164 388,184 382,202 Z" fill="#F59E0B" />
+    <circle cx="384" cy="166" r="16" fill="#38BDF8" fill-opacity="0.45" />
+    <circle cx="384" cy="166" r="8" fill="#E0F2FE" />
+  </g>
+  <g id="loki-sacred-head" data-part="head">
+    <path d="M214,102 C210,58 310,58 306,102 L314,178 L206,178 Z" fill="#09090B" />
+    <rect x="246" y="152" width="28" height="34" rx="10" fill="#E3B9A1" />
+    <path d="M226,98 C226,70 294,70 294,98 L290,144 C288,160 276,170 260,170 C244,170 232,160 230,144 Z" fill="#F1CBB5" />
+    <path d="M224,96 C180,62 174,18 206,14 C202,42 214,68 242,84 Z" fill="#F59E0B" />
+    <path d="M296,96 C340,62 346,18 314,14 C318,42 306,68 278,84 Z" fill="#F59E0B" />
+    <path d="M224,84 L296,84 L292,110 L260,96 L228,110 Z" fill="#D97706" />
+    <circle cx="246" cy="122" r="3.5" fill="#18181B" />
+    <circle cx="274" cy="122" r="3.5" fill="#18181B" />
+    <path d="M248,148 Q260,154 272,146" fill="none" stroke="#8C5A3C" stroke-width="3" stroke-linecap="round" />
+  </g>
+</svg>

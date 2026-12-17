@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="piotr-rasputin-legs" data-part="legs">
+    <polygon points="202,398 254,398 248,554 196,554" fill="#94A3B8"/>
+    <polygon points="196,554 248,554 244,658 190,658" fill="#64748B"/>
+    <path d="M176,658 L246,658 L248,684 L168,684 Z" fill="#18181B"/>
+    <polygon points="266,398 318,398 324,554 272,554" fill="#94A3B8"/>
+    <polygon points="272,554 324,554 330,658 276,658" fill="#64748B"/>
+    <path d="M274,658 L344,658 L352,684 L272,684 Z" fill="#18181B"/>
+  </g>
+  <g id="piotr-rasputin-torso" data-part="torso">
+    <!-- Broad armored organic-steel torso -->
+    <polygon points="168,180 352,180 328,402 192,402" fill="#CBD5E1"/>
+    <!-- Signature metallic horizontal steel bands -->
+    <line x1="184" y1="224" x2="336" y2="224" stroke="#64748B" stroke-width="5"/>
+    <line x1="190" y1="264" x2="330" y2="264" stroke="#64748B" stroke-width="5"/>
+    <line x1="196" y1="304" x2="324" y2="304" stroke="#64748B" stroke-width="5"/>
+    <!-- Red/yellow X-Men harness & belt -->
+    <polygon points="204,180 232,180 260,260 288,180 316,180 274,296 246,296" fill="#DC2626"/>
+    <rect x="192" y="346" width="136" height="24" rx="4" fill="#B91C1C"/>
+    <circle cx="260" cy="358" r="11" fill="#FACC15"/>
+  </g>
+  <g id="piotr-rasputin-left-arm" data-part="arm-l">
+    <polygon points="168,186 196,216 154,330 120,320" fill="#CBD5E1"/>
+    <polygon points="120,320 154,330 142,414 108,406" fill="#94A3B8"/>
+    <circle cx="124" cy="422" r="18" fill="#CBD5E1"/>
+  </g>
+  <g id="piotr-rasputin-right-arm" data-part="arm-r">
+    <polygon points="352,186 324,216 366,330 400,320" fill="#CBD5E1"/>
+    <polygon points="366,330 400,320 412,406 378,414" fill="#94A3B8"/>
+    <circle cx="396" cy="422" r="18" fill="#CBD5E1"/>
+  </g>
+  <g id="piotr-rasputin-head" data-part="head">
+    <rect x="242" y="152" width="36" height="34" rx="8" fill="#94A3B8"/>
+    <path d="M222,98 C222,68 298,68 298,98 L294,148 C292,164 276,174 260,174 C244,174 228,164 226,148 Z" fill="#CBD5E1"/>
+    <rect x="224" y="68" width="72" height="26" rx="6" fill="#334155"/>
+    <rect x="236" y="114" width="16" height="6" rx="2" fill="#FFFFFF"/>
+    <rect x="268" y="114" width="16" height="6" rx="2" fill="#FFFFFF"/>
+  </g>
+</svg>

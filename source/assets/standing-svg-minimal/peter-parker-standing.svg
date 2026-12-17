@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="peter-parker-legs" data-part="legs">
+    <polygon points="218,396 254,396 244,540 208,540" fill="#1D4ED8" />
+    <polygon points="208,540 244,540 240,656 202,656" fill="#DC2626" />
+    <path d="M192,656 L242,656 L244,682 L182,682 C182,668 186,660 192,656 Z" fill="#B91C1C" />
+    <polygon points="266,396 302,396 312,540 276,540" fill="#1E40AF" />
+    <polygon points="276,540 312,540 318,656 280,656" fill="#DC2626" />
+    <path d="M278,656 L328,656 C334,660 338,668 338,682 L276,682 Z" fill="#B91C1C" />
+  </g>
+  <g id="peter-parker-torso" data-part="torso">
+    <polygon points="190,186 330,186 310,398 210,398" fill="#1D4ED8" />
+    <polygon points="196,186 324,186 304,274 282,274 280,368 240,368 238,274 216,274" fill="#DC2626" />
+    <ellipse cx="260" cy="252" rx="9" ry="14" fill="#09090B" />
+    <circle cx="260" cy="234" r="5" fill="#09090B" />
+    <line x1="234" y1="230" x2="286" y2="270" stroke="#09090B" stroke-width="3" />
+    <line x1="286" y1="230" x2="234" y2="270" stroke="#09090B" stroke-width="3" />
+    <line x1="232" y1="248" x2="288" y2="248" stroke="#09090B" stroke-width="3" />
+  </g>
+  <g id="peter-parker-left-arm" data-part="arm-l">
+    <polygon points="190,192 210,214 176,324 150,316" fill="#1D4ED8" />
+    <polygon points="150,316 176,324 166,408 142,402" fill="#DC2626" />
+    <circle cx="152" cy="416" r="13" fill="#B91C1C" />
+  </g>
+  <g id="peter-parker-right-arm" data-part="arm-r">
+    <polygon points="330,192 310,214 352,274 374,256" fill="#1E40AF" />
+    <polygon points="352,274 374,256 404,302 384,316" fill="#DC2626" />
+    <circle cx="394" cy="306" r="13" fill="#B91C1C" />
+    <line x1="396" y1="302" x2="492" y2="132" stroke="#E2E8F0" stroke-width="4" stroke-linecap="round" />
+    <line x1="422" y1="256" x2="462" y2="216" stroke="#CBD5E1" stroke-width="2" />
+  </g>
+  <g id="peter-parker-head" data-part="head">
+    <rect x="246" y="154" width="28" height="34" rx="10" fill="#B91C1C" />
+    <ellipse cx="260" cy="114" rx="38" ry="48" fill="#DC2626" />
+    <polygon points="228,104 254,116 248,132 228,122" fill="#09090B" />
+    <polygon points="233,109 250,117 246,127 233,120" fill="#FFFFFF" />
+    <polygon points="292,104 266,116 272,132 292,122" fill="#09090B" />
+    <polygon points="287,109 270,117 274,127 287,120" fill="#FFFFFF" />
+  </g>
+</svg>

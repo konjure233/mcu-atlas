@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+<g id="hope-van-dyne-wings" data-part="wings">
+    <!-- Translucent golden-iridescent Wasp wings -->
+    <polygon points="222,226 62,144 48,216 196,266" fill="#FDE047" fill-opacity="0.42" stroke="#EAB308" stroke-width="3"/>
+    <polygon points="214,264 88,256 84,306 200,296" fill="#38BDF8" fill-opacity="0.32" stroke="#0284C7" stroke-width="2.5"/>
+    <polygon points="298,226 458,144 472,216 324,266" fill="#FDE047" fill-opacity="0.42" stroke="#EAB308" stroke-width="3"/>
+    <polygon points="306,264 432,256 436,306 320,296" fill="#38BDF8" fill-opacity="0.32" stroke="#0284C7" stroke-width="2.5"/>
+  </g>
+  <g id="hope-van-dyne-legs" data-part="legs">
+    <polygon points="222,398 254,398 248,542 214,542" fill="#1E3A8A"/>
+    <polygon points="214,542 248,542 244,656 206,656" fill="#0F172A"/>
+    <path d="M196,656 L246,656 L248,682 L188,682 C188,668 192,660 196,656 Z" fill="#18181B"/>
+    <polygon points="266,398 298,398 306,542 272,542" fill="#172554"/>
+    <polygon points="272,542 306,542 314,656 276,656" fill="#0F172A"/>
+    <path d="M274,656 L324,656 C328,660 332,668 332,682 L272,682 Z" fill="#18181B"/>
+  </g>
+  <g id="hope-van-dyne-torso" data-part="torso">
+    <polygon points="198,188 322,188 306,398 214,398" fill="#1E3A8A"/>
+    <polygon points="214,196 306,196 292,344 228,344" fill="#EAB308"/>
+    <polygon points="236,196 284,196 272,276 248,276" fill="#172554"/>
+    <rect x="214" y="346" width="92" height="18" rx="4" fill="#CA8A04"/>
+  </g>
+  <g id="hope-van-dyne-left-arm" data-part="arm-l">
+    <polygon points="198,194 214,216 178,320 154,312" fill="#1E3A8A"/>
+    <polygon points="154,312 178,320 168,402 144,396" fill="#CA8A04"/>
+    <circle cx="154" cy="408" r="12" fill="#0F172A"/>
+  </g>
+  <g id="hope-van-dyne-right-arm" data-part="arm-r">
+    <polygon points="322,194 306,216 342,320 366,312" fill="#172554"/>
+    <polygon points="342,320 366,312 376,396 352,402" fill="#EAB308"/>
+    <circle cx="366" cy="408" r="12" fill="#0F172A"/>
+  </g>
+  <g id="hope-van-dyne-head" data-part="head">
+    <path d="M234,76 L220,46" stroke="#EAB308" stroke-width="5" stroke-linecap="round"/>
+    <path d="M286,76 L300,46" stroke="#EAB308" stroke-width="5" stroke-linecap="round"/>
+    <rect x="244" y="154" width="32" height="32" rx="10" fill="#0F172A"/>
+    <ellipse cx="260" cy="116" rx="38" ry="48" fill="#1E3A8A"/>
+    <polygon points="226,106 256,112 252,130 228,124" fill="#FACC15"/>
+    <polygon points="294,106 264,112 268,130 292,124" fill="#FACC15"/>
+  </g>
+</svg>

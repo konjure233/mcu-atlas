@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="yelena-belova-legs" data-part="legs">
+    <polygon points="222,398 254,398 248,542 214,542" fill="#E4E4E7" />
+    <polygon points="214,542 248,542 244,656 206,656" fill="#D4D4D8" />
+    <path d="M196,656 L246,656 L248,682 L188,682 C188,668 192,660 196,656 Z" fill="#18181B" />
+    <polygon points="266,398 298,398 306,542 272,542" fill="#D4D4D8" />
+    <polygon points="272,542 306,542 314,656 276,656" fill="#E4E4E7" />
+    <path d="M274,656 L324,656 C328,660 332,668 332,682 L272,682 Z" fill="#18181B" />
+  </g>
+  <g id="yelena-belova-torso" data-part="torso">
+    <polygon points="198,188 322,188 306,398 214,398" fill="#E4E4E7" />
+    <polygon points="204,192 316,192 304,344 216,344" fill="#3F4F38" />
+    <rect x="220" y="256" width="28" height="32" rx="4" fill="#2E3B29" />
+    <rect x="272" y="256" width="28" height="32" rx="4" fill="#2E3B29" />
+    <rect x="220" y="298" width="28" height="28" rx="4" fill="#2E3B29" />
+    <rect x="272" y="298" width="28" height="28" rx="4" fill="#2E3B29" />
+    <rect x="212" y="346" width="96" height="18" rx="4" fill="#18181B" />
+  </g>
+  <g id="yelena-belova-left-arm" data-part="arm-l">
+    <polygon points="198,194 214,216 178,320 154,312" fill="#E4E4E7" />
+    <polygon points="154,312 178,320 168,402 146,396" fill="#D4D4D8" />
+    <rect x="144" y="376" width="26" height="16" rx="4" fill="#18181B" />
+    <circle cx="156" cy="408" r="12" fill="#F2C9B2" />
+    <line x1="152" y1="408" x2="112" y2="478" stroke="#3F3F46" stroke-width="8" stroke-linecap="round" />
+    <circle cx="112" cy="478" r="6" fill="#38BDF8" />
+  </g>
+  <g id="yelena-belova-right-arm" data-part="arm-r">
+    <polygon points="322,194 306,216 342,320 366,312" fill="#D4D4D8" />
+    <polygon points="342,320 366,312 374,396 352,402" fill="#E4E4E7" />
+    <rect x="350" y="376" width="26" height="16" rx="4" fill="#18181B" />
+    <circle cx="364" cy="408" r="12" fill="#F2C9B2" />
+    <line x1="368" y1="408" x2="408" y2="478" stroke="#3F3F46" stroke-width="8" stroke-linecap="round" />
+    <circle cx="408" cy="478" r="6" fill="#38BDF8" />
+  </g>
+  <g id="yelena-belova-head" data-part="head">
+    <path d="M214,100 C212,58 308,58 306,100 L312,166 L208,166 Z" fill="#EAB308" />
+    <rect x="246" y="154" width="28" height="34" rx="10" fill="#E6B89C" />
+    <path d="M226,100 C226,72 294,72 294,100 L290,144 C288,160 276,170 260,170 C244,170 232,160 230,144 Z" fill="#F2C9B2" />
+    <path d="M224,96 C236,68 286,68 296,96 C280,82 240,82 224,96 Z" fill="#CA8A04" />
+    <circle cx="245" cy="122" r="3.5" fill="#18181B" />
+    <circle cx="275" cy="122" r="3.5" fill="#18181B" />
+    <path d="M250,148 Q260,152 270,148" fill="none" stroke="#9A5B47" stroke-width="3" stroke-linecap="round" />
+  </g>
+</svg>

@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="vision-cape" data-part="cape">
+    <polygon points="186,184 334,184 384,624 136,624" fill="#EAB308" />
+    <polygon points="186,184 246,184 202,624 136,624" fill="#CA8A04" />
+    <polygon points="274,184 334,184 384,624 318,624" fill="#FACC15" />
+  </g>
+  <g id="vision-legs" data-part="legs">
+    <polygon points="218,396 254,396 246,538 210,538" fill="#0F766E" />
+    <polygon points="210,538 246,538 242,652 204,652" fill="#9D174D" />
+    <path d="M194,652 L244,652 L246,682 L184,682 C184,668 188,658 194,652 Z" fill="#CA8A04" />
+    <polygon points="266,396 302,396 310,538 274,538" fill="#115E59" />
+    <polygon points="274,538 310,538 316,652 278,652" fill="#831843" />
+    <path d="M276,652 L326,652 C332,658 336,668 336,682 L274,682 Z" fill="#EAB308" />
+  </g>
+  <g id="vision-torso" data-part="torso">
+    <polygon points="188,184 332,184 312,398 208,398" fill="#0F766E" />
+    <polygon points="188,184 260,184 260,398 208,398" fill="#115E59" />
+    <polygon points="260,204 294,250 260,296 226,250" fill="#9D174D" />
+    <polygon points="260,218 282,250 260,282 238,250" fill="#EAB308" />
+    <polygon points="208,348 312,348 304,376 216,376" fill="#EAB308" />
+  </g>
+  <g id="vision-left-arm" data-part="arm-l">
+    <polygon points="188,192 208,214 176,326 148,318" fill="#0F766E" />
+    <polygon points="148,318 176,326 168,412 142,406" fill="#9D174D" />
+    <circle cx="154" cy="420" r="14" fill="#CA8A04" />
+  </g>
+  <g id="vision-right-arm" data-part="arm-r">
+    <polygon points="332,192 312,214 344,326 372,318" fill="#115E59" />
+    <polygon points="344,326 372,318 378,406 352,412" fill="#831843" />
+    <circle cx="366" cy="420" r="14" fill="#EAB308" />
+  </g>
+  <g id="vision-head" data-part="head">
+    <rect x="244" y="152" width="32" height="34" rx="10" fill="#831843" />
+    <ellipse cx="260" cy="114" rx="38" ry="50" fill="#9D174D" />
+    <path d="M224,106 L238,112 L236,144 L226,138 Z" fill="#CBD5E1" />
+    <path d="M296,106 L282,112 L284,144 L294,138 Z" fill="#CBD5E1" />
+    <circle cx="245" cy="122" r="4" fill="#E0F2FE" />
+    <circle cx="275" cy="122" r="4" fill="#E0F2FE" />
+    <polygon points="260,72 272,88 260,104 248,88" fill="#FEF08A" fill-opacity="0.55" />
+    <polygon points="260,78 268,88 260,98 252,88" fill="#FACC15" />
+    <circle cx="260" cy="88" r="3" fill="#FFFFFF" />
+  </g>
+</svg>

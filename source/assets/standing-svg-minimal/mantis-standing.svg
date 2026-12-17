@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="mantis-legs" data-part="legs">
+    <polygon points="222,398 254,398 248,542 214,542" fill="#18181B" />
+    <polygon points="214,542 248,542 244,656 206,656" fill="#15803D" />
+    <path d="M196,656 L246,656 L248,682 L188,682 C188,668 192,660 196,656 Z" fill="#18181B" />
+    <polygon points="266,398 298,398 306,542 272,542" fill="#27272A" />
+    <polygon points="272,542 306,542 314,656 276,656" fill="#166534" />
+    <path d="M274,656 L324,656 C328,660 332,668 332,682 L272,682 Z" fill="#18181B" />
+  </g>
+  <g id="mantis-torso" data-part="torso">
+    <polygon points="200,190 320,190 304,398 216,398" fill="#166534" />
+    <polygon points="216,204 304,204 292,350 228,350" fill="#22C55E" />
+    <polygon points="232,204 260,256 288,204 276,204 260,236 244,204" fill="#18181B" />
+    <rect x="214" y="346" width="92" height="16" rx="4" fill="#18181B" />
+  </g>
+  <g id="mantis-left-arm" data-part="arm-l">
+    <polygon points="200,196 216,216 178,314 154,304" fill="#18181B" />
+    <polygon points="154,304 178,314 146,356 126,342" fill="#166534" />
+    <circle cx="132" cy="352" r="12" fill="#F2C9B2" />
+    <circle cx="132" cy="352" r="20" fill="#4ADE80" fill-opacity="0.32" />
+  </g>
+  <g id="mantis-right-arm" data-part="arm-r">
+    <polygon points="320,196 304,216 342,314 366,304" fill="#18181B" />
+    <polygon points="342,314 366,304 394,342 374,356" fill="#166534" />
+    <circle cx="388" cy="352" r="12" fill="#F2C9B2" />
+    <circle cx="388" cy="352" r="20" fill="#4ADE80" fill-opacity="0.32" />
+  </g>
+  <g id="mantis-head" data-part="head">
+    <path d="M208,102 C206,56 314,56 312,102 L322,196 L198,196 Z" fill="#09090B" />
+    <rect x="246" y="154" width="28" height="34" rx="10" fill="#E6B89C" />
+    <path d="M226,102 C226,74 294,74 294,102 L290,144 C288,160 276,170 260,170 C244,170 232,160 230,144 Z" fill="#F2C9B2" />
+    <path d="M244,76 C234,42 214,32 204,44" fill="none" stroke="#84CC16" stroke-width="5" stroke-linecap="round" />
+    <path d="M276,76 C286,42 306,32 316,44" fill="none" stroke="#84CC16" stroke-width="5" stroke-linecap="round" />
+    <circle cx="245" cy="122" r="5" fill="#09090B" />
+    <circle cx="275" cy="122" r="5" fill="#09090B" />
+    <circle cx="204" cy="44" r="10" fill="#BEF264" fill-opacity="0.75" />
+    <circle cx="316" cy="44" r="10" fill="#BEF264" fill-opacity="0.75" />
+  </g>
+</svg>

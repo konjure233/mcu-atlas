@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="agatha-harkness-cape" data-part="cape">
+    <polygon points="196,196 324,196 382,670 138,670" fill="#3B0764"/>
+  </g>
+  <g id="agatha-harkness-legs" data-part="legs">
+    <polygon points="210,410 310,410 342,672 178,672" fill="#581C87"/>
+  </g>
+  <g id="agatha-harkness-torso" data-part="torso">
+    <polygon points="196,192 324,192 308,412 212,412" fill="#4C1D95"/>
+    <polygon points="236,192 284,192 260,260" fill="#1E1B4B"/>
+    <!-- Iconic Salem Brooch -->
+    <ellipse cx="260" cy="218" rx="10" ry="13" fill="#CBD5E1" stroke="#F8FAFC" stroke-width="2"/>
+    <rect x="212" y="346" width="96" height="16" rx="4" fill="#18181B"/>
+  </g>
+  <g id="agatha-harkness-left-arm" data-part="arm-l">
+    <polygon points="196,196 212,218 176,324 150,316" fill="#4C1D95"/>
+    <polygon points="150,316 176,324 164,400 140,394" fill="#3B0764"/>
+    <circle cx="150" cy="408" r="12" fill="#FDBA74"/>
+    <circle cx="150" cy="408" r="24" fill="#A855F7" fill-opacity="0.38"/>
+  </g>
+  <g id="agatha-harkness-right-arm" data-part="arm-r">
+    <polygon points="324,196 308,218 344,324 370,316" fill="#4C1D95"/>
+    <polygon points="344,324 370,316 380,394 356,400" fill="#3B0764"/>
+    <circle cx="370" cy="408" r="12" fill="#FDBA74"/>
+    <circle cx="370" cy="408" r="24" fill="#A855F7" fill-opacity="0.38"/>
+  </g>
+  <g id="agatha-harkness-head" data-part="head">
+    <path d="M206,112 C204,64 316,64 314,112 L326,194 L194,194 Z" fill="#27272A"/>
+    <rect x="246" y="156" width="28" height="34" rx="10" fill="#FDBA74"/>
+    <path d="M226,104 C226,74 294,74 294,104 L290,148 C288,164 274,174 260,174 C246,174 232,164 230,148 Z" fill="#FDBA74"/>
+    <circle cx="246" cy="122" r="4" fill="#A855F7"/>
+    <circle cx="274" cy="122" r="4" fill="#A855F7"/>
+  </g>
+</svg>

@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="logan-wolverine-legs" data-part="legs">
+    <polygon points="214,398 254,398 248,546 208,546" fill="#FACC15" />
+    <polygon points="208,546 248,546 244,658 202,658" fill="#1D4ED8" />
+    <path d="M192,658 L246,658 L248,682 L184,682 Z" fill="#1E3A8A" />
+    <polygon points="266,398 306,398 312,546 272,546" fill="#FACC15" />
+    <polygon points="272,546 312,546 318,658 276,658" fill="#1D4ED8" />
+    <path d="M274,658 L328,658 L336,682 L272,682 Z" fill="#1E3A8A" />
+  </g>
+  <g id="logan-wolverine-torso" data-part="torso">
+    <polygon points="184,186 336,186 318,400 202,400" fill="#FACC15" />
+    <polygon points="194,226 232,240 200,256" fill="#18181B" />
+    <polygon points="198,274 236,288 204,304" fill="#18181B" />
+    <polygon points="326,226 288,240 320,256" fill="#18181B" />
+    <polygon points="322,274 284,288 316,304" fill="#18181B" />
+    <rect x="202" y="346" width="116" height="20" rx="4" fill="#B91C1C" />
+    <rect x="246" y="344" width="28" height="24" rx="4" fill="#F59E0B" />
+  </g>
+  <g id="logan-wolverine-left-arm" data-part="arm-l">
+    <polygon points="184,192 204,218 168,324 140,316" fill="#1D4ED8" />
+    <polygon points="140,316 168,324 156,402 130,396" fill="#FDBA74" />
+    <circle cx="142" cy="410" r="13" fill="#1D4ED8" />
+    <polygon points="132,420 112,506 120,508 138,422" fill="#E2E8F0" />
+    <polygon points="142,422 126,512 134,514 148,424" fill="#CBD5E1" />
+    <polygon points="152,420 140,506 148,508 158,422" fill="#E2E8F0" />
+  </g>
+  <g id="logan-wolverine-right-arm" data-part="arm-r">
+    <polygon points="336,192 316,218 352,324 380,316" fill="#1D4ED8" />
+    <polygon points="352,324 380,316 390,396 364,402" fill="#FDBA74" />
+    <circle cx="378" cy="410" r="13" fill="#1D4ED8" />
+    <polygon points="368,420 380,506 372,508 362,422" fill="#E2E8F0" />
+    <polygon points="378,422 394,512 386,514 372,424" fill="#CBD5E1" />
+    <polygon points="388,420 408,506 400,508 382,422" fill="#E2E8F0" />
+  </g>
+  <g id="logan-wolverine-head" data-part="head">
+    <rect x="244" y="156" width="32" height="32" rx="10" fill="#FDBA74" />
+    <path d="M222,102 C222,70 298,70 298,102 L294,148 C292,164 276,174 260,174 C244,174 228,164 226,148 Z" fill="#FACC15" />
+    <polygon points="224,116 184,56 206,52 246,108" fill="#18181B" />
+    <polygon points="296,116 336,56 314,52 274,108" fill="#18181B" />
+    <polygon points="234,114 252,120 236,126" fill="#FFFFFF" />
+    <polygon points="286,114 268,120 284,126" fill="#FFFFFF" />
+    <path d="M232,140 L288,140 L284,162 Q260,176 236,162 Z" fill="#FDBA74" />
+  </g>
+</svg>

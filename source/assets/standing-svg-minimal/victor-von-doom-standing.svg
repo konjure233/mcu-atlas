@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+<g id="victor-von-doom-cape" data-part="cape">
+    <!-- Deep forest-green cloak -->
+    <polygon points="164,178 356,178 414,678 106,678" fill="#14532D"/>
+    <polygon points="164,178 260,178 260,678 106,678" fill="#0F3F22"/>
+  </g>
+  <g id="victor-von-doom-legs" data-part="legs">
+    <polygon points="210,418 252,418 246,650 202,650" fill="#64748B"/>
+    <polygon points="268,418 310,418 318,650 274,650" fill="#94A3B8"/>
+    <path d="M192,650 L246,650 L246,682 L182,682 C182,666 186,656 192,650 Z" fill="#475569"/>
+    <path d="M274,650 L328,650 C334,656 338,666 338,682 L274,682 Z" fill="#64748B"/>
+  </g>
+  <g id="victor-von-doom-torso" data-part="torso">
+    <!-- Metallic armor & green tunic -->
+    <polygon points="184,184 336,184 318,410 202,410" fill="#166534"/>
+    <polygon points="184,184 260,184 260,410 202,410" fill="#14532D"/>
+    <!-- Central steel breastplate -->
+    <polygon points="210,196 310,196 300,320 220,320" fill="#94A3B8"/>
+    <polygon points="210,196 260,196 260,320 220,320" fill="#64748B"/>
+    <!-- Gold clasps & chain -->
+    <circle cx="206" cy="204" r="14" fill="#D9A42C"/>
+    <circle cx="314" cy="204" r="14" fill="#F2C94C"/>
+    <rect x="218" y="200" width="84" height="8" rx="4" fill="#D9A42C"/>
+    <!-- Leather belt & green skirt tabard -->
+    <rect x="200" y="346" width="120" height="22" rx="4" fill="#451A03"/>
+    <rect x="246" y="344" width="28" height="26" rx="4" fill="#D9A42C"/>
+    <polygon points="222,368 298,368 308,524 212,524" fill="#166534"/>
+    <polygon points="222,368 260,368 260,524 212,524" fill="#14532D"/>
+  </g>
+  <g id="victor-von-doom-left-arm" data-part="arm-l">
+    <path d="M184,194 L152,208 L142,310 L176,310 Z" fill="#64748B"/>
+    <path d="M142,310 L176,310 L166,404 L136,398 Z" fill="#94A3B8"/>
+    <rect x="136" y="394" width="32" height="34" rx="10" fill="#475569"/>
+  </g>
+  <g id="victor-von-doom-right-arm" data-part="arm-r">
+    <path d="M336,194 L368,208 L382,306 L346,308 Z" fill="#94A3B8"/>
+    <path d="M346,308 L382,306 L390,394 L356,400 Z" fill="#CBD5E1"/>
+    <rect x="356" y="390" width="32" height="34" rx="10" fill="#64748B"/>
+  </g>
+  <g id="victor-von-doom-head" data-part="head">
+    <!-- Deep green hood -->
+    <path d="M196,178 L208,82 C214,50 306,50 312,82 L324,178 Z" fill="#166534"/>
+    <path d="M196,178 L208,82 C214,50 260,50 260,50 L260,178 Z" fill="#14532D"/>
+    <!-- Hood interior shadow -->
+    <path d="M218,98 C218,68 302,68 302,98 L298,168 L222,168 Z" fill="#052E16"/>
+    <!-- Cold steel mask -->
+    <path d="M228,100 L292,100 L288,150 L274,166 L246,166 L232,150 Z" fill="#CBD5E1"/>
+    <path d="M228,100 L260,100 L260,166 L246,166 L232,150 Z" fill="#94A3B8"/>
+    <!-- Eye slits & mouth grille -->
+    <polygon points="236,116 254,120 252,126 238,123" fill="#0F172A"/>
+    <polygon points="284,116 266,120 268,126 282,123" fill="#0F172A"/>
+    <rect x="242" y="142" width="36" height="14" rx="3" fill="#475569"/>
+    <rect x="248" y="145" width="4" height="8" fill="#CBD5E1"/>
+    <rect x="258" y="145" width="4" height="8" fill="#CBD5E1"/>
+    <rect x="268" y="145" width="4" height="8" fill="#CBD5E1"/>
+  </g>
+</svg>

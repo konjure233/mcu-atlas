@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+<g id="scott-lang-fx" data-part="prop">
+    <!-- Pym particle rings -->
+    <ellipse cx="260" cy="676" rx="112" ry="16" fill="none" stroke="#38BDF8" stroke-width="3" stroke-dasharray="12 8"/>
+    <ellipse cx="260" cy="676" rx="146" ry="22" fill="none" stroke="#EF4444" stroke-width="2.5" stroke-dasharray="8 10"/>
+  </g>
+  <g id="scott-lang-legs" data-part="legs">
+    <polygon points="218,396 254,396 246,536 210,536" fill="#18181B"/>
+    <polygon points="222,406 244,406 238,526 218,526" fill="#B91C1C"/>
+    <polygon points="210,536 246,536 242,654 202,654" fill="#27272A"/>
+    <path d="M192,654 L244,654 L246,682 L182,682 C182,668 186,658 192,654 Z" fill="#18181B"/>
+    <polygon points="266,396 302,396 310,536 274,536" fill="#27272A"/>
+    <polygon points="276,406 298,406 302,526 282,526" fill="#DC2626"/>
+    <polygon points="274,536 310,536 318,654 278,654" fill="#18181B"/>
+    <path d="M276,654 L328,654 C334,658 338,668 338,682 L274,682 Z" fill="#18181B"/>
+  </g>
+  <g id="scott-lang-torso" data-part="torso">
+    <polygon points="186,184 334,184 314,398 206,398" fill="#18181B"/>
+    <polygon points="204,192 316,192 300,356 220,356" fill="#B91C1C"/>
+    <!-- Chest Pym regulator -->
+    <polygon points="232,206 288,206 276,274 244,274" fill="#27272A"/>
+    <circle cx="260" cy="240" r="14" fill="#CBD5E1"/>
+    <circle cx="260" cy="240" r="7" fill="#38BDF8"/>
+    <rect x="206" y="348" width="108" height="20" rx="4" fill="#71717A"/>
+    <rect x="246" y="344" width="28" height="28" rx="6" fill="#DC2626"/>
+    <circle cx="260" cy="358" r="6" fill="#38BDF8"/>
+  </g>
+  <g id="scott-lang-left-arm" data-part="arm-l">
+    <polygon points="186,192 208,214 176,326 148,318" fill="#B91C1C"/>
+    <polygon points="148,318 176,326 168,412 140,406" fill="#27272A"/>
+    <circle cx="152" cy="420" r="14" fill="#991B1B"/>
+  </g>
+  <g id="scott-lang-right-arm" data-part="arm-r">
+    <polygon points="334,192 312,214 344,326 372,318" fill="#DC2626"/>
+    <polygon points="344,326 372,318 380,406 352,412" fill="#18181B"/>
+    <circle cx="368" cy="420" r="14" fill="#B91C1C"/>
+  </g>
+  <g id="scott-lang-head" data-part="head">
+    <!-- Ant-Man helmet & antennae -->
+    <path d="M232,76 L218,46" stroke="#94A3B8" stroke-width="5" stroke-linecap="round"/>
+    <path d="M288,76 L302,46" stroke="#94A3B8" stroke-width="5" stroke-linecap="round"/>
+    <rect x="242" y="154" width="36" height="32" rx="10" fill="#27272A"/>
+    <ellipse cx="260" cy="114" rx="42" ry="50" fill="#CBD5E1"/>
+    <polygon points="236,68 284,68 274,108 246,108" fill="#94A3B8"/>
+    <!-- Red visor lenses -->
+    <polygon points="224,106 256,112 252,130 226,124" fill="#DC2626"/>
+    <polygon points="296,106 264,112 268,130 294,124" fill="#EF4444"/>
+    <!-- Breathing mouthpiece -->
+    <rect x="242" y="136" width="36" height="24" rx="8" fill="#475569"/>
+    <line x1="250" y1="142" x2="250" y2="154" stroke="#E2E8F0" stroke-width="3"/>
+    <line x1="260" y1="142" x2="260" y2="154" stroke="#E2E8F0" stroke-width="3"/>
+    <line x1="270" y1="142" x2="270" y2="154" stroke="#E2E8F0" stroke-width="3"/>
+  </g>
+</svg>

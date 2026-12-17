@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="andrew-peter-legs" data-part="legs">
+    <polygon points="220,400 254,400 248,556 214,556" fill="#1D4ED8"/>
+    <polygon points="214,556 248,556 244,658 210,658" fill="#DC2626"/>
+    <path d="M198,658 L246,658 L248,682 L192,682 Z" fill="#B91C1C"/>
+    <polygon points="266,400 300,400 306,556 272,556" fill="#1D4ED8"/>
+    <polygon points="272,556 306,556 312,658 276,658" fill="#DC2626"/>
+    <path d="M274,658 L322,658 L328,682 L272,682 Z" fill="#B91C1C"/>
+  </g>
+  <g id="andrew-peter-torso" data-part="torso">
+    <!-- Leaner TASM2 bright red & royal blue suit -->
+    <polygon points="196,192 324,192 306,402 214,402" fill="#DC2626"/>
+    <polygon points="196,246 226,246 220,388 210,388" fill="#1D4ED8"/>
+    <polygon points="324,246 294,246 300,388 310,388" fill="#1D4ED8"/>
+    <!-- Long-legged TASM spider logo -->
+    <polygon points="260,224 270,256 260,312 250,256" fill="#18181B"/>
+  </g>
+  <g id="andrew-peter-left-arm" data-part="arm-l">
+    <polygon points="196,196 212,218 176,326 150,318" fill="#1D4ED8"/>
+    <polygon points="150,318 176,326 164,402 140,396" fill="#DC2626"/>
+    <circle cx="150" cy="408" r="12" fill="#DC2626"/>
+  </g>
+  <g id="andrew-peter-right-arm" data-part="arm-r">
+    <polygon points="324,196 308,218 344,326 370,318" fill="#1D4ED8"/>
+    <polygon points="344,326 370,318 380,396 356,402" fill="#DC2626"/>
+    <circle cx="370" cy="408" r="12" fill="#DC2626"/>
+  </g>
+  <g id="andrew-peter-head" data-part="head">
+    <rect x="246" y="156" width="28" height="34" rx="10" fill="#DC2626"/>
+    <path d="M224,102 C224,70 296,70 296,102 L292,148 C290,164 276,174 260,174 C244,174 230,164 228,148 Z" fill="#DC2626"/>
+    <!-- Large expressive white TASM2 lenses -->
+    <path d="M230,104 C246,102 258,116 254,132 C240,136 228,124 230,104 Z" fill="#FFFFFF" stroke="#18181B" stroke-width="4"/>
+    <path d="M290,104 C274,102 262,116 266,132 C280,136 292,124 290,104 Z" fill="#FFFFFF" stroke="#18181B" stroke-width="4"/>
+  </g>
+</svg>

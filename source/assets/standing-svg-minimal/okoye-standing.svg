@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="okoye-legs" data-part="legs">
+    <polygon points="222,398 254,398 248,542 214,542" fill="#991B1B" />
+    <polygon points="214,542 248,542 244,656 206,656" fill="#78350F" />
+    <path d="M196,656 L246,656 L248,682 L188,682 C188,668 192,660 196,656 Z" fill="#451A03" />
+    <polygon points="266,398 298,398 306,542 272,542" fill="#B91C1C" />
+    <polygon points="272,542 306,542 314,656 276,656" fill="#78350F" />
+    <path d="M274,656 L324,656 C328,660 332,668 332,682 L272,682 Z" fill="#451A03" />
+  </g>
+  <g id="okoye-torso" data-part="torso">
+    <polygon points="196,188 324,188 308,398 212,398" fill="#B91C1C" />
+    <polygon points="212,202 308,202 294,344 226,344" fill="#DC2626" />
+    <rect x="234" y="162" width="52" height="26" rx="6" fill="#F59E0B" />
+    <polygon points="216,220 260,264 304,220 298,238 260,280 222,238" fill="#D97706" />
+    <rect x="212" y="346" width="96" height="18" rx="4" fill="#F59E0B" />
+  </g>
+  <g id="okoye-left-arm" data-part="arm-l">
+    <polygon points="196,194 214,216 178,320 152,312" fill="#7C4A2D" />
+    <polygon points="152,312 178,320 166,400 142,394" fill="#D97706" />
+    <circle cx="152" cy="408" r="12" fill="#7C4A2D" />
+  </g>
+  <g id="okoye-right-arm" data-part="arm-r">
+    <polygon points="324,194 306,216 342,320 368,312" fill="#7C4A2D" />
+    <polygon points="342,320 368,312 378,394 354,400" fill="#D97706" />
+    <circle cx="368" cy="408" r="12" fill="#7C4A2D" />
+    <line x1="382" y1="148" x2="364" y2="668" stroke="#CBD5E1" stroke-width="8" stroke-linecap="round" />
+    <polygon points="382,108 396,158 368,158" fill="#F59E0B" />
+  </g>
+  <g id="okoye-head" data-part="head">
+    <ellipse cx="260" cy="116" rx="36" ry="46" fill="#7C4A2D" />
+    <path d="M236,84 Q260,72 284,84" fill="none" stroke="#D97706" stroke-width="3" />
+    <circle cx="245" cy="120" r="3.5" fill="#09090B" />
+    <circle cx="275" cy="120" r="3.5" fill="#09090B" />
+  </g>
+</svg>

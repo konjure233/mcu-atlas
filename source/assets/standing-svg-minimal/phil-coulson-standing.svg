@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="phil-coulson-legs" data-part="legs">
+    <polygon points="218,396 254,396 248,546 212,546" fill="#1E293B" />
+    <polygon points="212,546 248,546 244,658 206,658" fill="#0F172A" />
+    <path d="M196,658 L246,658 L248,682 L188,682 Z" fill="#020617" />
+    <polygon points="266,396 302,396 308,546 272,546" fill="#1E293B" />
+    <polygon points="272,546 308,546 314,658 276,658" fill="#0F172A" />
+    <path d="M274,658 L324,658 L332,682 L272,682 Z" fill="#020617" />
+  </g>
+  <g id="phil-coulson-torso" data-part="torso">
+    <polygon points="194,188 326,188 312,398 208,398" fill="#1E293B" />
+    <polygon points="242,188 278,188 260,290" fill="#F8FAFC" />
+    <polygon points="256,198 264,198 267,276 260,290 253,276" fill="#334155" />
+    <circle cx="290" cy="240" r="7" fill="#94A3B8" />
+    <rect x="208" y="378" width="104" height="14" fill="#0F172A" />
+  </g>
+  <g id="phil-coulson-left-arm" data-part="arm-l">
+    <polygon points="194,194 212,216 176,322 150,314" fill="#1E293B" />
+    <polygon points="150,314 176,322 164,402 140,396" fill="#0F172A" />
+    <circle cx="150" cy="410" r="12" fill="#FDBA74" />
+  </g>
+  <g id="phil-coulson-right-arm" data-part="arm-r">
+    <polygon points="326,194 308,216 344,322 370,314" fill="#1E293B" />
+    <polygon points="344,322 370,314 380,396 356,402" fill="#0F172A" />
+    <circle cx="370" cy="410" r="12" fill="#FDBA74" />
+    <rect x="358" y="366" width="38" height="28" rx="4" fill="#E2E8F0" />
+    <rect x="364" y="372" width="14" height="16" rx="2" fill="#1D4ED8" />
+    <rect x="382" y="374" width="10" height="4" fill="#475569" />
+    <rect x="382" y="382" width="10" height="4" fill="#475569" />
+  </g>
+  <g id="phil-coulson-head" data-part="head">
+    <rect x="246" y="156" width="28" height="34" rx="10" fill="#FDBA74" />
+    <path d="M224,104 C224,72 296,72 296,104 L292,146 C290,162 276,172 260,172 C244,172 230,162 228,146 Z" fill="#FDBA74" />
+    <path d="M224,102 C226,72 294,72 296,102 C284,84 236,84 224,102 Z" fill="#64748B" />
+    <circle cx="245" cy="122" r="3.5" fill="#0F172A" />
+    <circle cx="275" cy="122" r="3.5" fill="#0F172A" />
+  </g>
+</svg>

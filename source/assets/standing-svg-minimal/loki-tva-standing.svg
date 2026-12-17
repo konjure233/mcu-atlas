@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+<g id="loki-tva-cape" data-part="cape">
+    <!-- God of Stories emerald flowing cloak -->
+    <polygon points="178,184 342,184 388,634 132,634" fill="#064E3B"/>
+    <polygon points="178,184 240,184 196,634 132,634" fill="#047857"/>
+    <polygon points="280,184 342,184 388,634 324,634" fill="#022C22"/>
+  </g>
+  <g id="loki-tva-legs" data-part="legs">
+    <polygon points="220,400 254,400 248,654 210,654" fill="#022C22"/>
+    <path d="M198,654 L248,654 L250,682 L188,682 C188,668 192,658 198,654 Z" fill="#09090B"/>
+    <polygon points="266,400 300,400 310,654 272,654" fill="#064E3B"/>
+    <path d="M272,654 L322,654 C328,658 332,668 332,682 L270,682 Z" fill="#09090B"/>
+  </g>
+  <g id="loki-tva-torso" data-part="torso">
+    <polygon points="194,184 326,184 308,402 212,402" fill="#065F46"/>
+    <polygon points="212,194 308,194 294,364 226,364" fill="#047857"/>
+    <!-- Asgardian gold chest trim -->
+    <polygon points="220,192 260,240 300,192 286,192 260,224 234,192" fill="#D97706"/>
+    <rect x="210" y="348" width="100" height="18" rx="4" fill="#D97706"/>
+  </g>
+  <g id="loki-tva-left-arm" data-part="arm-l">
+    <polygon points="194,192 212,214 174,316 148,308" fill="#065F46"/>
+    <polygon points="148,308 174,316 154,376 130,366" fill="#022C22"/>
+    <circle cx="140" cy="378" r="13" fill="#F1CBB5"/>
+  </g>
+  <g id="loki-tva-right-arm" data-part="arm-r">
+    <polygon points="326,192 308,214 346,316 372,308" fill="#065F46"/>
+    <polygon points="346,316 372,308 390,366 366,376" fill="#022C22"/>
+    <circle cx="380" cy="378" r="13" fill="#F1CBB5"/>
+  </g>
+  <g id="loki-tva-head" data-part="head">
+    <!-- Long black swept hair -->
+    <path d="M214,102 C210,58 310,58 306,102 L314,184 L206,184 Z" fill="#09090B"/>
+    <rect x="246" y="152" width="28" height="34" rx="10" fill="#E3B9A1"/>
+    <path d="M226,98 C226,70 294,70 294,98 L290,144 C288,160 276,170 260,170 C244,170 232,160 230,144 Z" fill="#F1CBB5"/>
+    <!-- Iconic curved golden Loki horns -->
+    <path d="M226,92 C196,68 188,36 210,20 C206,46 216,66 238,82 Z" fill="#F59E0B"/>
+    <path d="M294,92 C324,68 332,36 310,20 C314,46 304,66 282,82 Z" fill="#F59E0B"/>
+    <rect x="226" y="84" width="68" height="14" rx="4" fill="#D97706"/>
+    <circle cx="246" cy="122" r="3.5" fill="#10B981"/>
+    <circle cx="274" cy="122" r="3.5" fill="#10B981"/>
+    <path d="M248,148 Q260,154 272,146" fill="none" stroke="#8C5A3C" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <g id="loki-tva-fx" data-part="prop">
+    <!-- Glowing green temporal timeline strands -->
+    <path d="M138,378 C110,336 122,280 96,240" fill="none" stroke="#34D399" stroke-width="5" stroke-linecap="round"/>
+    <path d="M382,378 C410,336 398,280 424,240" fill="none" stroke="#34D399" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="138" cy="378" r="18" fill="#10B981" fill-opacity="0.35"/>
+    <circle cx="382" cy="378" r="18" fill="#10B981" fill-opacity="0.35"/>
+  </g>
+</svg>

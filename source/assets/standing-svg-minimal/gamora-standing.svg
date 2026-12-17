@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="gamora-legs" data-part="legs">
+    <polygon points="222,398 254,398 248,542 214,542" fill="#27272A" />
+    <polygon points="214,542 248,542 244,656 206,656" fill="#18181B" />
+    <path d="M196,656 L246,656 L248,682 L188,682 C188,668 192,660 196,656 Z" fill="#09090B" />
+    <polygon points="266,398 298,398 306,542 272,542" fill="#18181B" />
+    <polygon points="272,542 306,542 314,656 276,656" fill="#27272A" />
+    <path d="M274,656 L324,656 C328,660 332,668 332,682 L272,682 Z" fill="#09090B" />
+  </g>
+  <g id="gamora-torso" data-part="torso">
+    <polygon points="198,188 322,188 306,398 214,398" fill="#27272A" />
+    <polygon points="214,196 306,196 292,344 228,344" fill="#3F3F46" />
+    <polygon points="224,204 260,248 296,204 288,224 260,264 232,224" fill="#94A3B8" />
+    <rect x="212" y="346" width="96" height="18" rx="4" fill="#52525B" />
+  </g>
+  <g id="gamora-left-arm" data-part="arm-l">
+    <polygon points="198,194 214,216 178,320 152,312" fill="#27272A" />
+    <polygon points="152,312 178,320 166,400 142,394" fill="#18181B" />
+    <circle cx="152" cy="408" r="12" fill="#16A34A" />
+  </g>
+  <g id="gamora-right-arm" data-part="arm-r">
+    <polygon points="322,194 306,216 342,320 368,312" fill="#3F3F46" />
+    <polygon points="342,320 368,312 378,394 354,400" fill="#18181B" />
+    <circle cx="368" cy="408" r="12" fill="#16A34A" />
+    <polygon points="374,396 436,222 446,228 384,402" fill="#CBD5E1" />
+    <rect x="356" y="394" width="38" height="8" rx="3" fill="#64748B" transform="rotate(20 375 398)" />
+  </g>
+  <g id="gamora-head" data-part="head">
+    <path d="M206,102 C204,56 316,56 314,102 L324,204 L196,204 Z" fill="#18181B" />
+    <polygon points="198,162 222,162 216,204 196,204" fill="#BE185D" />
+    <polygon points="298,162 322,162 324,204 304,204" fill="#BE185D" />
+    <rect x="246" y="154" width="28" height="34" rx="10" fill="#15803D" />
+    <path d="M226,102 C226,74 294,74 294,102 L290,144 C288,160 276,170 260,170 C244,170 232,160 230,144 Z" fill="#22C55E" />
+    <circle cx="245" cy="122" r="3.5" fill="#09090B" />
+    <circle cx="275" cy="122" r="3.5" fill="#09090B" />
+  </g>
+</svg>

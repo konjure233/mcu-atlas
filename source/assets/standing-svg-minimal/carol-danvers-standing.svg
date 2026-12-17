@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="carol-danvers-legs" data-part="legs">
+    <polygon points="222,398 254,398 248,542 214,542" fill="#1E3A8A" />
+    <polygon points="214,542 248,542 244,656 206,656" fill="#DC2626" />
+    <path d="M196,656 L246,656 L248,682 L188,682 C188,668 192,660 196,656 Z" fill="#B91C1C" />
+    <polygon points="266,398 298,398 306,542 272,542" fill="#172554" />
+    <polygon points="272,542 306,542 314,656 276,656" fill="#DC2626" />
+    <path d="M274,656 L324,656 C328,660 332,668 332,682 L272,682 Z" fill="#B91C1C" />
+  </g>
+  <g id="carol-danvers-torso" data-part="torso">
+    <polygon points="196,188 324,188 308,398 212,398" fill="#1E3A8A" />
+    <polygon points="196,188 324,188 312,262 208,262" fill="#DC2626" />
+    <polygon points="260,214 268,236 290,242 268,248 260,270 252,248 230,242 252,236" fill="#FACC15" />
+    <rect x="212" y="346" width="96" height="18" rx="4" fill="#DC2626" />
+    <rect x="246" y="344" width="28" height="22" rx="4" fill="#FACC15" />
+  </g>
+  <g id="carol-danvers-left-arm" data-part="arm-l">
+    <polygon points="196,194 214,216 178,318 152,310" fill="#1E3A8A" />
+    <polygon points="152,310 178,318 166,398 142,392" fill="#DC2626" />
+    <circle cx="152" cy="406" r="14" fill="#FEF08A" />
+    <circle cx="152" cy="406" r="30" fill="#FACC15" fill-opacity="0.34" />
+  </g>
+  <g id="carol-danvers-right-arm" data-part="arm-r">
+    <polygon points="324,194 306,216 342,318 368,310" fill="#172554" />
+    <polygon points="342,318 368,310 378,392 354,398" fill="#DC2626" />
+    <circle cx="368" cy="406" r="14" fill="#FEF08A" />
+    <circle cx="368" cy="406" r="30" fill="#FACC15" fill-opacity="0.34" />
+  </g>
+  <g id="carol-danvers-head" data-part="head">
+    <path d="M210,102 C208,56 312,56 310,102 L320,188 L200,188 Z" fill="#FACC15" />
+    <rect x="246" y="154" width="28" height="34" rx="10" fill="#E6B89C" />
+    <path d="M226,102 C226,74 294,74 294,102 L290,144 C288,160 276,170 260,170 C244,170 232,160 230,144 Z" fill="#F2C9B2" />
+    <circle cx="245" cy="122" r="4" fill="#FEF08A" />
+    <circle cx="275" cy="122" r="4" fill="#FEF08A" />
+  </g>
+</svg>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="laura-x23-legs" data-part="legs">
+    <polygon points="222,416 254,416 248,562 216,562" fill="#18181B"/>
+    <polygon points="216,562 248,562 244,658 210,658" fill="#27272A"/>
+    <path d="M198,658 L246,658 L248,682 L192,682 Z" fill="#18181B"/>
+    <polygon points="266,416 298,416 304,562 272,562" fill="#18181B"/>
+    <polygon points="272,562 304,562 310,658 276,658" fill="#27272A"/>
+    <path d="M274,658 L322,658 L328,682 L272,682 Z" fill="#18181B"/>
+  </g>
+  <g id="laura-x23-torso" data-part="torso">
+    <!-- Compact yellow & black X-23 tactical suit -->
+    <polygon points="200,214 320,214 304,418 216,418" fill="#18181B"/>
+    <polygon points="218,228 260,290 302,228 292,356 228,356" fill="#FACC15"/>
+    <rect x="216" y="362" width="88" height="16" rx="4" fill="#DC2626"/>
+  </g>
+  <g id="laura-x23-left-arm" data-part="arm-l">
+    <polygon points="200,218 216,238 182,334 156,326" fill="#18181B"/>
+    <polygon points="156,326 182,334 170,404 146,398" fill="#FDBA74"/>
+    <circle cx="156" cy="410" r="11" fill="#18181B"/>
+    <!-- Twin Adamantium Claws (locked to left arm) -->
+    <polygon points="148,420 130,496 138,498 154,422" fill="#E2E8F0"/>
+    <polygon points="160,420 146,496 154,498 166,422" fill="#CBD5E1"/>
+  </g>
+  <g id="laura-x23-right-arm" data-part="arm-r">
+    <polygon points="320,218 304,238 338,334 364,326" fill="#18181B"/>
+    <polygon points="338,334 364,326 374,398 350,404" fill="#FDBA74"/>
+    <circle cx="364" cy="410" r="11" fill="#18181B"/>
+    <!-- Twin Adamantium Claws (locked to right arm) -->
+    <polygon points="360,420 374,496 366,498 354,422" fill="#CBD5E1"/>
+    <polygon points="372,420 390,496 382,498 366,422" fill="#E2E8F0"/>
+  </g>
+  <g id="laura-x23-head" data-part="head">
+    <path d="M214,126 C214,84 306,84 306,126 L316,208 L204,208 Z" fill="#18181B"/>
+    <rect x="246" y="176" width="28" height="36" rx="10" fill="#FDBA74"/>
+    <path d="M228,126 C228,98 292,98 292,126 L288,168 C286,184 274,192 260,192 C246,192 234,184 232,168 Z" fill="#FDBA74"/>
+    <polygon points="238,142 254,146 240,150" fill="#18181B"/>
+    <polygon points="282,142 266,146 280,150" fill="#18181B"/>
+  </g>
+</svg>

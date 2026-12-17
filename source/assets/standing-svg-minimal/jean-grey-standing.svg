@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="jean-grey-fx" data-part="prop">
+    <!-- Radiant Phoenix aura behind silhouette -->
+    <polygon points="260,82 340,186 436,158 378,274 422,366 260,310 98,366 142,274 84,158 180,186" fill="#F97316" fill-opacity="0.20"/>
+  </g>
+  <g id="jean-grey-legs" data-part="legs">
+    <polygon points="220,400 254,400 248,554 214,554" fill="#991B1B"/>
+    <polygon points="214,554 248,554 244,658 208,658" fill="#7F1D1D"/>
+    <path d="M196,658 L246,658 L248,682 L190,682 Z" fill="#F59E0B"/>
+    <polygon points="266,400 300,400 306,554 272,554" fill="#991B1B"/>
+    <polygon points="272,554 306,554 312,658 276,658" fill="#7F1D1D"/>
+    <path d="M274,658 L324,658 L330,682 L272,682 Z" fill="#F59E0B"/>
+  </g>
+  <g id="jean-grey-torso" data-part="torso">
+    <polygon points="196,192 324,192 306,402 214,402" fill="#B91C1C"/>
+    <!-- Golden Phoenix chest emblem -->
+    <polygon points="260,218 302,248 276,262 260,312 244,262 218,248" fill="#FACC15"/>
+    <polygon points="212,352 308,352 314,370 206,370" fill="#F59E0B"/>
+    <polygon points="260,368 296,436 276,442 256,374" fill="#FACC15"/>
+  </g>
+  <g id="jean-grey-left-arm" data-part="arm-l">
+    <polygon points="196,196 212,218 176,326 150,318" fill="#991B1B"/>
+    <polygon points="150,318 176,326 164,402 140,396" fill="#F59E0B"/>
+    <circle cx="150" cy="408" r="12" fill="#FDE68A"/>
+    <circle cx="150" cy="408" r="26" fill="#F97316" fill-opacity="0.34"/>
+  </g>
+  <g id="jean-grey-right-arm" data-part="arm-r">
+    <polygon points="324,196 308,218 344,326 370,318" fill="#991B1B"/>
+    <polygon points="344,326 370,318 380,396 356,402" fill="#F59E0B"/>
+    <circle cx="370" cy="408" r="12" fill="#FDE68A"/>
+    <circle cx="370" cy="408" r="26" fill="#F97316" fill-opacity="0.34"/>
+  </g>
+  <g id="jean-grey-head" data-part="head">
+    <!-- Flowing fiery red hair -->
+    <path d="M210,110 C206,62 314,62 310,110 L328,202 L192,202 Z" fill="#DC2626"/>
+    <rect x="246" y="156" width="28" height="34" rx="10" fill="#FDBA74"/>
+    <path d="M226,104 C226,74 294,74 294,104 L290,148 C288,164 274,174 260,174 C246,174 232,164 230,148 Z" fill="#FDBA74"/>
+    <path d="M222,102 C226,68 294,68 298,102 C282,88 238,88 222,102 Z" fill="#B91C1C"/>
+    <!-- Glowing Phoenix eyes -->
+    <ellipse cx="246" cy="122" rx="7" ry="4" fill="#FEF08A"/>
+    <ellipse cx="274" cy="122" rx="7" ry="4" fill="#FEF08A"/>
+  </g>
+</svg>

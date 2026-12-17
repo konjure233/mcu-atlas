@@ -1,0 +1,630 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MCU 漫威故事宇宙 · 人物关系与观影图谱</title>
+  <!-- INLINE_STYLES -->
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">MCU</div>
+        <div>
+          <h1 class="brand-title">MCU 漫威故事宇宙</h1>
+          <div class="brand-sub" id="metaSub">106 位漫威角色动态立绘 · 无限传奇 + 多元宇宙 + X 战警宇宙 + 无限宝石全图谱</div>
+        </div>
+      </div>
+      <nav class="nav-tabs" aria-label="主导航">
+        <button class="nav-tab active" data-tab="graph" type="button">关系图</button>
+        <button class="nav-tab" data-tab="timeline" type="button">MCU 时间轴</button>
+        <button class="nav-tab" data-tab="tour" type="button">故事导览</button>
+        <button class="nav-tab" data-tab="gallery" type="button">角色图鉴</button>
+        <button class="nav-tab nav-tab-eng" data-tab="engineering" type="button">⚙️ 叙事工程</button>
+        <button class="nav-tab" data-tab="evidence" type="button">证据与版本</button>
+      </nav>
+      <div class="topbar-actions">
+        <button id="cmdKTriggerBtn" class="btn-outline cmdk-trigger" type="button" title="打开全局快速检索 (⌘K / Ctrl+K)">🔍 检索 <kbd>⌘K</kbd></button>
+        <div class="skin-switcher" role="group" aria-label="视觉皮肤切换">
+          <button class="skin-btn active" data-skin="light" type="button" title="标准扁平矢量原色">原色</button>
+          <button class="skin-btn" data-skin="dark" type="button" title="影院暗黑模式">暗黑</button>
+          <button class="skin-btn" data-skin="comic" type="button" title="复古美漫印刷滤镜（零额外体积）">复古美漫</button>
+        </div>
+        <div class="channel-brand-badge site-channel-brand" title="新博物">
+          <img class="channel-brand-logo" src="data:image/png;base64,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" alt="新博物 Logo">
+          <span class="channel-brand-name">新博物</span>
+        </div>
+        <button id="themeToggleBtn" type="button" style="display:none;" aria-hidden="true"></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-shell">
+    <!-- TAB 1: GRAPH -->
+    <section id="panel-graph" class="view-panel active" aria-label="人物关系图">
+      <div class="toolbar">
+        <div class="work-pills" id="workPills" role="group" aria-label="按电影筛选"></div>
+        <div id="infinitySagaDrawer" class="infinity-drawer" aria-label="MCU 故事宇宙作品目录"></div>
+        <div class="filter-row">
+          <div class="search-box">
+            <input id="searchInput" type="search" autocomplete="off" placeholder="搜索中文名、英文名或别名（快捷键 /）" aria-label="搜索角色" aria-autocomplete="list" aria-controls="searchDropdown">
+            <div id="searchDropdown" class="search-dropdown" role="listbox" aria-label="角色搜索联想"></div>
+          </div>
+          <select id="regionSelect" class="filter-select" aria-label="按阵营筛选"></select>
+          <select id="universeSelect" class="filter-select" aria-label="按宇宙筛选"></select>
+          <select id="edgeTypeSelect" class="filter-select" aria-label="按关系类型筛选"></select>
+          <div class="toggle-group" role="group" aria-label="节点视图切换">
+            <button id="modePortraitBtn" class="toggle-btn active" type="button">立绘视图</button>
+            <button id="modeBadgeBtn" class="toggle-btn" type="button">圆徽视图</button>
+          </div>
+          <div class="toggle-group" role="group" aria-label="角色精简模式切换">
+            <button id="scopeAllBtn" class="toggle-btn active" type="button">显示全部</button>
+            <button id="scopeHeroBtn" class="toggle-btn" type="button" title="仅显示超级英雄角色及其相互关系">简版（仅超英）</button>
+          </div>
+          <label class="display-switch active" id="showDescLabel" title="开启后在角色节点下方显示一句话简介">
+            <input id="showDescToggle" type="checkbox" checked>
+            <span>角色介绍</span>
+          </label>
+          <label class="display-switch active" id="showEdgeLabelsLabel" title="开启后在关系连线上直接显示简明关系标注">
+            <input id="showEdgeLabelsToggle" type="checkbox" checked>
+            <span>连线标注</span>
+          </label>
+          <label class="promo-switch" title="默认隐藏，开启后展示官方剧照与简介直接支持的复联5观察边">
+            <input id="promoToggle" type="checkbox">
+            <span>显示复联5预告观察</span>
+          </label>
+          <label class="spoiler-switch" title="开启后仅显示你在「MCU 时间轴」标记为已看的作品所对应的关系与角色">
+            <input id="spoilerSafeToggle" type="checkbox">
+            <span>防剧透（仅已看）</span>
+          </label>
+          <button id="pathFinderToggleBtn" class="btn-outline" type="button" title="查询任意两位角色之间的最短关系链">🔗 两人路径</button>
+          <button id="resetFiltersBtn" class="btn-outline" type="button">重置筛选</button>
+        </div>
+
+        <!-- Shortest Path Finder Bar -->
+        <div id="pathFinderBar" class="path-finder-bar">
+          <div class="path-finder-controls">
+            <strong style="font-size:13px;">最短关系路径查询</strong>
+            <select id="pathFromSelect" class="filter-select" aria-label="起点角色"></select>
+            <span class="path-arrow">⇄</span>
+            <select id="pathToSelect" class="filter-select" aria-label="终点角色"></select>
+            <button id="pathFindBtn" class="btn-primary" type="button">查找路径</button>
+            <button id="pathClearBtn" class="btn-outline" type="button">清除高亮</button>
+          </div>
+          <div id="pathResultStrip" class="path-result-strip"></div>
+        </div>
+      </div>
+
+      <div id="spoilerSafeBanner" class="status-banner spoiler-banner" role="status">
+        <div id="spoilerSafeBannerText"></div>
+        <div style="display:flex;gap:6px;flex-shrink:0;">
+          <button id="goTimelineForSpoilerBtn" class="btn-outline" type="button">去时间轴勾选已看</button>
+          <button id="disableSpoilerSafeBtn" class="btn-outline" type="button">关闭防剧透</button>
+        </div>
+      </div>
+
+      <div id="doomsdayBanner" class="status-banner" role="status">
+        <div>
+          <strong>《复仇者联盟5：毁灭之日》当前处于「官方预告（公映前）」阶段</strong>（资料截止 2026-12-12）：中国内地定档 2026-12-16，北美定档 2026-12-18。官宣演员（announced_cast）与预告剧照观察（official_promo）严格分层，小罗伯特·唐尼饰演的毁灭博士与托尼·斯塔克无经证实的剧情连线。
+        </div>
+        <button id="bannerPromoBtn" class="btn-outline" type="button">切换预告观察边</button>
+      </div>
+
+      <div class="graph-layout">
+        <div class="canvas-card" id="graphCanvasCard">
+          <div class="tour-strip" id="tourStrip">
+            <div>
+              <strong id="tourStripTitle">导览模式</strong>
+              <span id="tourStripText" style="margin-left:8px;color:var(--ink-muted);"></span>
+            </div>
+            <div style="display:flex;gap:6px;">
+              <button id="tourPrevBtn" class="btn-outline" type="button">上一步</button>
+              <button id="tourNextBtn" class="btn-outline" type="button">下一步</button>
+              <button id="tourExitBtn" class="btn-outline" type="button">退出导览</button>
+            </div>
+          </div>
+
+          <div id="activeMovieStrip" class="active-movie-strip"></div>
+          <div class="canvas-header">
+            <span id="graphStats">加载中...</span>
+            <div class="zoom-controls">
+              <div class="canvas-mode-switch" role="group" aria-label="画布模式切换">
+                <button id="canvasBrowseBtn" class="active" type="button" title="浏览模式：节点锁定防误拖，点击角色直接弹出角色图鉴">👁️ 浏览模式</button>
+                <button id="canvasEditBtn" type="button" title="编辑模式：按住任意节点可鼠标自由拖动排版">✏️ 编辑模式</button>
+              </div>
+              <button id="ratio34Btn" type="button" title="切换竖屏 3:4 画幅比例（适合手机浏览与竖屏截图）">📱 竖屏 3:4</button>
+              <button id="fullscreenBtn" type="button" title="全屏查看关系图谱 (Esc 退出)">⛶ 全屏</button>
+              <button id="zoomOutBtn" type="button" title="缩小 (-)">−</button>
+              <button id="saveLayoutBtn" type="button" title="保存当前调整的节点位置与标注设置（刷新后自动恢复）">💾 保存</button>
+              <div class="export-menu-wrap">
+                <button id="exportGraphBtn" type="button" title="导出当前关系图谱为高清 PNG 图片或矢量 SVG">📤 导出</button>
+                <div id="exportGraphMenu" class="export-menu" role="menu" aria-hidden="true">
+                  <button id="exportPngBtn" type="button" role="menuitem">🖼️ 导出高清 PNG 图片（2×）</button>
+                  <button id="exportSvgBtn" type="button" role="menuitem">📐 导出矢量 SVG 文件</button>
+                </div>
+              </div>
+              <button id="zoomResetBtn" type="button" title="复位视图 (0)">复位</button>
+              <button id="zoomInBtn" type="button" title="放大 (+)">+</button>
+            </div>
+          </div>
+
+          <div class="svg-stage" id="svgStage">
+            <div class="channel-brand-badge fullscreen-channel-brand" aria-label="新博物">
+              <img class="channel-brand-logo" src="data:image/png;base64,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" alt="新博物 Logo">
+              <span class="channel-brand-name">新博物</span>
+            </div>
+            <svg id="graphSvg" viewBox="0 0 2240 1140" role="img" aria-label="复仇者联盟人物关系图谱画布">
+              <defs>
+                <marker id="arrow-core" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#1d4ed8"></path>
+                </marker>
+                <marker id="arrow-conflict" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#b91c1c"></path>
+                </marker>
+                <marker id="arrow-context" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"></path>
+                </marker>
+                <marker id="arrow-variant" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#b45309"></path>
+                </marker>
+                <marker id="arrow-promo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="#6d28d9"></path>
+                </marker>
+                <clipPath id="badgeAvatarClip"><circle cx="0" cy="-8" r="24"/></clipPath>
+              </defs>
+              <g id="viewportGroup"></g>
+            </svg>
+            <div id="edgeTooltip" class="edge-tooltip" role="tooltip" aria-hidden="true"></div>
+            <div id="annotationEditPopover" class="annotation-edit-popover" aria-hidden="true">
+              <div class="annotation-edit-head">
+                <span id="annotationEditTitle">编辑标注</span>
+                <button id="annotationCloseBtn" type="button" aria-label="关闭">✕</button>
+              </div>
+              <div class="annotation-edit-row">
+                <input id="annotationEditInput" type="text" maxlength="24" placeholder="输入简明标注..." />
+                <button id="annotationApplyBtn" class="btn-primary" type="button">应用</button>
+                <button id="annotationResetBtn" class="btn-outline" type="button">默认</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="legend-bar" id="legendBar">
+            <span class="legend-item">
+              <svg class="legend-line" viewBox="0 0 24 10"><line x1="0" y1="5" x2="24" y2="5" stroke="#1d4ed8" stroke-width="2.2"/></svg>
+              实线：同队/亲属（无向无箭头）
+            </span>
+            <span class="legend-item">
+              <svg class="legend-line" viewBox="0 0 24 10"><line x1="0" y1="5" x2="24" y2="5" stroke="#0f766e" stroke-width="2.2" stroke-dasharray="6,3"/></svg>
+              长虚线：结盟/师徒/继任/造物
+            </span>
+            <span class="legend-item">
+              <svg class="legend-line" viewBox="0 0 24 10"><line x1="0" y1="5" x2="24" y2="5" stroke="#b91c1c" stroke-width="2.2" stroke-dasharray="3,2"/></svg>
+              短虚线：对立冲突
+            </span>
+            <span class="legend-item">
+              <svg class="legend-line" viewBox="0 0 24 10"><line x1="0" y1="5" x2="24" y2="5" stroke="#b45309" stroke-width="2.2" stroke-dasharray="2,3"/></svg>
+              点线：时间线变体关联
+            </span>
+            <span class="legend-item">
+              <svg class="legend-line" viewBox="0 0 24 10"><line x1="0" y1="5" x2="24" y2="5" stroke="#6d28d9" stroke-width="2.2" stroke-dasharray="8,3,2,3"/></svg>
+              点划线：复联5预告观察（默认隐藏）
+            </span>
+            <span class="legend-item">悬停连线可看速览气泡 · 箭头仅用于有向关系</span>
+          </div>
+        </div>
+
+        <aside class="detail-card" id="detailDrawer" aria-live="polite">
+          <div class="detail-empty">
+            <h3 style="margin-top:0;">人物与关系详情</h3>
+            <p>点击画布中的任意<strong>人物节点</strong>或<strong>关系连线</strong>，即可查看所属宇宙、参演作品、关联边与可点击的官方出处。</p>
+            <p>支持鼠标拖拽平移、滚轮/按钮缩放、手机端双指缩放图谱（图外页面正常滚动），以及按 <code>Esc</code> 回到总览。</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- TAB 1.5: MCU TIMELINE -->
+    <section id="panel-timeline" class="view-panel" aria-label="MCU 电影宇宙时间轴">
+      <div class="timeline-hero">
+        <div class="timeline-hero-top">
+          <div>
+            <h2 style="margin:0 0 4px;font-size:19px;">MCU 漫威电影宇宙时间轴与观影指南</h2>
+            <div style="color:var(--ink-muted);font-size:13px;">涵盖无限传奇与多元宇宙传奇全部 40 部院线电影、7 部核心衔接剧集及旧福斯 X 战警背景；内置豆瓣评分、低分片 1 分钟速通要点、本地已看打卡与防剧透联动。</div>
+          </div>
+          <div class="watch-progress-box">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12.5px;flex-wrap:wrap;">
+              <strong id="watchProgressText">已看打卡：0 / 52 部 (0%)</strong>
+              <div style="display:flex;gap:4px;">
+                <button id="exportWatchedBtn" class="btn-outline" style="padding:3px 8px;font-size:11.5px;" type="button">导出/导入</button>
+                <button id="clearWatchedBtn" class="btn-outline" style="padding:3px 8px;font-size:11.5px;" type="button">清空</button>
+              </div>
+            </div>
+            <div class="progress-track"><div id="watchProgressBar" class="progress-fill" style="width:0%;"></div></div>
+          </div>
+        </div>
+        <div class="filter-row" style="margin-top:12px;">
+          <div class="toggle-group" role="group" aria-label="时间轴排序切换">
+            <button id="tlSortReleaseBtn" class="toggle-btn active" type="button">上映顺序</button>
+            <button id="tlSortChronoBtn" class="toggle-btn" type="button">片内时间线</button>
+            <button id="tlSortScoreBtn" class="toggle-btn" type="button">豆瓣高分</button>
+          </div>
+          <input id="tlSearchInput" type="search" placeholder="搜索片名、英文名或登场角色..." style="padding:6px 10px;border:1px solid var(--border-strong);border-radius:8px;min-width:190px;background:var(--surface);">
+          <select id="tlSagaSelect" class="filter-select" aria-label="按传奇筛选">
+            <option value="all">全部传奇</option>
+            <option value="infinity">无限传奇（阶段1–3）</option>
+            <option value="multiverse">多元宇宙传奇（阶段4–6）</option>
+            <option value="legacy">跨宇宙旧版影视</option>
+          </select>
+          <select id="tlPhaseSelect" class="filter-select" aria-label="按阶段筛选">
+            <option value="all">全部阶段</option>
+            <option value="1">阶段一（2008–2012）</option>
+            <option value="2">阶段二（2013–2015）</option>
+            <option value="3">阶段三（2016–2019）</option>
+            <option value="4">阶段四（2021–2022）</option>
+            <option value="5">阶段五（2023–2025）</option>
+            <option value="6">阶段六（2025–2027）</option>
+          </select>
+          <select id="tlTierSelect" class="filter-select" aria-label="按观影路线筛选">
+            <option value="all">全部观影级别</option>
+            <option value="essential">复联核心必看</option>
+            <option value="doomsday_prep">《复联5》映前速补路线</option>
+          </select>
+          <select id="tlScoreSelect" class="filter-select" aria-label="按豆瓣口碑筛选">
+            <option value="all">全部豆瓣评分</option>
+            <option value="8.0">8.0+ 高分神作</option>
+            <option value="7.5">7.5+ 口碑优选</option>
+            <option value="low">6.0 以下（含速通卡）</option>
+          </select>
+          <select id="tlTypeSelect" class="filter-select" aria-label="按载体筛选">
+            <option value="all">电影 + 重点剧集</option>
+            <option value="film">仅院线电影（40部）</option>
+            <option value="series">仅重点剧集（7部）</option>
+          </select>
+        </div>
+      </div>
+      <div id="timelineContainer" class="timeline-container"></div>
+    </section>
+
+    <!-- TAB 2: TOUR -->
+    <section id="panel-tour" class="view-panel" aria-label="分部故事导览">
+      <div class="panel-box" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;">
+        <div>
+          <h3 style="margin:0 0 4px;">MCU 故事宇宙专题导览与神器流转</h3>
+          <div style="color:var(--ink-muted);font-size:13px;">切换 4 条专题故事线逐步定位人物与关系，或追踪 6 颗无限宝石与核心神器的跨影片流转路线。</div>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+          <label class="spoiler-switch" title="开启后自动模糊尚未在时间轴标记为已看的导览步骤">
+            <input id="tourSpoilerSafeToggle" type="checkbox">
+            <span>防剧透（按已看解锁）</span>
+          </label>
+          <label class="promo-switch" style="background:var(--surface-alt);border-color:var(--border-strong);color:var(--ink);">
+            <input id="spoilerToggle" type="checkbox" checked>
+            <span>显示剧透步骤正文</span>
+          </label>
+        </div>
+      </div>
+      <div class="tour-subbar" id="tourSubbar">
+        <div class="toggle-group" role="group" aria-label="故事导览与神器追踪切换">
+          <button id="tourModeArcsBtn" class="toggle-btn active" type="button">🎬 专题故事路线</button>
+          <button id="tourModeArtifactsBtn" class="toggle-btn" type="button">💎 无限宝石与神器流转</button>
+        </div>
+        <div class="work-pills" id="tourArcPills" role="group" aria-label="专题路线切换"></div>
+      </div>
+      <div class="tour-grid" id="tourGrid"></div>
+      <div class="artifacts-grid" id="artifactsGrid" style="display:none;"></div>
+    </section>
+
+    <!-- TAB 3: GALLERY -->
+    <section id="panel-gallery" class="view-panel" aria-label="角色立绘图鉴">
+      <div class="gallery-bar">
+        <div>
+          <strong id="galleryCounter">角色立绘：0 位</strong>
+          <span style="margin-left:8px;color:var(--ink-muted);font-size:12.5px;">图鉴支持角色分组骨骼动态演绎（悬停或弹窗可触发招牌动作），并支持一键下载静态 SVG 或离线导出动态 GIF。</span>
+        </div>
+        <div class="filter-row">
+          <input id="gallerySearch" type="search" placeholder="搜索图鉴角色..." style="padding:6px 10px;border:1px solid var(--border-strong);border-radius:8px;background:var(--surface);">
+          <select id="galleryRegion" class="filter-select" aria-label="图鉴阵营筛选"></select>
+          <select id="galleryUniverse" class="filter-select" aria-label="图鉴宇宙筛选"></select>
+          <div class="toggle-group" role="group" aria-label="立绘动态开关">
+            <button id="motionOnBtn" class="toggle-btn active" type="button">动态</button>
+            <button id="motionOffBtn" class="toggle-btn" type="button">静止</button>
+          </div>
+          <div class="toggle-group" role="group" aria-label="图鉴底色切换">
+            <button id="bgLightBtn" class="toggle-btn active" type="button">浅底</button>
+            <button id="bgDarkBtn" class="toggle-btn" type="button">深底</button>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </section>
+
+
+    <!-- TAB 3.5: NARRATIVE ENGINEERING MODE -->
+    <section id="panel-engineering" class="view-panel" aria-label="叙事工程模式">
+      <div class="eng-hero">
+        <div class="eng-hero-head">
+          <div>
+            <div class="eng-eyebrow">PRODUCTIVE ENTERTAINMENT WORKBENCH · 生产型娱乐工作台</div>
+            <h2 class="eng-title">MCU 故事宇宙 · 叙事工程与工业化复盘</h2>
+            <p class="eng-desc">不止于浏览角色关系：透视凯文·费奇与“漫威议会” 18 年共享宇宙的多线合流结构、产能与口碑因果规律，并将成熟方法论直接复用为你的故事宇宙蓝图。</p>
+          </div>
+
+        </div>
+        <div class="eng-subtabs" role="tablist" aria-label="叙事工程子视图">
+          <button class="eng-subtab active" data-eng-tab="metro" type="button" role="tab" aria-selected="true">🚇 多线地铁图</button>
+          <button class="eng-subtab" data-eng-tab="analytics" type="button" role="tab" aria-selected="false">📊 产能口碑与 X 光复盘</button>
+          <button class="eng-subtab" data-eng-tab="blueprint" type="button" role="tab" aria-selected="false">📐 故事宇宙蓝图工坊</button>
+        </div>
+      </div>
+
+      <!-- SUBVIEW 1: METRO STORYLINE MAP -->
+      <div id="eng-view-metro" class="eng-subview active">
+        <div class="eng-card">
+          <div class="eng-card-head">
+            <div>
+              <h3>多泳道故事线合流地铁图（2008–2027）</h3>
+              <p class="eng-muted">横轴按阶段 P1–P6 排布，纵轴为 5 条核心故事线；金色双环为多线合流枢纽，红色虚线断口标注“康线腰斩 → 换轨毁灭博士”。点击任意站点可解剖工程结构并一键跳回人物图谱。</p>
+            </div>
+            <div class="eng-metro-legend">
+              <span><i class="dot dot-high"></i>≥7.5 高分</span>
+              <span><i class="dot dot-mid"></i>6.0–7.4 中等</span>
+              <span><i class="dot dot-low"></i>&lt;6.0 翻车</span>
+              <span><i class="dot dot-hub"></i>大事件枢纽</span>
+              <span><i class="dot dot-series"></i>菱形=剧集</span>
+            </div>
+          </div>
+          <div id="engLanePills" class="work-pills" style="margin-bottom:10px;"></div>
+          <div class="eng-metro-scroll" id="engMetroScroll">
+            <svg id="engMetroSvg" class="eng-metro-svg" viewBox="0 0 1920 560" role="img" aria-label="MCU 五大故事线合流地铁图"></svg>
+          </div>
+        </div>
+        <div id="engMetroDetail" class="eng-metro-detail"></div>
+      </div>
+
+      <!-- SUBVIEW 2: PACING & X-RAY ANALYTICS -->
+      <div id="eng-view-analytics" class="eng-subview">
+        <div class="eng-card">
+          <div class="eng-card-head">
+            <div>
+              <h3>产能 × 口碑双轴心电图（2008–2027）</h3>
+              <p class="eng-muted">柱状为年度作品产能（电影 + 核心剧集），折线为年度院线豆瓣均分；点击顶部组织里程碑旗帜或任意年份，查看背后的工业化因果归因。</p>
+            </div>
+            <div class="eng-chart-legend">
+              <span><i class="swatch swatch-film"></i>院线电影数</span>
+              <span><i class="swatch swatch-series"></i>核心剧集数</span>
+              <span><i class="swatch swatch-line"></i>年度院线豆瓣均分</span>
+            </div>
+          </div>
+          <div class="eng-chart-wrap">
+            <svg id="engPacingSvg" class="eng-pacing-svg" viewBox="0 0 1120 340" role="img" aria-label="MCU 产能与豆瓣口碑双轴图表"></svg>
+          </div>
+          <div id="engMilestoneBanner" class="eng-milestone-banner"></div>
+        </div>
+
+        <div class="eng-card">
+          <div class="eng-card-head">
+            <div>
+              <h3>凯文·费奇造宇宙：4 大工业支柱与 5 条长线铁律</h3>
+              <p class="eng-muted">从 2015 年“漫威议会”成立到 2024–2026 年艾格限产回调，提炼出的可复用世界观治理规则。</p>
+            </div>
+          </div>
+          <div id="engRulesGrid" class="eng-rules-grid"></div>
+        </div>
+
+        <div class="eng-card">
+          <div class="eng-card-head">
+            <div>
+              <h3>作品 X 光工程积木矩阵</h3>
+              <p class="eng-muted">把代表性作品拆解为「类型外壳 + 情感锚点 + 埋入钩子 + 补课门槛」四块工程积木，按规律筛选对照正反案例。</p>
+            </div>
+          </div>
+          <div id="engXrayFilters" class="work-pills" style="margin-bottom:12px;"></div>
+          <div id="engXrayGrid" class="eng-xray-grid"></div>
+        </div>
+      </div>
+
+      <!-- SUBVIEW 3: STORY UNIVERSE BLUEPRINT BUILDER -->
+      <div id="eng-view-blueprint" class="eng-subview">
+        <div class="eng-blueprint-layout">
+          <div class="eng-card eng-bp-controls">
+            <div class="eng-card-head" style="margin-bottom:10px;">
+              <div>
+                <h3>故事宇宙蓝图参数沙盘</h3>
+                <p class="eng-muted">调节你的共享宇宙规划参数，实时运行基于 MCU 18 年数据提炼的风险体检规则引擎。</p>
+              </div>
+            </div>
+            <div class="eng-preset-row">
+              <button class="btn-outline eng-preset-btn" data-bp-preset="infinity" type="button">套用：无限传奇标杆</button>
+              <button class="btn-outline eng-preset-btn" data-bp-preset="overload" type="button">套用：阶段四过载反例</button>
+              <button class="btn-outline eng-preset-btn" data-bp-preset="indie" type="button">套用：轻量原创 IP 起步</button>
+            </div>
+
+            <div class="eng-form-group">
+              <label for="bpNameInput">宇宙/项目名称</label>
+              <input id="bpNameInput" type="text" value="新纪元共享故事宇宙" maxlength="40">
+            </div>
+
+            <div class="eng-form-group">
+              <div class="eng-range-head">
+                <label for="bpYearsRange">规划周期（年）</label>
+                <strong id="bpYearsVal">6 年</strong>
+              </div>
+              <input id="bpYearsRange" type="range" min="3" max="15" value="6">
+            </div>
+
+            <div class="eng-form-group">
+              <div class="eng-range-head">
+                <label for="bpWorksRange">规划作品总数（电影 + 剧集）</label>
+                <strong id="bpWorksVal">12 部</strong>
+              </div>
+              <input id="bpWorksRange" type="range" min="4" max="24" value="12">
+            </div>
+
+            <div class="eng-form-group">
+              <div class="eng-range-head">
+                <label for="bpAnchorsRange">核心情感锚点主角数</label>
+                <strong id="bpAnchorsVal">3 位</strong>
+              </div>
+              <input id="bpAnchorsRange" type="range" min="1" max="6" value="3">
+            </div>
+
+            <div class="eng-form-group">
+              <div class="eng-range-head">
+                <label for="bpHubIntervalRange">大事件收口间隔（每 N 部合流一次）</label>
+                <strong id="bpHubIntervalVal">每 5 部</strong>
+              </div>
+              <input id="bpHubIntervalRange" type="range" min="3" max="10" value="5">
+            </div>
+
+            <div class="eng-form-group">
+              <div class="eng-range-head">
+                <label for="bpSeriesPctRange">跨媒介剧集/衍生占比</label>
+                <strong id="bpSeriesPctVal">25%</strong>
+              </div>
+              <input id="bpSeriesPctRange" type="range" min="0" max="70" step="5" value="25">
+            </div>
+
+            <div class="eng-form-group">
+              <label for="bpBarrierSelect">单部作品平均补课门槛</label>
+              <select id="bpBarrierSelect" class="filter-select" style="width:100%;">
+                <option value="low">零门槛独立成篇（仅彩蛋联动）</option>
+                <option value="mid" selected>轻度联动（看过 1–2 部前作体验更佳）</option>
+                <option value="high">强绑定前置（必须补完剧集/前作才能看懂）</option>
+              </select>
+            </div>
+
+            <div class="eng-form-group">
+              <label>单部类型混搭池（建议 ≥3 种以防题材疲劳）</label>
+              <div class="eng-genre-checks" id="bpGenreChecks">
+                <label><input type="checkbox" value="动作冒险" checked> 动作冒险</label>
+                <label><input type="checkbox" value="政治惊悚" checked> 政治惊悚</label>
+                <label><input type="checkbox" value="太空歌剧" checked> 太空歌剧</label>
+                <label><input type="checkbox" value="侠盗喜剧"> 侠盗喜剧</label>
+                <label><input type="checkbox" value="心理悬疑"> 心理悬疑</label>
+                <label><input type="checkbox" value="东方武侠/奇幻"> 东方武侠/奇幻</label>
+              </div>
+            </div>
+
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px;">
+              <button id="bpExportMdBtn" class="btn-primary" type="button">⬇️ 导出 Markdown 策划案</button>
+              <button id="bpCopyJsonBtn" class="btn-outline" type="button">📋 复制 JSON 配置</button>
+            </div>
+          </div>
+
+          <div class="eng-bp-output">
+            <div class="eng-card">
+              <div class="eng-bp-score-head">
+                <div>
+                  <h3 id="bpPreviewTitle" style="margin:0 0 4px;">新纪元共享故事宇宙 · 架构体检</h3>
+                  <div id="bpPreviewSub" class="eng-muted"></div>
+                </div>
+                <div class="eng-score-ring" id="bpScoreBadge">
+                  <span class="eng-score-num" id="bpScoreNum">88</span>
+                  <span class="eng-score-lbl">健康度</span>
+                </div>
+              </div>
+              <div class="eng-bp-timeline-wrap">
+                <svg id="bpTimelineSvg" class="eng-bp-svg" viewBox="0 0 760 220" role="img" aria-label="自动生成的故事宇宙阶段排期图"></svg>
+              </div>
+            </div>
+
+            <div class="eng-card">
+              <h3 style="margin:0 0 10px;">MCU 经验规则引擎 · 实时风险体检</h3>
+              <div id="bpDiagnosticsList" class="eng-diag-list"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: EVIDENCE -->
+    <section id="panel-evidence" class="view-panel" aria-label="证据卡与版本说明">
+      <div class="evidence-layout" id="evidenceCardsGrid"></div>
+      <div class="panel-box">
+        <h3>收录作品与地区上映状态（截至 2026-12-12）</h3>
+        <div class="table-wrap">
+          <table class="data-table" id="worksTable">
+            <thead>
+              <tr>
+                <th>作品</th>
+                <th>年份 / 豆瓣</th>
+                <th>核验状态与版本说明</th>
+                <th>出处链接</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="panel-box">
+        <h3>待核验事项（Pending）与版本变更记录</h3>
+        <div id="pendingList"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Gallery Lightbox Modal -->
+  <div id="galleryModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
+        <h3 id="modalTitle" style="margin:0;font-size:18px;"></h3>
+        <button id="closeModalBtn" class="btn-outline" type="button">关闭</button>
+      </div>
+      <div class="modal-grid">
+        <div>
+          <div id="modalStage" class="modal-stage"></div>
+          <div style="display:flex;gap:6px;margin-top:8px;">
+            <button id="modalActionBtn" class="btn-outline" style="flex:1;" type="button">触发招牌动作</button>
+            <button id="modalBgToggle" class="btn-outline" style="flex:1;" type="button">深/浅底色</button>
+          </div>
+          <div style="display:flex;gap:6px;margin-top:6px;">
+            <button id="modalDownloadBtn" class="btn-outline" style="flex:1;" type="button" title="零 style 标签，完整 data-part 语义分组，可直接导入 AE/Figma">↓ AE 绑骨静态</button>
+            <button id="modalDownloadAnimBtn" class="btn-outline" style="flex:1;" type="button" title="自包含 CSS 动效与 --mg-speed 倍速变量">↓ 动态版 .svg</button>
+            <button id="modalGifBtn" class="btn-primary" style="flex:1;" type="button">导出 .gif</button>
+          </div>
+        </div>
+        <div id="modalMeta"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Watch Progress Export / Import Modal -->
+  <div id="progressModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="progressModalTitle">
+    <div class="modal-dialog" style="max-width:560px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+        <h3 id="progressModalTitle" style="margin:0;font-size:17px;">观影进度导出与导入</h3>
+        <button id="closeProgressModalBtn" class="btn-outline" type="button">关闭</button>
+      </div>
+      <p style="margin:0 0 10px;font-size:13px;color:var(--ink-muted);">复制下方进度码即可在其他设备或浏览器恢复你的「MCU 时间轴」已看打卡记录；将他处复制的进度码粘贴进输入框点击导入即可同步。</p>
+      <textarea id="progressCodeArea" class="progress-textarea" rows="5" placeholder="粘贴 MCU-WATCHED:... 进度码或作品 ID JSON 数组"></textarea>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;justify-content:flex-end;">
+        <button id="copyProgressCodeBtn" class="btn-outline" type="button">复制当前进度码</button>
+        <button id="importMergeBtn" class="btn-outline" type="button">合并导入</button>
+        <button id="importReplaceBtn" class="btn-primary" type="button">覆盖导入</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Global Cmd+K Command Palette -->
+  <div id="cmdKModal" class="modal-backdrop cmdk-backdrop" role="dialog" aria-modal="true" aria-label="全局快速检索">
+    <div class="cmdk-dialog">
+      <div class="cmdk-input-wrap">
+        <span style="opacity:0.6;">🔍</span>
+        <input id="cmdKInput" type="search" autocomplete="off" placeholder="输入角色名、电影/剧集名、或功能（如：地铁图 / 蓝图 / 灭霸）…">
+        <button id="cmdKCloseBtn" class="btn-outline" style="padding:3px 8px;font-size:11.5px;" type="button">ESC</button>
+      </div>
+      <div id="cmdKResults" class="cmdk-results" role="listbox"></div>
+      <div class="cmdk-foot">
+        <span>点击跳转 · <code>ESC</code> 关闭</span>
+        <span>快捷键 <code>⌘K</code> / <code>Ctrl+K</code></span>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- INLINE_DATA -->
+  <!-- INLINE_SCRIPT -->
+</body>
+</html>

@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="james-rhodes-legs" data-part="legs">
+    <polygon points="210,398 252,398 244,536 202,536" fill="#475569" />
+    <polygon points="202,536 244,536 240,652 196,652" fill="#334155" />
+    <path d="M186,652 L244,652 L246,682 L176,682 C176,666 180,658 186,652 Z" fill="#1E293B" />
+    <polygon points="268,398 310,398 318,536 276,536" fill="#334155" />
+    <polygon points="276,536 318,536 324,652 280,652" fill="#475569" />
+    <path d="M276,652 L334,652 C340,658 344,666 344,682 L274,682 Z" fill="#1E293B" />
+  </g>
+  <g id="james-rhodes-back" data-part="back">
+    <polygon points="318,176 354,142 366,154 334,188" fill="#475569" />
+    <rect x="334" y="114" width="58" height="28" rx="5" fill="#1E293B" />
+    <rect x="386" y="120" width="38" height="16" rx="3" fill="#64748B" />
+  </g>
+  <g id="james-rhodes-torso" data-part="torso">
+    <polygon points="172,182 348,182 326,400 194,400" fill="#334155" />
+    <polygon points="172,182 260,182 260,400 194,400" fill="#1E293B" />
+    <polygon points="186,196 334,196 318,284 202,284" fill="#64748B" />
+    <circle cx="260" cy="236" r="18" fill="#1E293B" />
+    <circle cx="260" cy="236" r="10" fill="#EF4444" />
+  </g>
+  <g id="james-rhodes-left-arm" data-part="arm-l">
+    <polygon points="172,190 202,216 164,332 130,322" fill="#475569" />
+    <polygon points="130,322 164,332 156,422 122,414" fill="#334155" />
+    <circle cx="138" cy="430" r="16" fill="#1E293B" />
+  </g>
+  <g id="james-rhodes-right-arm" data-part="arm-r">
+    <polygon points="348,190 318,216 356,332 390,322" fill="#64748B" />
+    <polygon points="356,332 390,322 398,414 364,422" fill="#475569" />
+    <circle cx="382" cy="430" r="16" fill="#1E293B" />
+  </g>
+  <g id="james-rhodes-head" data-part="head">
+    <rect x="242" y="154" width="36" height="32" rx="8" fill="#1E293B" />
+    <ellipse cx="260" cy="116" rx="40" ry="50" fill="#475569" />
+    <polygon points="234,82 286,82 278,154 242,154" fill="#94A3B8" />
+    <rect x="236" y="114" width="18" height="7" rx="2" fill="#EF4444" />
+    <rect x="266" y="114" width="18" height="7" rx="2" fill="#EF4444" />
+  </g>
+</svg>

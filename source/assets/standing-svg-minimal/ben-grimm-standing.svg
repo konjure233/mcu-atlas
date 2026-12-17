@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+<g id="ben-grimm-legs" data-part="legs">
+    <!-- Massive rocky legs -->
+    <polygon points="190,418 250,418 244,548 180,548" fill="#0284C7"/>
+    <polygon points="180,548 244,548 238,652 174,652" fill="#EA580C"/>
+    <polygon points="160,652 244,652 248,682 152,682" fill="#C2410C"/>
+    <polygon points="270,418 330,418 340,548 276,548" fill="#0369A1"/>
+    <polygon points="276,548 340,548 346,652 282,652" fill="#D97706"/>
+    <polygon points="276,652 360,652 368,682 272,682" fill="#C2410C"/>
+  </g>
+  <g id="ben-grimm-torso" data-part="torso">
+    <!-- Hulking orange rocky torso -->
+    <polygon points="148,170 372,170 342,424 178,424" fill="#EA580C"/>
+    <polygon points="148,170 260,170 260,424 178,424" fill="#C2410C"/>
+    <!-- Craggy rock plates -->
+    <polygon points="172,196 250,206 244,274 184,264" fill="#F97316"/>
+    <polygon points="348,196 270,206 276,274 336,264" fill="#FB923C"/>
+    <polygon points="194,284 252,290 248,348 202,344" fill="#EA580C"/>
+    <polygon points="326,284 268,290 272,348 318,344" fill="#F97316"/>
+    <!-- Fantastic Four blue shorts & white belt -->
+    <polygon points="178,366 342,366 334,424 186,424" fill="#0284C7"/>
+    <rect x="176" y="356" width="168" height="22" rx="4" fill="#F8FAFC"/>
+  </g>
+  <g id="ben-grimm-left-arm" data-part="arm-l">
+    <polygon points="148,180 184,218 144,344 96,328" fill="#C2410C"/>
+    <polygon points="96,328 144,344 134,436 82,422" fill="#EA580C"/>
+    <polygon points="74,422 140,432 130,482 68,470" fill="#F97316"/>
+  </g>
+  <g id="ben-grimm-right-arm" data-part="arm-r">
+    <polygon points="372,180 336,218 376,344 424,328" fill="#EA580C"/>
+    <polygon points="376,344 424,328 438,422 386,436" fill="#F97316"/>
+    <polygon points="380,432 446,422 452,470 390,482" fill="#FB923C"/>
+  </g>
+  <g id="ben-grimm-head" data-part="head">
+    <!-- Heavy rocky brow & jaw -->
+    <polygon points="212,72 308,72 316,138 296,174 224,174 204,138" fill="#F97316"/>
+    <polygon points="208,96 312,96 306,118 214,118" fill="#C2410C"/>
+    <rect x="230" y="118" width="18" height="8" rx="3" fill="#38BDF8"/>
+    <rect x="272" y="118" width="18" height="8" rx="3" fill="#38BDF8"/>
+    <path d="M234,150 L286,150" stroke="#7C2D12" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>

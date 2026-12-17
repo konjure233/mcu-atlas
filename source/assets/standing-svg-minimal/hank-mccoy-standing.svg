@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+<g id="hank-mccoy-legs" data-part="legs">
+    <polygon points="200,404 252,404 244,544 192,544" fill="#1D4ED8"/>
+    <polygon points="192,544 244,544 238,654 186,654" fill="#1E40AF"/>
+    <path d="M174,654 L244,654 L248,682 L166,682 C166,668 170,658 174,654 Z" fill="#1E3A8A"/>
+    <polygon points="268,404 320,404 328,544 276,544" fill="#1E40AF"/>
+    <polygon points="276,544 328,544 334,654 282,654" fill="#1D4ED8"/>
+    <path d="M276,654 L346,654 C350,658 354,668 354,682 L272,682 Z" fill="#1E3A8A"/>
+  </g>
+  <g id="hank-mccoy-torso" data-part="torso">
+    <!-- Broad blue-furred Beast torso in X-Men suit -->
+    <polygon points="158,174 362,174 332,408 188,408" fill="#1E40AF"/>
+    <polygon points="158,174 260,174 260,408 188,408" fill="#1E3A8A"/>
+    <polygon points="198,184 260,256 322,184 314,214 260,282 206,214" fill="#EAB308"/>
+    <rect x="188" y="348" width="144" height="22" rx="4" fill="#EAB308"/>
+    <circle cx="260" cy="359" r="14" fill="#DC2626"/>
+  </g>
+  <g id="hank-mccoy-left-arm" data-part="arm-l">
+    <polygon points="158,184 192,216 150,336 112,324" fill="#1D4ED8"/>
+    <polygon points="112,324 150,336 138,424 102,414" fill="#1E3A8A"/>
+    <circle cx="118" cy="432" r="18" fill="#1D4ED8"/>
+  </g>
+  <g id="hank-mccoy-right-arm" data-part="arm-r">
+    <polygon points="362,184 328,216 370,336 408,324" fill="#1D4ED8"/>
+    <polygon points="370,336 408,324 418,414 382,424" fill="#1E3A8A"/>
+    <circle cx="402" cy="432" r="18" fill="#1D4ED8"/>
+  </g>
+  <g id="hank-mccoy-head" data-part="head">
+    <!-- Pointed tufted Beast hair & mane -->
+    <polygon points="204,104 196,58 242,74 260,48 278,74 324,58 316,104 310,166 210,166" fill="#1E3A8A"/>
+    <ellipse cx="260" cy="118" rx="38" ry="44" fill="#2563EB"/>
+    <!-- Iconic reading glasses -->
+    <rect x="232" y="110" width="22" height="14" rx="4" fill="#E0F2FE" stroke="#0F172A" stroke-width="3"/>
+    <rect x="266" y="110" width="22" height="14" rx="4" fill="#E0F2FE" stroke="#0F172A" stroke-width="3"/>
+    <line x1="254" y1="117" x2="266" y2="117" stroke="#0F172A" stroke-width="3"/>
+  </g>
+</svg>

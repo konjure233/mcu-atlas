@@ -1,0 +1,4002 @@
+{
+  "meta": {
+    "project_id": "mcu-avengers-atlas",
+    "version": "0.1.0",
+    "as_of": "2026-12-12",
+    "scope": "复仇者联盟 1–4 正片主线 + 关键 MCU/跨宇宙背景 + 复仇者联盟 5 公映前官方宣发与选角分层",
+    "release_note": "截至 2026-12-12（Asia/Shanghai），复联 5 中国内地定档 2026-12-16、北美定档 2026-12-18，仍处公映前；当前仅收录官方公开材料，正片事实待上映后补核。",
+    "status": "candidate"
+  },
+  "manuscript_md": "# 复仇者联盟人物关系图谱 · 研究稿（v0.1.0）\n\n**资料截止日**：2026-12-12（Asia/Shanghai）  \n**状态**：candidate（复联 1–4 及已上映 MCU 背景已核验；《复仇者联盟5：毁灭之日》尚处公映前，仅收官方宣发与选角）\n\n## 一、复仇者联盟 1–5 关系演变主线\n\n1. **《复仇者联盟》（2012 · 片中约 2012 年）**：神盾局局长尼克·弗瑞在洛基率齐塔瑞大军进攻纽约之际正式集结初代六人（钢铁侠、美国队长、雷神、绿巨人、黑寡妇、鹰眼），确立托尼与史蒂夫的科技/战术双核，以及班纳与托尼、娜塔莎与克林特的核心搭档关系 [ev-av1-assemble]。\n2. **《复仇者联盟2：奥创纪元》（2015 · 片中约 2015 年）**：托尼在防卫焦虑下与班纳意外造出失控 AI 奥创；复联借心灵宝石催生幻视并在鹰眼引导下吸纳旺达入队，但索科维亚灾难直接埋下监管争议与团队裂痕 [ev-av2-ultron]。\n3. **《复仇者联盟3：无限战争》（2018 · 片中约 2018 年）**：承接《美队3》分裂余波，复联分散在泰坦星（托尼、蜘蛛侠、奇异博士、银河护卫队、星云）与瓦坎达（史蒂夫、特查拉、苏睿、幻视、旺达、巴基、山姆）两条战线迎战灭霸；索尔经银河护卫队相救携暴风战斧重返战场，仍未能阻止灭霸弹指抹去半数生命 [ev-iw-thanos]。\n4. **《复仇者联盟4：终局之战》（2019 原版 / 2026 Encore · 片中跨越 2018 与 2023 年）**：蚁人斯科特·朗从量子领域脱困后提出时间劫持构想，幸存英雄重聚逆转灾变；娜塔莎与托尼先后献身，史蒂夫将盾牌交托山姆·威尔逊。2026 年 9 月 25 日推出的 *Avengers Endgame: Encore* 版较原版加长约 4 分钟并含衔接《复联5》的新增镜头 [ev-endgame-synopsis][ev-endgame-encore]。\n5. **《复仇者联盟5：毁灭之日》（公映前 · 内地定档 2026-12-16，北美定档 2026-12-18）**：截至 2026-12-12 尚无公映正片。官方概述确认来自三个不同宇宙的英雄陷入致命碰撞，小罗伯特·唐尼以全新反派维克多·冯·杜姆（毁灭博士）身份登场，且官方明确否认其与托尼·斯塔克存在经证实的剧情关联 [ev-doomsday-us-release][ev-doomsday-cn-release][ev-doomsday-doom-cast]。\n\n## 二、按关系缺口选取的 MCU 与跨宇宙背景\n\n- **初代与盾牌传承**：《雷神》（2011）补足索尔与洛基的兄弟与王位对立 [ev-thor-loki-origin]；《美队1》《美队2》交代史蒂夫与巴基的挚友羁绊及山姆入局 [ev-cap1-origin][ev-cap2-falcon-ws]；《美队3：内战》直接解释复联在《复联2》与《复联3》之间决裂的根本原因 [ev-cw-split]；《美队4：勇敢新世界》确立山姆正式扛起美国队长盾牌 [ev-cap4-sam-mantle]。\n- **宇宙与多元宇宙枢纽**：《银河护卫队》与《雷神3》分别解释宇宙小队起点及索尔/浩克萨卡重逢 [ev-gotg-origin][ev-ragnarok-thor-hulk]；剧集《洛基》将《复联4》2012 分支洛基推至 TVA 与多元宇宙中心 [ev-loki-tva-series]。\n- **复联 5 新兴阵营**：《黑豹2》确立苏睿继任黑豹并引入纳摩 [ev-wf-shuri-namor]；《雷霆特攻队*》交代叶莲娜、巴基、哨兵（鲍勃）等组成“新复仇者” [ev-thunderbolts-new-avengers]；《神奇4侠：初露锋芒》与经典《X战警》系列为跨宇宙英雄碰撞提供必要人物前情 [ev-f4-first-steps][ev-xmen-legacy]。\n\n## 三、首版收录边界与待核清单\n\n- 严格区分**同演员不同角色**（`tony-stark` 与 `victor-von-doom` 独立建档）及**时间线变体**（`loki-sacred` 与 `loki-tva` 分开建模）。\n- 《复仇者联盟6：秘密战争》（2027 年 12 月定档）仅作系列后续边界，不纳入首版推演 [ev-secret-wars-boundary]。\n- 复联 5 正片剧情、Encore 新增镜头逐帧细节及两位未明角色官宣演员（Alex Livinalli、Hailee Steinfeld）均已写入 `pending[]`，待公映后按统一 ID 逐条升格。",
+  "universes": [
+    {
+      "id": "mcu-main",
+      "label": "MCU 主线宇宙（神圣时间线）",
+      "description": "复仇者联盟 1–4、内战、美队4、雷霆特攻队* 等主线真人影视所在的漫威电影宇宙主现实。",
+      "evidence_ids": [
+        "ev-av1-assemble",
+        "ev-endgame-synopsis"
+      ]
+    },
+    {
+      "id": "tva-branch-2012",
+      "label": "2012 分支时间线 / TVA",
+      "description": "《复仇者联盟4：终局之战》时间劫持引发的 2012 年纽约分支及时间变异管理局（TVA）相关时间线，剧集《洛基》主角即源于此分支。",
+      "evidence_ids": [
+        "ev-loki-tva-series"
+      ]
+    },
+    {
+      "id": "f4-retro-earth",
+      "label": "神奇4侠复古未来宇宙（项目标签）",
+      "description": "《神奇4侠：初露锋芒》设定的 1960 年代复古未来风格地球；官方简介确认其独立世界背景但未在所读页面给出正式宇宙编号，故暂用可解释项目标签。",
+      "evidence_ids": [
+        "ev-f4-first-steps"
+      ]
+    },
+    {
+      "id": "xmen-legacy-earth",
+      "label": "经典 X 战警宇宙（项目标签）",
+      "description": "20 世纪影业《X战警》（2000）、《X战警2》（2003）等真人电影建立的变种人宇宙；官方选角指南确认多位原班演员回归《复仇者联盟5》，但未在所读页面确认具体宇宙编号。",
+      "evidence_ids": [
+        "ev-xmen-legacy",
+        "ev-doomsday-cast-xmen"
+      ]
+    },
+    {
+      "id": "multiverse-unverified",
+      "label": "待公映核验宇宙",
+      "description": "用于尚未公映的《复仇者联盟5：毁灭之日》中宇宙归属仍未在官方公开材料中定论的角色（如维克多·冯·杜姆）。",
+      "evidence_ids": [
+        "ev-doomsday-doom-cast"
+      ]
+    }
+  ],
+  "works": [
+    {
+      "id": "avengers-2012",
+      "zh": "复仇者联盟",
+      "en": "The Avengers",
+      "series_no": 1,
+      "release_year": 2012,
+      "regional_releases": [
+        {
+          "market": "US",
+          "date": "2012-05-04",
+          "status": "released",
+          "source_ids": [
+            "disneyplus-order"
+          ]
+        }
+      ],
+      "release_note": "第一阶段集结收官作，确立初代六人复仇者阵容。片中时间约 2012 年纽约之战。",
+      "edition_note": "标准公映版 / Disney+ 流媒体版（片目链接作官方入口）。",
+      "universe_ids": [
+        "mcu-main"
+      ],
+      "source_ids": [
+        "disneyplus-order",
+        "disneyplus-countdown"
+      ]
+    },
+    {
+      "id": "avengers-age-of-ultron",
+      "zh": "复仇者联盟2：奥创纪元",
+      "en": "Avengers: Age of Ultron",
+      "series_no": 2,
+      "release_year": 2015,
+      "regional_releases": [
+        {
+          "market": "US",
+          "date": "2015-05-01",
+          "status": "released",
+          "source_ids": [
+            "disneyplus-order"
+          ]
+        }
+      ],
+      "release_note": "第二阶段核心集结作，围绕奥创危机与新成员入队展开。片中时间约 2015 年索科维亚事件。",
+      "edition_note": "标准公映版 / Disney+ 流媒体版。",
+      "universe_ids": [
+        "mcu-main"
+      ],
+      "source_ids": [
+        "disneyplus-order"
+      ]
+    },
+    {
+      "id": "avengers-infinity-war",
+      "zh": "复仇者联盟3：无限战争",
+      "en": "Avengers: Infinity War",
+      "series_no": 3,
+      "release_year": 2018,
+      "regional_releases": [
+        {
+          "market": "US",
+          "date": "2018-04-27",
+          "status": "released",
+          "source_ids": [
+            "disneyplus-order"
+          ]
+        }
+      ],
+      "release_note": "第三阶段多线交汇作，复联与银河护卫队、奇异博士、瓦坎达共同迎战灭霸。片中时间约 2018 年。",
+      "edition_note": "标准公映版 / Disney+ 流媒体版。",
+      "universe_ids": [
+        "mcu-main"
+      ],
+      "source_ids": [
+        "disneyplus-order",
+        "disneyplus-countdown"
+      ]
+    },
+    {
+      "id": "avengers-endgame",
+      "zh": "复仇者联盟4：终局之战",
+      "en": "Avengers: Endgame",
+      "series_no": 4,
+      "release_year": 2019,
+      "regional_releases": [
+        {
+          "market": "US",
+          "date": "2019-04-26",
+          "status": "released",
+          "source_ids": [
+            "disneyplus-order"
+          ]
+        },
+        {
+          "market": "US (Encore Re-release)",
+          "date": "2026-09-25",
+          "status": "released",
+          "source_ids": [
+            "disneyplus-endgame-encore"
+          ]
+        }
+      ],
+      "release_note": "无限传奇终章。片中时间跨越 2018 年与 2023 年（弹指五年后）。2026-09-25 另推出约加长 4 分钟、含衔接《复联5》新增镜头的 Avengers Endgame: Encore 版并上线 Disney+。",
+      "edition_note": "区分 2019 原公映版与 2026 Encore 加长重映版（新增镜头与调色）。",
+      "universe_ids": [
+        "mcu-main",
+        "tva-branch-2012"
+      ],
+      "source_ids": [
+        "disneyplus-order",
+        "disneyplus-endgame-encore"
+      ]
+    },
+    {
+      "id": "avengers-doomsday",
+      "zh": "复仇者联盟5：毁灭之日",
+      "en": "Avengers: Doomsday",
+      "series_no": 5,
+      "release_year": 2026,
+      "regional_releases": [
+        {
+          "market": "CN",
+          "date": "2026-12-16",
+          "status": "announced",
+          "source_ids": [
+            "ifeng-doomsday-cn",
+            "sina-doomsday-cn"
+          ]
+        },
+        {
+          "market": "US",
+          "date": "2026-12-18",
+          "status": "announced",
+          "source_ids": [
+            "marvel-doomsday",
+            "disneyplus-doomsday-guide"
+          ]
+        }
+      ],
+      "release_note": "截至 2026-12-12（Asia/Shanghai）仍处于公映前：中国内地定档 2026-12-16，美国定档 2026-12-18。当前仅收录官方宣发与官宣选角，正片事实待公映后补核。后续边界为 2027 年 12 月定档的《复仇者联盟6：秘密战争》。",
+      "edition_note": "尚无公映正片；仅依据官方影片页、Disney+ 选角指南、终极预告及官方剧照说明。",
+      "universe_ids": [
+        "mcu-main",
+        "tva-branch-2012",
+        "f4-retro-earth",
+        "xmen-legacy-earth",
+        "multiverse-unverified"
+      ],
+      "source_ids": [
+        "marvel-doomsday",
+        "disneyplus-doomsday-cast",
+        "disneyplus-doomsday-guide",
+        "ifeng-doomsday-cn",
+        "youtube-doomsday-final-trailer"
+      ]
+    },
+    {
+      "id": "thor-2011",
+      "zh": "雷神",
+      "en": "Thor",
+      "series_no": null,
+      "release_year": 2011,
+      "regional_releases": [
+        {
+          "market": "US",
+          "date": "2011-05-06",
+          "status": "released",
+          "source_ids": [
+            "disneyplus-order"
+          ]
+        }
+      ],
+      "release_note": "背景片：确立索尔与洛基的阿斯加德兄弟关系与王位冲突，直接引出《复联1》反派动机。",
+      "edition_note": "Disney+ 官方片目简介。",
+      "universe_ids": [
+        "mcu-main"
+      ],
+      "source_ids": [
+        "disneyplus-order"
+      ]
+    },
+    {
+      "id": "cap-first-avenger-2011",
+      "zh": "美国队长：复仇者先锋",
+      "en": "Captain America: The First Avenger",
+      "series_no": null,
+      "release_year": 2011,
+      "regional_releases": [
+        {
+          "market": "US",
+          "date": "2011-07-22",
+          "status": "released",
+          "source_ids": [
+            "disneyplus-order"
+          ]
+        }
+      ],
+      "release_note": "背景片：确立史蒂夫·罗杰斯成为超级士兵，以及与巴基·巴恩斯的挚友羁绊。",
+      "edition_note": "Disney+ 官方片目简介。",
+      "universe_ids": [
+        "mcu-main"
+      ],
+      "source_ids": [
+        "disneyplus-order",
+        "disneyplus-doomsday-cast"
+      ]
+    },
+    {
+      "id": "cap-winter-soldier-2014",
+      "zh": "美国队长2：冬日战士",
+      "en": "Captain America: The Winter Soldier",
+      "series_no": null,
+      "release_year": 2014,
+      "regional_releases": [
+        {
+          "market": "US",
+          "date": "2014-04-04",
+          "status": "released",
+          "source_ids": [
+            "disneyplus-order"
+          ]
+        }
+      ],
+      "release_note": "背景片：引入山姆·威尔逊（猎鹰）成为史蒂夫与娜塔莎的新盟友，并揭示巴基化身为冬兵的对立冲突。",
+      "edition_note": "Disney+ 官方片目简介。",
+      "universe_ids": [
+        "mcu-main"
+      ],
+      "source_ids": [
+        "disneyplus-order"
+      ]
+    },
+    {
+      "id": "guardians-2014",
+      "zh": "银河护卫队",
+      "en": "Guardians of the Galaxy",
+      "series_no": null,
+      "release_year": 2014,
+      "regional_releases": [
+        {
+          "market": "US",
+          "date": "2014-08-01",
+          "status": "released",
+          "source_ids": [
+            "disneyplus-order"
+          ]
+        }
+      ],
+      "release_note": "背景片：确立星爵与银河护卫队班底，为《复联3》泰坦星跨线结盟提供宇宙端起点。",
+      "edition_note": "Disney+ 官方片目简介。",
+      "universe_ids": [
+        "mcu-main"
+      ],
+      "source_ids": [
+        "disneyplus-order"
+      ]
+    },
+    {
+      "id": "cap-civil-war-2016",
+      "zh": "美国队长3：内战",
+      "en": "Captain America: Civil War",
+      "series_no": null,
+      "release_year": 2016,
+      "regional_releases": [
+        {
+          "market": "US",
+          "date": "2016-05-06",
+          "status": "released",
+          "source_ids": [
+            "marvel-civil-war"
+          ]
+        }
+      ],
+      "release_note": "核心背景片：直接解释《复联2》与《复联3》之间复仇者分裂为史蒂夫与托尼两大阵营的根本原因。",
+      "edition_note": "Marvel.com 官方电影页与 Disney+ 片目简介。",
+      "universe_ids": [
+        "mcu-main"
+      ],
+      "source_ids": [
+        "marvel-civil-war",
+        "disneyplus-order"
+      ]
+    },
+    {
+      "id": "thor-ragnarok-2017",
+      "zh": "雷神3：诸神黄昏",
+      "en": "Thor: Ragnarok",
+      "series_no": null,
+      "release_year": 2017,
+      "regional_releases": [
+        {
+          "market": "US",
+          "date": "2017-11-03",
+          "status": "released",
+          "source_ids": [
+            "disneyplus-order"
+          ]
+        }
+      ],
+      "release_note": "背景片：交代索尔与浩克在《复联2》后的去向与萨卡星角斗重逢，直连《复联3》开场。",
+      "edition_note": "Disney+ 官方片目简介。",
+      "universe_ids": [
+        "mcu-main"
+      ],
+      "source_ids": [
+        "disneyplus-order"
+      ]
+    },
+    {
+      "id": "loki-series",
+      "zh": "洛基",
+      "en": "Loki",
+      "series_no": null,
+      "release_year": 2021,
+      "regional_releases": [
+        {
+          "market": "US",
+          "date": "2021-06-09",
+          "status": "released",
+          "source_ids": [
+            "disneyplus-countdown",
+            "marvel-loki-ep1"
+          ]
+        }
+      ],
+      "release_note": "背景剧集：承接《复联4》时间劫持后的 2012 分支洛基，将其推入 TVA 与多元宇宙核心。",
+      "edition_note": "Disney+ 官方前情片单与 Marvel.com 剧集页。",
+      "universe_ids": [
+        "tva-branch-2012"
+      ],
+      "source_ids": [
+        "disneyplus-countdown",
+        "disneyplus-doomsday-cast",
+        "marvel-loki-ep1"
+      ]
+    },
+    {
+      "id": "black-panther-wakanda-forever-2022",
+      "zh": "黑豹2：瓦坎达万岁",
+      "en": "Black Panther: Wakanda Forever",
+      "series_no": null,
+      "release_year": 2022,
+      "regional_releases": [
+        {
+          "market": "US",
+          "date": "2022-11-11",
+          "status": "released",
+          "source_ids": [
+            "disneyplus-order"
+          ]
+        }
+      ],
+      "release_note": "背景片：确立特查拉去世后苏睿接任黑豹称号，并引入海底王国统治者纳摩。",
+      "edition_note": "Disney+ 官方片目与选角指南。",
+      "universe_ids": [
+        "mcu-main"
+      ],
+      "source_ids": [
+        "disneyplus-order",
+        "disneyplus-doomsday-cast"
+      ]
+    },
+    {
+      "id": "cap-brave-new-world-2025",
+      "zh": "美国队长4：勇敢新世界",
+      "en": "Captain America: Brave New World",
+      "series_no": null,
+      "release_year": 2025,
+      "regional_releases": [
+        {
+          "market": "US",
+          "date": "2025-02-14",
+          "status": "released",
+          "source_ids": [
+            "disneyplus-order"
+          ]
+        }
+      ],
+      "release_note": "背景片：确立山姆·威尔逊正式扛起美国队长盾牌的领导身份，衔接《复联5》复仇者阵容。",
+      "edition_note": "Disney+ 官方片目与选角指南。",
+      "universe_ids": [
+        "mcu-main"
+      ],
+      "source_ids": [
+        "disneyplus-order",
+        "disneyplus-doomsday-cast"
+      ]
+    },
+    {
+      "id": "thunderbolts-2025",
+      "zh": "雷霆特攻队*",
+      "en": "Thunderbolts*",
+      "series_no": null,
+      "release_year": 2025,
+      "regional_releases": [
+        {
+          "market": "US",
+          "date": "2025-05-02",
+          "status": "released",
+          "source_ids": [
+            "disneyplus-order"
+          ]
+        }
+      ],
+      "release_note": "背景片：集结叶莲娜、巴基、红色守卫、幽灵、美国特工与哨兵（鲍勃），并演变为《复联5》中的“新复仇者”（The New Avengers）。",
+      "edition_note": "Disney+ 官方片目与选角指南。",
+      "universe_ids": [
+        "mcu-main"
+      ],
+      "source_ids": [
+        "disneyplus-order",
+        "disneyplus-doomsday-cast"
+      ]
+    },
+    {
+      "id": "f4-first-steps-2025",
+      "zh": "神奇4侠：初露锋芒",
+      "en": "The Fantastic Four: First Steps",
+      "series_no": null,
+      "release_year": 2025,
+      "regional_releases": [
+        {
+          "market": "US",
+          "date": "2025-07-25",
+          "status": "released",
+          "source_ids": [
+            "disneyplus-order"
+          ]
+        }
+      ],
+      "release_note": "背景片：在 1960 年代复古未来宇宙中引入里德·理查兹、苏·斯通、强尼·斯通与本·格林，直连《复联5》多元宇宙碰撞。",
+      "edition_note": "Disney+ 官方片目与选角指南。",
+      "universe_ids": [
+        "f4-retro-earth"
+      ],
+      "source_ids": [
+        "disneyplus-order",
+        "disneyplus-doomsday-cast"
+      ]
+    },
+    {
+      "id": "xmen-legacy-2000-2006",
+      "zh": "X战警经典三部曲（2000–2006）",
+      "en": "X-Men / X2: X-Men United / X-Men: The Last Stand",
+      "series_no": null,
+      "release_year": 2000,
+      "regional_releases": [
+        {
+          "market": "US",
+          "date": "2000-07-14",
+          "status": "released",
+          "source_ids": [
+            "disneyplus-countdown"
+          ]
+        }
+      ],
+      "release_note": "跨宇宙前情：官方前情片单《Countdown to Doomsday》明确收录《X战警》《X战警2》，用以解释查尔斯·泽维尔、万磁王、镭射眼等变种人阵营关系。",
+      "edition_note": "20 世纪影业经典片目，Disney+ 官方前情片单入口。",
+      "universe_ids": [
+        "xmen-legacy-earth"
+      ],
+      "source_ids": [
+        "disneyplus-countdown",
+        "disneyplus-doomsday-cast"
+      ]
+    }
+  ],
+  "sources": {
+    "disneyplus-order": {
+      "title": "How To Watch The Marvel Movies In Release Date Order On Disney+",
+      "publisher": "Disney+ Explore",
+      "url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+      "source_type": "official-catalog",
+      "accessed_on": "2026-12-12"
+    },
+    "disneyplus-countdown": {
+      "title": "Join The Countdown To Doomsday With Marvel Movies & Shows On Disney+",
+      "publisher": "Disney+ Explore",
+      "url": "https://www.disneyplus.com/explore/articles/countdown-to-avengers-doomsday",
+      "source_type": "official-watch-guide",
+      "accessed_on": "2026-12-12"
+    },
+    "disneyplus-doomsday-cast": {
+      "title": "Essential Marvel Studios' Avengers: Doomsday Cast & Characters",
+      "publisher": "Disney+ Explore",
+      "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday-cast-characters",
+      "source_type": "official-cast-guide",
+      "accessed_on": "2026-12-12"
+    },
+    "disneyplus-doomsday-guide": {
+      "title": "Marvel Studios' Avengers: Doomsday: Release Date, Final Trailer, Cast & More",
+      "publisher": "Disney+ Explore",
+      "url": "https://www.disneyplus.com/explore/articles/avengers-doomsday",
+      "source_type": "official-promo-guide",
+      "accessed_on": "2026-12-12"
+    },
+    "disneyplus-endgame-encore": {
+      "title": "Marvel Studios' Avengers Endgame: Encore Is Streaming On Disney+",
+      "publisher": "Disney+ Explore",
+      "url": "https://www.disneyplus.com/explore/articles/avengers-endgame-encore",
+      "source_type": "official-edition-guide",
+      "accessed_on": "2026-12-12"
+    },
+    "marvel-doomsday": {
+      "title": "Avengers: Doomsday (2026) | Cast, Release Date, Characters",
+      "publisher": "Marvel.com",
+      "url": "https://www.marvel.com/movies/avengers-doomsday",
+      "source_type": "official-film-page",
+      "accessed_on": "2026-12-12"
+    },
+    "marvel-civil-war": {
+      "title": "Captain America: Civil War (2016) | Cast, & Characters",
+      "publisher": "Marvel.com",
+      "url": "https://www.marvel.com/movies/captain-america-civil-war",
+      "source_type": "official-film-page",
+      "accessed_on": "2026-12-12"
+    },
+    "marvel-loki-ep1": {
+      "title": "Loki (2021) | Episode 1 Guide",
+      "publisher": "Marvel.com",
+      "url": "https://www.marvel.com/tv-shows/loki/1/episode-1",
+      "source_type": "official-episode-guide",
+      "accessed_on": "2026-12-12"
+    },
+    "marvel-movies-index": {
+      "title": "Marvel Movies | Marvel Cinematic Universe (MCU) | Marvel Studios Films",
+      "publisher": "Marvel.com",
+      "url": "https://www.marvel.com/movies",
+      "source_type": "official-catalog",
+      "accessed_on": "2026-12-12"
+    },
+    "ifeng-doomsday-cn": {
+      "title": "漫威《复仇者联盟5：毁灭之日》中国预告独家首发，内地定档12月16日全球领先上映",
+      "publisher": "IT之家（凤凰网科技转载）",
+      "url": "https://tech.ifeng.com/c/8ykVYXztFCm",
+      "source_type": "named-press-report",
+      "accessed_on": "2026-12-12"
+    },
+    "sina-doomsday-cn": {
+      "title": "漫威复仇者联盟5定档12月16日内地全球领先上映",
+      "publisher": "IT之家（新浪网转载）",
+      "url": "https://k.sina.com.cn/article_1826017320_6cd6d028040020dah.html?from=movie",
+      "source_type": "named-press-report",
+      "accessed_on": "2026-12-12"
+    },
+    "youtube-doomsday-final-trailer": {
+      "title": "Avengers: Doomsday | Final Trailer | In Theaters December 18",
+      "publisher": "Marvel Entertainment (YouTube)",
+      "url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+      "source_type": "official-trailer",
+      "accessed_on": "2026-12-12"
+    }
+  },
+  "evidence": [
+    {
+      "id": "ev-av1-assemble",
+      "source_id": "disneyplus-order",
+      "work_id": "avengers-2012",
+      "edition": "Disney+ 官方片目简介",
+      "kind": "released_work",
+      "locator": "Phase One -> Marvel Studios' The Avengers (2012)",
+      "read_scope": "官方剧情简介整段",
+      "claim": "神盾局局长尼克·弗瑞集结钢铁侠、绿巨人、雷神、美国队长、黑寡妇与鹰眼，共同对抗率领齐塔瑞大军威胁地球的阿斯加德神洛基。",
+      "limit": "仅依据官方文字简介概括集结与对抗框架，未录入单镜头时间码。"
+    },
+    {
+      "id": "ev-thor-loki-origin",
+      "source_id": "disneyplus-order",
+      "work_id": "thor-2011",
+      "edition": "Disney+ 官方片目简介",
+      "kind": "released_work",
+      "locator": "Phase One -> Marvel Studios' Thor (2011)",
+      "read_scope": "官方剧情简介整段",
+      "claim": "索尔被奥丁放逐地球后，必须阻止弟弟洛基篡夺阿斯加德王位并统治九界。",
+      "limit": "仅支持索尔与洛基的兄弟与王位对立前情。"
+    },
+    {
+      "id": "ev-cap1-origin",
+      "source_id": "disneyplus-doomsday-cast",
+      "work_id": "cap-first-avenger-2011",
+      "edition": "Disney+ 官方选角指南",
+      "kind": "released_work",
+      "locator": "Sebastian Stan as Bucky Barnes / Chris Evans as Steve Rogers",
+      "read_scope": "角色条目完整段落",
+      "claim": "史蒂夫·罗杰斯二战期间成为超级士兵美国队长，巴基·巴恩斯最初是其挚友，后被九头蛇洗脑改造为冬日战士。",
+      "limit": "依据官方角色档案综述，不含单场时间码。"
+    },
+    {
+      "id": "ev-cap2-falcon-ws",
+      "source_id": "disneyplus-order",
+      "work_id": "cap-winter-soldier-2014",
+      "edition": "Disney+ 官方片目简介",
+      "kind": "released_work",
+      "locator": "Phase Two -> Marvel Studios' Captain America: The Winter Soldier (2014)",
+      "read_scope": "官方剧情简介整段",
+      "claim": "美国队长与黑寡妇联手揭露神盾局内部阴谋，招募新盟友猎鹰（山姆·威尔逊），并与冬日战士正面交锋。",
+      "limit": "依据官方剧情简介。"
+    },
+    {
+      "id": "ev-gotg-origin",
+      "source_id": "disneyplus-order",
+      "work_id": "guardians-2014",
+      "edition": "Disney+ 官方片目简介",
+      "kind": "released_work",
+      "locator": "Phase Two -> Marvel Studios' Guardians of the Galaxy (2014)",
+      "read_scope": "官方剧情简介整段",
+      "claim": "彼得·奎尔（星爵）与火箭、格鲁特、卡魔拉、德拉克斯因宇宙灵球结成银河护卫队，为后续宇宙战线奠基。",
+      "limit": "依据官方剧情简介。"
+    },
+    {
+      "id": "ev-av2-ultron",
+      "source_id": "disneyplus-order",
+      "work_id": "avengers-age-of-ultron",
+      "edition": "Disney+ 官方片目简介",
+      "kind": "released_work",
+      "locator": "Phase Two -> Marvel Studios' Avengers: Age of Ultron (2015)",
+      "read_scope": "官方剧情简介整段",
+      "claim": "托尼·斯塔克在善意驱使下意外制造出企图以人类灭绝实现“世界和平”的人工智能奥创，迫使初代六人与尼克·弗瑞再度集结迎战。",
+      "limit": "旺达、幻视在《复联2》中的详细入队过程在官方简介中较简略，部分细节由《美队3》角色清单补充印证。"
+    },
+    {
+      "id": "ev-cw-split",
+      "source_id": "marvel-civil-war",
+      "work_id": "cap-civil-war-2016",
+      "edition": "Marvel.com 官方电影页与 Disney+ 片目",
+      "kind": "released_work",
+      "locator": "Overview & Characters list",
+      "read_scope": "官方简介与主要角色列表",
+      "claim": "因行动附带损伤引发政府监管争议，复仇者分裂为两大阵营：史蒂夫·罗杰斯主张保持独立自由，托尼·斯塔克支持政府监督问责；巴基、山姆、旺达、鹰眼、蚁人与黑寡妇、幻视、战争机器、蜘蛛侠、黑豹均卷入内战。",
+      "limit": "仅支持分裂原因与参战角色归属框架。"
+    },
+    {
+      "id": "ev-ragnarok-thor-hulk",
+      "source_id": "disneyplus-order",
+      "work_id": "thor-ragnarok-2017",
+      "edition": "Disney+ 官方片目简介",
+      "kind": "released_work",
+      "locator": "Phase Three -> Marvel Studios' Thor: Ragnarok (2017)",
+      "read_scope": "官方剧情简介整段",
+      "claim": "失去雷神之锤的索尔在宇宙另一端被迫与昔日战友绿巨人进行角斗对决，并赶回阿斯加德对抗海拉引发的诸神黄昏。",
+      "limit": "依据官方剧情简介。"
+    },
+    {
+      "id": "ev-iw-thanos",
+      "source_id": "disneyplus-order",
+      "work_id": "avengers-infinity-war",
+      "edition": "Disney+ 官方片目简介与 Countdown 片单",
+      "kind": "released_work",
+      "locator": "Phase Three -> Marvel Studios' Avengers: Infinity War (2018)",
+      "read_scope": "官方剧情简介与配图说明（Thanos and Iron-Man face off on Titan）",
+      "claim": "复仇者联盟与各方超级英雄盟友倾尽全力阻止灭霸毁灭宇宙的闪电战，托尼·斯塔克在泰坦星与灭霸正面交锋；最终灭霸弹指抹去宇宙半数生命。",
+      "limit": "官方简介未逐一展开每条分战线台词，泰坦星与瓦坎达分线综合官方简介及《终局之战》前情确认。"
+    },
+    {
+      "id": "ev-endgame-synopsis",
+      "source_id": "disneyplus-order",
+      "work_id": "avengers-endgame",
+      "edition": "2019 公映版（Disney+ 官方片目）",
+      "kind": "released_work",
+      "locator": "Phase Three -> Marvel Studios' Avengers: Endgame (2019)",
+      "read_scope": "官方剧情简介与主演名单",
+      "claim": "灭霸抹去半数生命并令复联分崩离析后，幸存的初代英雄与蚁人、奇异博士、蜘蛛侠、星云、黑豹、惊奇队长等盟友重新集结，与灭霸展开终极决战以逆转灾难。",
+      "limit": "依据官方简介与演职名单。"
+    },
+    {
+      "id": "ev-endgame-encore",
+      "source_id": "disneyplus-endgame-encore",
+      "work_id": "avengers-endgame",
+      "edition": "Avengers Endgame: Encore (2026)",
+      "kind": "release_info",
+      "locator": "What is Marvel Studios' Avengers Endgame: Encore? / When did it arrive?",
+      "read_scope": "Encore 版本专题整篇",
+      "claim": "2026 年 9 月 25 日院线限定重映并上线 Disney+ 的 Avengers Endgame: Encore 版本比 2019 原版长约 4 分钟，包含新调色及衔接《复仇者联盟5：毁灭之日》的新增镜头。",
+      "limit": "官方专题未逐帧披露新增镜头具体对话内容，具体情节归入待核项。"
+    },
+    {
+      "id": "ev-loki-tva-series",
+      "source_id": "disneyplus-doomsday-cast",
+      "work_id": "loki-series",
+      "edition": "Disney+ 选角指南与 Marvel.com 剧集页",
+      "kind": "released_work",
+      "locator": "Tom Hiddleston as Loki / Episode 1 Guide",
+      "read_scope": "角色档案与第 1 集官方简介",
+      "claim": "《终局之战》之后的剧集《洛基》讲述洛基变体落入时间变异管理局（TVA）并被迫合作，最终站到多元宇宙与交错时间线的核心位置。",
+      "limit": "明确区分主线宇宙洛基与 TVA 分支洛基变体。"
+    },
+    {
+      "id": "ev-wf-shuri-namor",
+      "source_id": "disneyplus-doomsday-cast",
+      "work_id": "black-panther-wakanda-forever-2022",
+      "edition": "Disney+ 官方选角指南与片目",
+      "kind": "released_work",
+      "locator": "Letitia Wright as Shuri / Tenoch Huerta Mejía as Namor",
+      "read_scope": "角色条目与电影简介",
+      "claim": "兄长特查拉去世后，瓦坎达天才科学家苏睿接任黑豹称号；同片引入海底隐藏文明统治者纳摩及其忠实战士纳摩拉。",
+      "limit": "依据官方简介与角色条目。"
+    },
+    {
+      "id": "ev-cap4-sam-mantle",
+      "source_id": "disneyplus-doomsday-cast",
+      "work_id": "cap-brave-new-world-2025",
+      "edition": "Disney+ 官方选角指南",
+      "kind": "released_work",
+      "locator": "Anthony Mackie as Sam Wilson / Captain America",
+      "read_scope": "角色条目完整段落",
+      "claim": "山姆·威尔逊最初作为猎鹰与史蒂夫·罗杰斯并肩作战，最终接过盾牌并在《美国队长4：勇敢新世界》中正式确立 MCU 美国队长身份；华金·托雷斯继承旧飞行装备成为新猎鹰。",
+      "limit": "依据官方角色条目。"
+    },
+    {
+      "id": "ev-thunderbolts-new-avengers",
+      "source_id": "disneyplus-doomsday-cast",
+      "work_id": "thunderbolts-2025",
+      "edition": "Disney+ 官方选角指南与片目",
+      "kind": "released_work",
+      "locator": "The New Avengers section & Thunderbolts* synopsis",
+      "read_scope": "新复仇者分组导语与各角色条目",
+      "claim": "叶莲娜·贝洛娃、巴基·巴恩斯、美国特工（约翰·沃克）、红色守卫（阿列克谢）、幽灵（艾娃）与哨兵（鲍勃·雷诺兹）在《雷霆特攻队*》中从反英雄小队走向集结，并成为“新复仇者”（The New Avengers）；鲍勃拥有哨兵与毁灭性人格“虚无”双面。",
+      "limit": "依据官方片目与选角指南，未录入正片具体场次时间码。"
+    },
+    {
+      "id": "ev-f4-first-steps",
+      "source_id": "disneyplus-order",
+      "work_id": "f4-first-steps-2025",
+      "edition": "Disney+ 官方片目与选角指南",
+      "kind": "released_work",
+      "locator": "Phase Six -> The Fantastic Four: First Steps (2025)",
+      "read_scope": "官方电影简介与四人角色条目",
+      "claim": "《神奇4侠：初露锋芒》在 1960 年代复古未来世界中引入里德·理查兹（神奇先生）、苏·斯通（隐形女）、强尼·斯通（霹雳火，苏的弟弟）与本·格林（石头人），四人共同对抗行星吞噬者并守护家庭纽带。",
+      "limit": "官方简介未写明该复古未来地球的数字宇宙编号。"
+    },
+    {
+      "id": "ev-xmen-legacy",
+      "source_id": "disneyplus-doomsday-cast",
+      "work_id": "xmen-legacy-2000-2006",
+      "edition": "Disney+ 官方选角指南与前情片单",
+      "kind": "released_work",
+      "locator": "The X-Men section & Countdown to Doomsday",
+      "read_scope": "X 战警角色条目与《X战警》《X战警2》简介",
+      "claim": "查尔斯·泽维尔（X教授）创立 X 战警倡导人类与变种人和平共存；埃里克·兰谢尔（万磁王）是其老友、理念宿敌与偶发盟友；斯科特·萨默斯（镭射眼）为 X 战警核心战地领袖。",
+      "limit": "仅引用官方前情片单与选角指南核实的经典影版关系。"
+    },
+    {
+      "id": "ev-doomsday-us-release",
+      "source_id": "marvel-doomsday",
+      "work_id": "avengers-doomsday",
+      "edition": "Marvel.com 官方电影页",
+      "kind": "release_info",
+      "locator": "Release Date / Directors / Overview",
+      "read_scope": "影片头部基础信息栏",
+      "claim": "《复仇者联盟5：毁灭之日》由乔·罗素与安东尼·罗素执导，北美/美国院线定档 2026-12-18；官方概述称来自三个不同宇宙的英雄被推向致命碰撞并面对空前存亡威胁。",
+      "limit": "截至 2026-12-12 尚未公映，仅作档期与官方概述证据。"
+    },
+    {
+      "id": "ev-doomsday-cn-release",
+      "source_id": "ifeng-doomsday-cn",
+      "work_id": "avengers-doomsday",
+      "edition": "中国内地定档具名报道",
+      "kind": "release_info",
+      "locator": "IT之家 2026-12-10 报道正文",
+      "read_scope": "内地定档与预告发布报道",
+      "claim": "漫威影业公布《复仇者联盟5：毁灭之日》中国内地定档 2026-12-16（全球领先上映），并于 2026-12-10 首发中国独家预告。",
+      "limit": "仅支持中国内地定档日期与宣发动态，不作正片剧情证据。"
+    },
+    {
+      "id": "ev-doomsday-doom-cast",
+      "source_id": "disneyplus-doomsday-guide",
+      "work_id": "avengers-doomsday",
+      "edition": "Disney+ 官方专题与选角指南",
+      "kind": "announced_cast",
+      "locator": "Robert Downey Jr. as Doctor Doom",
+      "read_scope": "毁灭博士角色介绍段落",
+      "claim": "小罗伯特·唐尼以全新反派身份出演拉脱维利亚统治者维克多·冯·杜姆（毁灭博士），精通科技与魔法并与里德·理查兹存在宿敌渊源；官方明确声明托尼·斯塔克与毁灭博士之间“没有任何经证实的关联”，相关猜测纯属推测。",
+      "limit": "仅支持官宣演员与角色设定，禁止据此生成托尼与杜姆的剧情关系边。"
+    },
+    {
+      "id": "ev-doomsday-cast-roster",
+      "source_id": "disneyplus-doomsday-cast",
+      "work_id": "avengers-doomsday",
+      "edition": "Disney+ 官方选角指南（2026-12-02 修订）",
+      "kind": "announced_cast",
+      "locator": "The Full Marvel Studios' Avengers: Doomsday Cast List & Characters Played",
+      "read_scope": "完整分组官宣名单",
+      "claim": "官方确认集结阵容涵盖复仇者（史蒂夫·罗杰斯、索尔、山姆·威尔逊、斯科特·朗、尚气）、神奇4侠全员、新复仇者（叶莲娜、巴基、美国特工、红色守卫、幽灵、哨兵）、瓦坎达（苏睿、姆巴库）、纳摩/纳摩拉、洛基、佩吉·卡特、华金·托雷斯、凯西·朗及 X 战警多位原班角色。",
+      "limit": "仅证明官宣参演与分组归属，不证明片中最终阵营或结局。"
+    },
+    {
+      "id": "ev-doomsday-cast-xmen",
+      "source_id": "disneyplus-doomsday-cast",
+      "work_id": "avengers-doomsday",
+      "edition": "Disney+ 官方选角指南",
+      "kind": "announced_cast",
+      "locator": "The X-Men cast list",
+      "read_scope": "X 战警官宣分组段落",
+      "claim": "帕特里克·斯图尔特（X教授）、伊恩·麦克莱恩（万磁王）、詹姆斯·麦斯登（镭射眼）、凯尔希·格兰莫（野兽）、艾伦·卡明（夜行者）、丽贝卡·罗梅恩（魔形女）与查宁·塔图姆（牌皇）官宣回归《复仇者联盟5：毁灭之日》。",
+      "limit": "官宣演员与角色名单，具体跨宇宙机制待公映核验。"
+    },
+    {
+      "id": "ev-doomsday-promo-steve-thor",
+      "source_id": "disneyplus-doomsday-guide",
+      "work_id": "avengers-doomsday",
+      "edition": "官方预告/剧照图注",
+      "kind": "official_promo",
+      "locator": "What is Avengers: Doomsday about? -> Still caption",
+      "read_scope": "官方图文页配图说明",
+      "claim": "官方剧照图注明确标注“Steve Rogers meets with Thor”（史蒂夫·罗杰斯与索尔会面）。",
+      "limit": "预告与宣发剧照观察，不证明会面语境或史蒂夫所属时间线。"
+    },
+    {
+      "id": "ev-doomsday-promo-doom-thor",
+      "source_id": "disneyplus-doomsday-guide",
+      "work_id": "avengers-doomsday",
+      "edition": "官方预告/剧照图注",
+      "kind": "official_promo",
+      "locator": "Who is Doctor Doom? -> Still caption",
+      "read_scope": "官方图文页配图说明",
+      "claim": "官方剧照图注明确标注“Doctor Doom stops Stormbreaker”（毁灭博士挡下暴风战斧）。",
+      "limit": "预告层直接画面观察，仅说明存在交手瞬间，不推导战斗结局。"
+    },
+    {
+      "id": "ev-doomsday-promo-f4-wakanda-bucky",
+      "source_id": "disneyplus-doomsday-guide",
+      "work_id": "avengers-doomsday",
+      "edition": "官方预告/剧照图注",
+      "kind": "official_promo",
+      "locator": "More Cast & Characters -> Still caption",
+      "read_scope": "官方图文页配图说明",
+      "claim": "官方剧照图注明确标注“The Fantastic Four meets with the Wakandans alongside Bucky”（神奇4侠与瓦坎达人及巴基会面），以及“The Avengers meet with the Thunderbolts and The Fantastic Four”。",
+      "limit": "预告层跨阵营会面观察，默认隐藏于主线关系图。"
+    },
+    {
+      "id": "ev-secret-wars-boundary",
+      "source_id": "marvel-movies-index",
+      "work_id": "avengers-doomsday",
+      "edition": "Marvel.com 电影排期总览",
+      "kind": "release_info",
+      "locator": "Marvel Movies -> Avengers: Secret Wars",
+      "read_scope": "排期卡片",
+      "claim": "《复仇者联盟6：秘密战争》（Avengers: Secret Wars）定档 2027 年 12 月 17 日，作为本图谱后续扩展边界，首版不纳入其剧情预测。",
+      "limit": "仅作系列边界提示。"
+    }
+  ],
+  "atlas": {
+    "regions": [
+      {
+        "id": "original-six",
+        "title": "初代复仇者核心",
+        "description": "2012 年纽约之战正式集结的初代六人及促成集结的神盾局核心。"
+      },
+      {
+        "id": "avengers-extended",
+        "title": "复联扩编与地球盟友",
+        "description": "从《奥创纪元》《内战》到《终局之战》《美队4》加入并承接火炬的复仇者与魔法/科技盟友。"
+      },
+      {
+        "id": "cosmic-multiverse",
+        "title": "宇宙战线与时间线枢纽",
+        "description": "连接银河护卫队、阿斯加德与 TVA 多元宇宙分支的关键角色。"
+      },
+      {
+        "id": "wakanda-new-avengers",
+        "title": "瓦坎达与新复仇者",
+        "description": "瓦坎达王室战线与由《雷霆特攻队*》演变而来的新复仇者小队。"
+      },
+      {
+        "id": "multiverse-teams",
+        "title": "跨宇宙英雄阵营（复联5）",
+        "description": "来自复古未来宇宙的神奇4侠与经典变种人宇宙的 X 战警核心代表。"
+      },
+      {
+        "id": "antagonists",
+        "title": "核心反派与存亡威胁",
+        "description": "推动复联五部曲集结、分裂与多元宇宙碰撞的关键对手。"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "tony-stark",
+        "kind": "character",
+        "label": "托尼·斯塔克",
+        "english": "Tony Stark / Iron Man",
+        "search_aliases": [
+          "钢铁侠",
+          "Iron Man",
+          "铁人",
+          "小罗伯特·唐尼",
+          "RDJ"
+        ],
+        "role": "初代复仇者核心 / 科技支柱",
+        "detail": "天才发明家与钢铁侠。在《复联1》完成团队磨合并阻截核弹；《复联2》因防患焦虑制造奥创；《美队3》主张监管与史蒂夫决裂；《复联4》与复联重修旧好，并在终局之战以生命打出终结灭霸的响指。与《复联5》中同一演员饰演的毁灭博士无经证实的剧情关联。",
+        "universe_id": "mcu-main",
+        "regions": [
+          "original-six"
+        ],
+        "appearances": [
+          {
+            "work_id": "avengers-2012",
+            "edition": "2012 公映版",
+            "evidence_ids": [
+              "ev-av1-assemble"
+            ]
+          },
+          {
+            "work_id": "avengers-age-of-ultron",
+            "edition": "2015 公映版",
+            "evidence_ids": [
+              "ev-av2-ultron"
+            ]
+          },
+          {
+            "work_id": "cap-civil-war-2016",
+            "edition": "2016 公映版",
+            "evidence_ids": [
+              "ev-cw-split"
+            ]
+          },
+          {
+            "work_id": "avengers-infinity-war",
+            "edition": "2018 公映版",
+            "evidence_ids": [
+              "ev-iw-thanos"
+            ]
+          },
+          {
+            "work_id": "avengers-endgame",
+            "edition": "2019 公映版 / 2026 Encore",
+            "evidence_ids": [
+              "ev-endgame-synopsis",
+              "ev-endgame-encore"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "steve-rogers",
+        "kind": "character",
+        "label": "史蒂夫·罗杰斯",
+        "english": "Steve Rogers / Captain America",
+        "search_aliases": [
+          "美国队长",
+          "美队",
+          "Captain America",
+          "克里斯·埃文斯"
+        ],
+        "role": "初代复仇者战术领袖",
+        "detail": "二战超级士兵，复仇者联盟的精神与战术核心。《美队3》中因反对政府干预及保护挚友巴基与托尼决裂；《复联4》终战后将盾牌交托山姆·威尔逊。官方已确认克里斯·埃文斯以史蒂夫·罗杰斯身份回归《复联5》，预告剧照显示其与索尔会面。",
+        "universe_id": "mcu-main",
+        "regions": [
+          "original-six"
+        ],
+        "appearances": [
+          {
+            "work_id": "cap-first-avenger-2011",
+            "edition": "2011 公映版",
+            "evidence_ids": [
+              "ev-cap1-origin"
+            ]
+          },
+          {
+            "work_id": "avengers-2012",
+            "edition": "2012 公映版",
+            "evidence_ids": [
+              "ev-av1-assemble"
+            ]
+          },
+          {
+            "work_id": "cap-winter-soldier-2014",
+            "edition": "2014 公映版",
+            "evidence_ids": [
+              "ev-cap2-falcon-ws"
+            ]
+          },
+          {
+            "work_id": "avengers-age-of-ultron",
+            "edition": "2015 公映版",
+            "evidence_ids": [
+              "ev-av2-ultron"
+            ]
+          },
+          {
+            "work_id": "cap-civil-war-2016",
+            "edition": "2016 公映版",
+            "evidence_ids": [
+              "ev-cw-split"
+            ]
+          },
+          {
+            "work_id": "avengers-infinity-war",
+            "edition": "2018 公映版",
+            "evidence_ids": [
+              "ev-iw-thanos"
+            ]
+          },
+          {
+            "work_id": "avengers-endgame",
+            "edition": "2019 公映版 / 2026 Encore",
+            "evidence_ids": [
+              "ev-endgame-synopsis",
+              "ev-endgame-encore"
+            ]
+          },
+          {
+            "work_id": "avengers-doomsday",
+            "edition": "官方官宣与预告",
+            "evidence_ids": [
+              "ev-doomsday-cast-roster",
+              "ev-doomsday-promo-steve-thor"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "thor",
+        "kind": "character",
+        "label": "索尔",
+        "english": "Thor Odinson",
+        "search_aliases": [
+          "雷神",
+          "Thor",
+          "阿斯加德",
+          "克里斯·海姆斯沃斯"
+        ],
+        "role": "阿斯加德雷神 / 初代战力核心",
+        "detail": "奥丁之子，因追捕弟弟洛基在《复联1》加入复仇者；《雷神3》中与绿巨人萨卡星重逢；《复联3》与银河护卫队结盟并重创灭霸但未能阻止响指；《复联4》重拾斗志迎战。已官宣回归《复联5》，官方剧照显示其与史蒂夫会面且暴风战斧被毁灭博士挡下。",
+        "universe_id": "mcu-main",
+        "regions": [
+          "original-six",
+          "cosmic-multiverse"
+        ],
+        "appearances": [
+          {
+            "work_id": "thor-2011",
+            "edition": "2011 公映版",
+            "evidence_ids": [
+              "ev-thor-loki-origin"
+            ]
+          },
+          {
+            "work_id": "avengers-2012",
+            "edition": "2012 公映版",
+            "evidence_ids": [
+              "ev-av1-assemble"
+            ]
+          },
+          {
+            "work_id": "avengers-age-of-ultron",
+            "edition": "2015 公映版",
+            "evidence_ids": [
+              "ev-av2-ultron"
+            ]
+          },
+          {
+            "work_id": "thor-ragnarok-2017",
+            "edition": "2017 公映版",
+            "evidence_ids": [
+              "ev-ragnarok-thor-hulk"
+            ]
+          },
+          {
+            "work_id": "avengers-infinity-war",
+            "edition": "2018 公映版",
+            "evidence_ids": [
+              "ev-iw-thanos"
+            ]
+          },
+          {
+            "work_id": "avengers-endgame",
+            "edition": "2019 公映版 / 2026 Encore",
+            "evidence_ids": [
+              "ev-endgame-synopsis"
+            ]
+          },
+          {
+            "work_id": "avengers-doomsday",
+            "edition": "官方官宣与预告",
+            "evidence_ids": [
+              "ev-doomsday-cast-roster",
+              "ev-doomsday-promo-steve-thor",
+              "ev-doomsday-promo-doom-thor"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bruce-banner",
+        "kind": "character",
+        "label": "布鲁斯·班纳",
+        "english": "Bruce Banner / Hulk",
+        "search_aliases": [
+          "绿巨人",
+          "浩克",
+          "Hulk",
+          "智慧浩克",
+          "马克·鲁法洛"
+        ],
+        "role": "伽马科学家 / 初代重装战力",
+        "detail": "在温和科学家与狂暴绿巨人之间寻求平衡。《复联1》与托尼成为科研搭档；《复联2》协助造出奥创与幻视后独自离开；《雷神3》与索尔重逢；《复联4》融合人格并承担打响逆转响指的重任。",
+        "universe_id": "mcu-main",
+        "regions": [
+          "original-six"
+        ],
+        "appearances": [
+          {
+            "work_id": "avengers-2012",
+            "edition": "2012 公映版",
+            "evidence_ids": [
+              "ev-av1-assemble"
+            ]
+          },
+          {
+            "work_id": "avengers-age-of-ultron",
+            "edition": "2015 公映版",
+            "evidence_ids": [
+              "ev-av2-ultron"
+            ]
+          },
+          {
+            "work_id": "thor-ragnarok-2017",
+            "edition": "2017 公映版",
+            "evidence_ids": [
+              "ev-ragnarok-thor-hulk"
+            ]
+          },
+          {
+            "work_id": "avengers-infinity-war",
+            "edition": "2018 公映版",
+            "evidence_ids": [
+              "ev-iw-thanos"
+            ]
+          },
+          {
+            "work_id": "avengers-endgame",
+            "edition": "2019 公映版 / 2026 Encore",
+            "evidence_ids": [
+              "ev-endgame-synopsis"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "natasha-romanoff",
+        "kind": "character",
+        "label": "娜塔莎·罗曼诺夫",
+        "english": "Natasha Romanoff / Black Widow",
+        "search_aliases": [
+          "黑寡妇",
+          "寡姐",
+          "Black Widow",
+          "斯嘉丽·约翰逊"
+        ],
+        "role": "初代复仇者 / 情报与战术纽带",
+        "detail": "前红房特工与神盾局骨干，克林特·巴顿的生死挚友。《美队2》与史蒂夫并肩瓦解九头蛇阴谋；《美队3》起初站队监管方却最终放行史蒂夫与巴基；《复联4》五年间维系残存复联，最终在沃米尔为灵魂宝石献身。",
+        "universe_id": "mcu-main",
+        "regions": [
+          "original-six"
+        ],
+        "appearances": [
+          {
+            "work_id": "avengers-2012",
+            "edition": "2012 公映版",
+            "evidence_ids": [
+              "ev-av1-assemble"
+            ]
+          },
+          {
+            "work_id": "cap-winter-soldier-2014",
+            "edition": "2014 公映版",
+            "evidence_ids": [
+              "ev-cap2-falcon-ws"
+            ]
+          },
+          {
+            "work_id": "avengers-age-of-ultron",
+            "edition": "2015 公映版",
+            "evidence_ids": [
+              "ev-av2-ultron"
+            ]
+          },
+          {
+            "work_id": "cap-civil-war-2016",
+            "edition": "2016 公映版",
+            "evidence_ids": [
+              "ev-cw-split"
+            ]
+          },
+          {
+            "work_id": "avengers-infinity-war",
+            "edition": "2018 公映版",
+            "evidence_ids": [
+              "ev-iw-thanos"
+            ]
+          },
+          {
+            "work_id": "avengers-endgame",
+            "edition": "2019 公映版 / 2026 Encore",
+            "evidence_ids": [
+              "ev-endgame-synopsis"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "clint-barton",
+        "kind": "character",
+        "label": "克林特·巴顿",
+        "english": "Clint Barton / Hawkeye",
+        "search_aliases": [
+          "鹰眼",
+          "Hawkeye",
+          "浪人",
+          "杰瑞米·雷纳"
+        ],
+        "role": "初代复仇者 / 神射手",
+        "detail": "复仇者初代弓箭手，娜塔莎多年挚友。《复联1》一度遭洛基心灵控制后归队；《复联2》为团队提供家庭避风港并引导旺达；《美队3》声援史蒂夫；《复联4》在痛失家人后重返小队，带回灵魂宝石。",
+        "universe_id": "mcu-main",
+        "regions": [
+          "original-six"
+        ],
+        "appearances": [
+          {
+            "work_id": "avengers-2012",
+            "edition": "2012 公映版",
+            "evidence_ids": [
+              "ev-av1-assemble"
+            ]
+          },
+          {
+            "work_id": "avengers-age-of-ultron",
+            "edition": "2015 公映版",
+            "evidence_ids": [
+              "ev-av2-ultron"
+            ]
+          },
+          {
+            "work_id": "cap-civil-war-2016",
+            "edition": "2016 公映版",
+            "evidence_ids": [
+              "ev-cw-split"
+            ]
+          },
+          {
+            "work_id": "avengers-endgame",
+            "edition": "2019 公映版 / 2026 Encore",
+            "evidence_ids": [
+              "ev-endgame-synopsis"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "nick-fury",
+        "kind": "character",
+        "label": "尼克·弗瑞",
+        "english": "Nick Fury",
+        "search_aliases": [
+          "弗瑞局长",
+          "神盾局局长",
+          "塞缪尔·杰克逊"
+        ],
+        "role": "神盾局前局长 / 复仇者倡议发起人",
+        "detail": "在《复联1》面对洛基与齐塔瑞入侵时正式启动复仇者集结；《复联2》在索科维亚决战调来天空母舰支援撤离。",
+        "universe_id": "mcu-main",
+        "regions": [
+          "original-six"
+        ],
+        "appearances": [
+          {
+            "work_id": "avengers-2012",
+            "edition": "2012 公映版",
+            "evidence_ids": [
+              "ev-av1-assemble"
+            ]
+          },
+          {
+            "work_id": "avengers-age-of-ultron",
+            "edition": "2015 公映版",
+            "evidence_ids": [
+              "ev-av2-ultron"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sam-wilson",
+        "kind": "character",
+        "label": "山姆·威尔逊",
+        "english": "Sam Wilson / Captain America",
+        "search_aliases": [
+          "猎鹰",
+          "新美队",
+          "美国队长",
+          "Falcon",
+          "安东尼·麦凯"
+        ],
+        "role": "第二代美国队长 / 复联核心",
+        "detail": "《美队2》起以猎鹰身份与史蒂夫并肩作战；《美队3》坚定站队史蒂夫阵营；《复联4》终局接过美国队长盾牌；《美队4》正式确立美国队长称号，并将猎鹰装备交予华金·托雷斯；已官宣在《复联5》领衔复仇者阵营。",
+        "universe_id": "mcu-main",
+        "regions": [
+          "avengers-extended"
+        ],
+        "appearances": [
+          {
+            "work_id": "cap-winter-soldier-2014",
+            "edition": "2014 公映版",
+            "evidence_ids": [
+              "ev-cap2-falcon-ws"
+            ]
+          },
+          {
+            "work_id": "cap-civil-war-2016",
+            "edition": "2016 公映版",
+            "evidence_ids": [
+              "ev-cw-split"
+            ]
+          },
+          {
+            "work_id": "avengers-infinity-war",
+            "edition": "2018 公映版",
+            "evidence_ids": [
+              "ev-iw-thanos"
+            ]
+          },
+          {
+            "work_id": "avengers-endgame",
+            "edition": "2019 公映版",
+            "evidence_ids": [
+              "ev-endgame-synopsis"
+            ]
+          },
+          {
+            "work_id": "cap-brave-new-world-2025",
+            "edition": "2025 公映版",
+            "evidence_ids": [
+              "ev-cap4-sam-mantle"
+            ]
+          },
+          {
+            "work_id": "avengers-doomsday",
+            "edition": "官方官宣",
+            "evidence_ids": [
+              "ev-doomsday-cast-roster"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bucky-barnes",
+        "kind": "character",
+        "label": "巴基·巴恩斯",
+        "english": "Bucky Barnes / The Winter Soldier",
+        "search_aliases": [
+          "冬兵",
+          "冬日战士",
+          "Winter Soldier",
+          "白狼",
+          "塞巴斯蒂安·斯坦"
+        ],
+        "role": "前冬日战士 / 新复仇者核心",
+        "detail": "史蒂夫·罗杰斯二战时期的挚友，遭九头蛇洗脑化作冬日战士。《美队2》与史蒂夫冲突，《美队3》成为内战导火索并获瓦坎达庇护；《雷霆特攻队*》后成为“新复仇者”核心成员；《复联5》官方剧照显示其与神奇4侠及瓦坎达人会面。",
+        "universe_id": "mcu-main",
+        "regions": [
+          "avengers-extended",
+          "wakanda-new-avengers"
+        ],
+        "appearances": [
+          {
+            "work_id": "cap-first-avenger-2011",
+            "edition": "2011 公映版",
+            "evidence_ids": [
+              "ev-cap1-origin"
+            ]
+          },
+          {
+            "work_id": "cap-winter-soldier-2014",
+            "edition": "2014 公映版",
+            "evidence_ids": [
+              "ev-cap2-falcon-ws"
+            ]
+          },
+          {
+            "work_id": "cap-civil-war-2016",
+            "edition": "2016 公映版",
+            "evidence_ids": [
+              "ev-cw-split"
+            ]
+          },
+          {
+            "work_id": "avengers-infinity-war",
+            "edition": "2018 公映版",
+            "evidence_ids": [
+              "ev-iw-thanos"
+            ]
+          },
+          {
+            "work_id": "avengers-endgame",
+            "edition": "2019 公映版",
+            "evidence_ids": [
+              "ev-endgame-synopsis"
+            ]
+          },
+          {
+            "work_id": "thunderbolts-2025",
+            "edition": "2025 公映版",
+            "evidence_ids": [
+              "ev-thunderbolts-new-avengers"
+            ]
+          },
+          {
+            "work_id": "avengers-doomsday",
+            "edition": "官方官宣与预告",
+            "evidence_ids": [
+              "ev-doomsday-cast-roster",
+              "ev-doomsday-promo-f4-wakanda-bucky"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "wanda-maximoff",
+        "kind": "character",
+        "label": "旺达·马克西莫夫",
+        "english": "Wanda Maximoff / Scarlet Witch",
+        "search_aliases": [
+          "绯红女巫",
+          "猩红女巫",
+          "Scarlet Witch",
+          "伊丽莎白·奥尔森"
+        ],
+        "role": "复仇者成员 / 混沌魔法使用者",
+        "detail": "《复联2》起加入复仇者并经鹰眼引导确立英雄立场；《美队3》站在史蒂夫阵营；《复联3》与幻视共患难却被迫亲手毁掉心灵宝石；《复联4》重返战场猛攻灭霸。",
+        "universe_id": "mcu-main",
+        "regions": [
+          "avengers-extended"
+        ],
+        "appearances": [
+          {
+            "work_id": "avengers-age-of-ultron",
+            "edition": "2015 公映版",
+            "evidence_ids": [
+              "ev-av2-ultron"
+            ]
+          },
+          {
+            "work_id": "cap-civil-war-2016",
+            "edition": "2016 公映版",
+            "evidence_ids": [
+              "ev-cw-split"
+            ]
+          },
+          {
+            "work_id": "avengers-infinity-war",
+            "edition": "2018 公映版",
+            "evidence_ids": [
+              "ev-iw-thanos"
+            ]
+          },
+          {
+            "work_id": "avengers-endgame",
+            "edition": "2019 公映版",
+            "evidence_ids": [
+              "ev-endgame-synopsis"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "vision",
+        "kind": "character",
+        "label": "幻视",
+        "english": "Vision",
+        "search_aliases": [
+          "心灵宝石",
+          "贾维斯",
+          "保罗·贝坦尼"
+        ],
+        "role": "合成生命体 / 复仇者成员",
+        "detail": "《复联2》中由托尼、班纳借心灵宝石与贾维斯催生的合成体，协助击败奥创；《美队3》支持协议监管；《复联3》在瓦坎达防线牺牲于灭霸之手。",
+        "universe_id": "mcu-main",
+        "regions": [
+          "avengers-extended"
+        ],
+        "appearances": [
+          {
+            "work_id": "avengers-age-of-ultron",
+            "edition": "2015 公映版",
+            "evidence_ids": [
+              "ev-av2-ultron"
+            ]
+          },
+          {
+            "work_id": "cap-civil-war-2016",
+            "edition": "2016 公映版",
+            "evidence_ids": [
+              "ev-cw-split"
+            ]
+          },
+          {
+            "work_id": "avengers-infinity-war",
+            "edition": "2018 公映版",
+            "evidence_ids": [
+              "ev-iw-thanos"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "scott-lang",
+        "kind": "character",
+        "label": "斯科特·朗",
+        "english": "Scott Lang / Ant-Man",
+        "search_aliases": [
+          "蚁人",
+          "Ant-Man",
+          "量子领域",
+          "保罗·路德"
+        ],
+        "role": "蚁人 / 时间劫持方案提出者",
+        "detail": "《美队3》应猎鹰邀请支援史蒂夫阵营；《复联4》从量子领域脱困后提出时间劫持构想，成为逆转弹指的关键触发者；已官宣作为复仇者成员回归《复联5》。",
+        "universe_id": "mcu-main",
+        "regions": [
+          "avengers-extended"
+        ],
+        "appearances": [
+          {
+            "work_id": "cap-civil-war-2016",
+            "edition": "2016 公映版",
+            "evidence_ids": [
+              "ev-cw-split"
+            ]
+          },
+          {
+            "work_id": "avengers-endgame",
+            "edition": "2019 公映版 / 2026 Encore",
+            "evidence_ids": [
+              "ev-endgame-synopsis"
+            ]
+          },
+          {
+            "work_id": "avengers-doomsday",
+            "edition": "官方官宣",
+            "evidence_ids": [
+              "ev-doomsday-cast-roster"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "peter-parker",
+        "kind": "character",
+        "label": "彼得·帕克",
+        "english": "Peter Parker / Spider-Man",
+        "search_aliases": [
+          "蜘蛛侠",
+          "小虫",
+          "Spider-Man",
+          "汤姆·赫兰德"
+        ],
+        "role": "托尼·斯塔克门生 / 复联盟友",
+        "detail": "《美队3》被托尼·斯塔克招募参战；《复联3》随托尼与奇异博士奔赴泰坦星对抗灭霸；《复联4》重返地球终战并送别导师托尼。",
+        "universe_id": "mcu-main",
+        "regions": [
+          "avengers-extended"
+        ],
+        "appearances": [
+          {
+            "work_id": "cap-civil-war-2016",
+            "edition": "2016 公映版",
+            "evidence_ids": [
+              "ev-cw-split"
+            ]
+          },
+          {
+            "work_id": "avengers-infinity-war",
+            "edition": "2018 公映版",
+            "evidence_ids": [
+              "ev-iw-thanos"
+            ]
+          },
+          {
+            "work_id": "avengers-endgame",
+            "edition": "2019 公映版",
+            "evidence_ids": [
+              "ev-endgame-synopsis"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "stephen-strange",
+        "kind": "character",
+        "label": "史蒂芬·斯特兰奇",
+        "english": "Stephen Strange / Doctor Strange",
+        "search_aliases": [
+          "奇异博士",
+          "Doctor Strange",
+          "本尼迪克特·康伯巴奇"
+        ],
+        "role": "卡玛泰姬至尊法师阵线 / 时间宝石守护者",
+        "detail": "《复联3》与托尼、蜘蛛侠及银河护卫队在泰坦星阻击灭霸，并以时间宝石换取唯一胜机；《复联4》开启传送门集结全宇宙援军。",
+        "universe_id": "mcu-main",
+        "regions": [
+          "avengers-extended"
+        ],
+        "appearances": [
+          {
+            "work_id": "avengers-infinity-war",
+            "edition": "2018 公映版",
+            "evidence_ids": [
+              "ev-iw-thanos"
+            ]
+          },
+          {
+            "work_id": "avengers-endgame",
+            "edition": "2019 公映版",
+            "evidence_ids": [
+              "ev-endgame-synopsis"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "loki-sacred",
+        "kind": "character",
+        "label": "洛基（主线宇宙）",
+        "english": "Loki (Sacred Timeline)",
+        "search_aliases": [
+          "诡计之神",
+          "阿斯加德洛基",
+          "汤姆·希德勒斯顿"
+        ],
+        "role": "复联1反派 / 索尔之弟（主线）",
+        "detail": "阿斯加德诡计之神、索尔之弟。《复联1》中率齐塔瑞大军进攻纽约，直接促成初代复仇者诞生；《复联3》开场面对灭霸时殒命。与剧集《洛基》及《复联5》的 TVA 变体严格区分节点 ID。",
+        "universe_id": "mcu-main",
+        "regions": [
+          "cosmic-multiverse",
+          "antagonists"
+        ],
+        "appearances": [
+          {
+            "work_id": "thor-2011",
+            "edition": "2011 公映版",
+            "evidence_ids": [
+              "ev-thor-loki-origin"
+            ]
+          },
+          {
+            "work_id": "avengers-2012",
+            "edition": "2012 公映版",
+            "evidence_ids": [
+              "ev-av1-assemble"
+            ]
+          },
+          {
+            "work_id": "avengers-infinity-war",
+            "edition": "2018 公映版",
+            "evidence_ids": [
+              "ev-iw-thanos"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "loki-tva",
+        "kind": "character",
+        "label": "洛基（2012 分支 / TVA 变体）",
+        "english": "Loki (2012 Branch / TVA Variant)",
+        "search_aliases": [
+          "TVA洛基",
+          "时间线洛基",
+          "洛基变体",
+          "Loki"
+        ],
+        "role": "多元宇宙时间线关键人物",
+        "detail": "源于《复联4》2012 年纽约时间劫持意外逃脱的分支变体。在剧集《洛基》中卷入时间变异管理局（TVA），最终站到多元宇宙与交错时间线的核心；已官宣回归《复联5》。",
+        "universe_id": "tva-branch-2012",
+        "regions": [
+          "cosmic-multiverse"
+        ],
+        "appearances": [
+          {
+            "work_id": "avengers-endgame",
+            "edition": "2019 公映版",
+            "evidence_ids": [
+              "ev-endgame-synopsis"
+            ]
+          },
+          {
+            "work_id": "loki-series",
+            "edition": "Disney+ 剧集",
+            "evidence_ids": [
+              "ev-loki-tva-series"
+            ]
+          },
+          {
+            "work_id": "avengers-doomsday",
+            "edition": "官方官宣",
+            "evidence_ids": [
+              "ev-doomsday-cast-roster"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "peter-quill",
+        "kind": "character",
+        "label": "彼得·奎尔",
+        "english": "Peter Quill / Star-Lord",
+        "search_aliases": [
+          "星爵",
+          "Star-Lord",
+          "银河护卫队",
+          "克里斯·帕拉特"
+        ],
+        "role": "银河护卫队领袖",
+        "detail": "《银河护卫队》确立的宇宙小队领袖。《复联3》救起流落太空的索尔，并率队在泰坦星与钢铁侠、奇异博士临时结盟迎战灭霸；《复联4》响应传送门重返终战。",
+        "universe_id": "mcu-main",
+        "regions": [
+          "cosmic-multiverse"
+        ],
+        "appearances": [
+          {
+            "work_id": "guardians-2014",
+            "edition": "2014 公映版",
+            "evidence_ids": [
+              "ev-gotg-origin"
+            ]
+          },
+          {
+            "work_id": "avengers-infinity-war",
+            "edition": "2018 公映版",
+            "evidence_ids": [
+              "ev-iw-thanos"
+            ]
+          },
+          {
+            "work_id": "avengers-endgame",
+            "edition": "2019 公映版",
+            "evidence_ids": [
+              "ev-endgame-synopsis"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "nebula",
+        "kind": "character",
+        "label": "星云",
+        "english": "Nebula",
+        "search_aliases": [
+          "涅布拉",
+          "凯伦·吉兰"
+        ],
+        "role": "灭霸养女 / 复联4关键盟友",
+        "detail": "曾受灭霸改造与压迫，在《复联3》与泰坦星众人联手反抗灭霸；《复联4》中陪伴托尼返回地球并正式加入时间劫持行动，成为击溃过去灭霸的关键人物。",
+        "universe_id": "mcu-main",
+        "regions": [
+          "cosmic-multiverse"
+        ],
+        "appearances": [
+          {
+            "work_id": "avengers-infinity-war",
+            "edition": "2018 公映版",
+            "evidence_ids": [
+              "ev-iw-thanos"
+            ]
+          },
+          {
+            "work_id": "avengers-endgame",
+            "edition": "2019 公映版",
+            "evidence_ids": [
+              "ev-endgame-synopsis"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tchalla",
+        "kind": "character",
+        "label": "特查拉",
+        "english": "T'Challa / Black Panther",
+        "search_aliases": [
+          "黑豹",
+          "瓦坎达国王",
+          "Black Panther",
+          "查德维克·博斯曼"
+        ],
+        "role": "瓦坎达前国王 / 黑豹",
+        "detail": "《美队3》初次登场并介入内战，后为巴基提供庇护；《复联3》率瓦坎达军民坚守防线抵御灭霸大军；《复联4》率军踏出传送门投入决战。去世后由妹妹苏睿继任黑豹称号。",
+        "universe_id": "mcu-main",
+        "regions": [
+          "wakanda-new-avengers"
+        ],
+        "appearances": [
+          {
+            "work_id": "cap-civil-war-2016",
+            "edition": "2016 公映版",
+            "evidence_ids": [
+              "ev-cw-split"
+            ]
+          },
+          {
+            "work_id": "avengers-infinity-war",
+            "edition": "2018 公映版",
+            "evidence_ids": [
+              "ev-iw-thanos"
+            ]
+          },
+          {
+            "work_id": "avengers-endgame",
+            "edition": "2019 公映版",
+            "evidence_ids": [
+              "ev-endgame-synopsis"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "shuri",
+        "kind": "character",
+        "label": "苏睿",
+        "english": "Shuri / Black Panther",
+        "search_aliases": [
+          "二代黑豹",
+          "瓦坎达公主",
+          "莱蒂希娅·赖特"
+        ],
+        "role": "瓦坎达科学家 / 现任黑豹",
+        "detail": "特查拉的妹妹、瓦坎达首席科学家。《复联3》协助抢救幻视，《黑豹2》在兄长去世后接过黑豹称号；已官宣回归《复联5》，官方剧照显示瓦坎达阵营与神奇4侠及巴基会面。",
+        "universe_id": "mcu-main",
+        "regions": [
+          "wakanda-new-avengers"
+        ],
+        "appearances": [
+          {
+            "work_id": "avengers-infinity-war",
+            "edition": "2018 公映版",
+            "evidence_ids": [
+              "ev-iw-thanos"
+            ]
+          },
+          {
+            "work_id": "avengers-endgame",
+            "edition": "2019 公映版",
+            "evidence_ids": [
+              "ev-endgame-synopsis"
+            ]
+          },
+          {
+            "work_id": "black-panther-wakanda-forever-2022",
+            "edition": "2022 公映版",
+            "evidence_ids": [
+              "ev-wf-shuri-namor"
+            ]
+          },
+          {
+            "work_id": "avengers-doomsday",
+            "edition": "官方官宣与预告",
+            "evidence_ids": [
+              "ev-doomsday-cast-roster",
+              "ev-doomsday-promo-f4-wakanda-bucky"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "namor",
+        "kind": "character",
+        "label": "纳摩",
+        "english": "Namor",
+        "search_aliases": [
+          "塔洛坎之王",
+          "羽蛇神",
+          "特诺切·韦尔塔"
+        ],
+        "role": "塔洛坎海底文明统治者",
+        "detail": "《黑豹2：瓦坎达万岁》中登场的海底隐藏文明统治者，对族人极度忠诚，曾与瓦坎达发生激烈冲突后达成停战；已官宣回归《复联5》。",
+        "universe_id": "mcu-main",
+        "regions": [
+          "wakanda-new-avengers"
+        ],
+        "appearances": [
+          {
+            "work_id": "black-panther-wakanda-forever-2022",
+            "edition": "2022 公映版",
+            "evidence_ids": [
+              "ev-wf-shuri-namor"
+            ]
+          },
+          {
+            "work_id": "avengers-doomsday",
+            "edition": "官方官宣",
+            "evidence_ids": [
+              "ev-doomsday-cast-roster"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "yelena-belova",
+        "kind": "character",
+        "label": "叶莲娜·贝洛娃",
+        "english": "Yelena Belova",
+        "search_aliases": [
+          "二代黑寡妇",
+          "白寡妇",
+          "弗洛伦斯·皮尤"
+        ],
+        "role": "新复仇者（雷霆特攻队*）核心",
+        "detail": "出身红房的顶尖特工，与娜塔莎情同姐妹。《雷霆特攻队*》中与巴基、红色守卫、幽灵、美国特工、哨兵共同突破陷阱，组成“新复仇者”并在《复联5》官宣回归。",
+        "universe_id": "mcu-main",
+        "regions": [
+          "wakanda-new-avengers"
+        ],
+        "appearances": [
+          {
+            "work_id": "thunderbolts-2025",
+            "edition": "2025 公映版",
+            "evidence_ids": [
+              "ev-thunderbolts-new-avengers"
+            ]
+          },
+          {
+            "work_id": "avengers-doomsday",
+            "edition": "官方官宣",
+            "evidence_ids": [
+              "ev-doomsday-cast-roster"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "bob-reynolds",
+        "kind": "character",
+        "label": "鲍勃·雷诺兹",
+        "english": "Bob Reynolds / Sentry",
+        "search_aliases": [
+          "哨兵",
+          "虚无",
+          "Sentry",
+          "Void",
+          "刘易斯·普尔曼"
+        ],
+        "role": "新复仇者成员 / 高能变量",
+        "detail": "《雷霆特攻队*》中经实验获得惊人力量的哨兵，但体内潜藏极具毁灭性的暗黑人格“虚无”。作为新复仇者一员官宣加盟《复联5》。",
+        "universe_id": "mcu-main",
+        "regions": [
+          "wakanda-new-avengers"
+        ],
+        "appearances": [
+          {
+            "work_id": "thunderbolts-2025",
+            "edition": "2025 公映版",
+            "evidence_ids": [
+              "ev-thunderbolts-new-avengers"
+            ]
+          },
+          {
+            "work_id": "avengers-doomsday",
+            "edition": "官方官宣",
+            "evidence_ids": [
+              "ev-doomsday-cast-roster"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "reed-richards",
+        "kind": "character",
+        "label": "里德·理查兹",
+        "english": "Reed Richards / Mister Fantastic",
+        "search_aliases": [
+          "神奇先生",
+          "Mister Fantastic",
+          "佩德罗·帕斯卡"
+        ],
+        "role": "神奇4侠领袖 / 顶尖科学家",
+        "detail": "《神奇4侠：初露锋芒》登场的复古未来世界科学家与团队领袖。官方选角指南明确指出其与毁灭博士互为宿敌，是《复联5》跨宇宙交汇的关键枢纽。",
+        "universe_id": "f4-retro-earth",
+        "regions": [
+          "multiverse-teams"
+        ],
+        "appearances": [
+          {
+            "work_id": "f4-first-steps-2025",
+            "edition": "2025 公映版",
+            "evidence_ids": [
+              "ev-f4-first-steps"
+            ]
+          },
+          {
+            "work_id": "avengers-doomsday",
+            "edition": "官方官宣与预告",
+            "evidence_ids": [
+              "ev-doomsday-cast-roster",
+              "ev-doomsday-doom-cast",
+              "ev-doomsday-promo-f4-wakanda-bucky"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sue-storm",
+        "kind": "character",
+        "label": "苏·斯通",
+        "english": "Sue Storm / Invisible Woman",
+        "search_aliases": [
+          "隐形女",
+          "Invisible Woman",
+          "凡妮莎·柯比"
+        ],
+        "role": "神奇4侠情感与力场核心",
+        "detail": "能够隐形并生成强力护盾力场的隐形女，神奇4侠的情感支柱。在《神奇4侠：初露锋芒》与家人共抗行星吞噬者，并已官宣回归《复联5》。",
+        "universe_id": "f4-retro-earth",
+        "regions": [
+          "multiverse-teams"
+        ],
+        "appearances": [
+          {
+            "work_id": "f4-first-steps-2025",
+            "edition": "2025 公映版",
+            "evidence_ids": [
+              "ev-f4-first-steps"
+            ]
+          },
+          {
+            "work_id": "avengers-doomsday",
+            "edition": "官方官宣",
+            "evidence_ids": [
+              "ev-doomsday-cast-roster"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "charles-xavier",
+        "kind": "character",
+        "label": "查尔斯·泽维尔",
+        "english": "Charles Xavier / Professor X",
+        "search_aliases": [
+          "X教授",
+          "Professor X",
+          "帕特里克·斯图尔特"
+        ],
+        "role": "X 战警创始人 / 心灵感应者",
+        "detail": "经典 X 战警影版系列的创始人与精神导师，倡导人类与变种人和平共存。帕特里克·斯图尔特官宣回归《复联5》，代表变种人宇宙介入多元宇宙碰撞。",
+        "universe_id": "xmen-legacy-earth",
+        "regions": [
+          "multiverse-teams"
+        ],
+        "appearances": [
+          {
+            "work_id": "xmen-legacy-2000-2006",
+            "edition": "2000/2003 经典影版",
+            "evidence_ids": [
+              "ev-xmen-legacy"
+            ]
+          },
+          {
+            "work_id": "avengers-doomsday",
+            "edition": "官方官宣",
+            "evidence_ids": [
+              "ev-doomsday-cast-xmen"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "erik-lehnsherr",
+        "kind": "character",
+        "label": "埃里克·兰谢尔",
+        "english": "Erik Lehnsherr / Magneto",
+        "search_aliases": [
+          "万磁王",
+          "Magneto",
+          "伊恩·麦克莱恩"
+        ],
+        "role": "变种人磁场掌控者 / X教授宿敌兼偶发盟友",
+        "detail": "能操控磁场与金属的变种人领袖，与 X 教授既是旧友又是理念宿敌，在危机时刻亦曾联手。伊恩·麦克莱恩官宣回归《复联5》。",
+        "universe_id": "xmen-legacy-earth",
+        "regions": [
+          "multiverse-teams"
+        ],
+        "appearances": [
+          {
+            "work_id": "xmen-legacy-2000-2006",
+            "edition": "2000/2003 经典影版",
+            "evidence_ids": [
+              "ev-xmen-legacy"
+            ]
+          },
+          {
+            "work_id": "avengers-doomsday",
+            "edition": "官方官宣",
+            "evidence_ids": [
+              "ev-doomsday-cast-xmen"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ultron",
+        "kind": "character",
+        "label": "奥创",
+        "english": "Ultron",
+        "search_aliases": [
+          "人工智能奥创",
+          "詹姆斯·斯派德"
+        ],
+        "role": "复联2核心反派 / 失控 AI",
+        "detail": "托尼·斯塔克在《复联2》中意外造就的人工智能反派，曲解“世界和平”为灭绝人类，其引发的索科维亚灾难直接埋下《美队3》复联分裂的伏笔。",
+        "universe_id": "mcu-main",
+        "regions": [
+          "antagonists"
+        ],
+        "appearances": [
+          {
+            "work_id": "avengers-age-of-ultron",
+            "edition": "2015 公映版",
+            "evidence_ids": [
+              "ev-av2-ultron"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "thanos",
+        "kind": "character",
+        "label": "灭霸",
+        "english": "Thanos",
+        "search_aliases": [
+          "疯狂泰坦",
+          "萨诺斯",
+          "乔什·布洛林"
+        ],
+        "role": "无限传奇终极反派",
+        "detail": "追寻六颗无限宝石的疯狂泰坦。《复联3》击败各方英雄并抹去宇宙半数生命；《复联4》中来自过去时间线的灭霸率军反扑，最终被托尼·斯塔克的响指彻底终结。",
+        "universe_id": "mcu-main",
+        "regions": [
+          "antagonists"
+        ],
+        "appearances": [
+          {
+            "work_id": "avengers-infinity-war",
+            "edition": "2018 公映版",
+            "evidence_ids": [
+              "ev-iw-thanos"
+            ]
+          },
+          {
+            "work_id": "avengers-endgame",
+            "edition": "2019 公映版 / 2026 Encore",
+            "evidence_ids": [
+              "ev-endgame-synopsis"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "victor-von-doom",
+        "kind": "character",
+        "label": "维克多·冯·杜姆",
+        "english": "Victor Von Doom / Doctor Doom",
+        "search_aliases": [
+          "毁灭博士",
+          "Doctor Doom",
+          "杜姆",
+          "小罗伯特·唐尼"
+        ],
+        "role": "复联5核心反派 / 拉脱维利亚君主",
+        "detail": "兼具顶尖科技与魔法造诣的拉脱维利亚统治者。由小罗伯特·唐尼饰演，但官方明确说明其与托尼·斯塔克并无经证实的剧情关联；官方选角指南指出其与里德·理查兹为宿敌，官方剧照显示其挡下索尔的暴风战斧。",
+        "universe_id": "multiverse-unverified",
+        "regions": [
+          "antagonists"
+        ],
+        "appearances": [
+          {
+            "work_id": "avengers-doomsday",
+            "edition": "官方官宣与预告",
+            "evidence_ids": [
+              "ev-doomsday-doom-cast",
+              "ev-doomsday-promo-doom-thor"
+            ]
+          }
+        ]
+      }
+    ],
+    "edgeTypes": {
+      "team": "同队并肩",
+      "ally": "结盟协作",
+      "conflict": "对立冲突",
+      "family": "亲属羁绊",
+      "mentor": "师徒引导",
+      "succession": "称号继任",
+      "creation": "造物渊源",
+      "variant": "变体关联",
+      "promo_observation": "预告观察"
+    },
+    "edges": [
+      {
+        "id": "e-fury-assembles-tony",
+        "type": "ally",
+        "nodes": [
+          "nick-fury",
+          "tony-stark"
+        ],
+        "directed": true,
+        "label": "集结招募",
+        "summary": "尼克·弗瑞在齐塔瑞危机中启动复仇者倡议，将托尼·斯塔克纳入初代核心。",
+        "scope": "《复仇者联盟》（2012）· 主线宇宙",
+        "work_ids": [
+          "avengers-2012"
+        ],
+        "evidence_ids": [
+          "ev-av1-assemble"
+        ],
+        "layer": "core"
+      },
+      {
+        "id": "e-fury-assembles-steve",
+        "type": "ally",
+        "nodes": [
+          "nick-fury",
+          "steve-rogers"
+        ],
+        "directed": true,
+        "label": "委以重任",
+        "summary": "尼克·弗瑞唤醒并征召史蒂夫·罗杰斯领导初代复仇者应对洛基威胁。",
+        "scope": "《复仇者联盟》（2012）· 主线宇宙",
+        "work_ids": [
+          "avengers-2012"
+        ],
+        "evidence_ids": [
+          "ev-av1-assemble"
+        ],
+        "layer": "core"
+      },
+      {
+        "id": "e-tony-steve-team",
+        "type": "team",
+        "nodes": [
+          "tony-stark",
+          "steve-rogers"
+        ],
+        "directed": false,
+        "label": "初代双核并肩",
+        "summary": "从纽约之战到奥创危机与终局之战，托尼与史蒂夫互为复仇者科技与战术双核。",
+        "scope": "《复联1》《复联2》《复联4》· 主线宇宙",
+        "work_ids": [
+          "avengers-2012",
+          "avengers-age-of-ultron",
+          "avengers-endgame"
+        ],
+        "evidence_ids": [
+          "ev-av1-assemble",
+          "ev-av2-ultron",
+          "ev-endgame-synopsis"
+        ],
+        "layer": "core"
+      },
+      {
+        "id": "e-tony-steve-civil-war",
+        "type": "conflict",
+        "nodes": [
+          "tony-stark",
+          "steve-rogers"
+        ],
+        "directed": false,
+        "label": "内战决裂",
+        "summary": "因政府监管协议立场相左与巴基事件，托尼与史蒂夫率领两大阵营公开分裂。",
+        "scope": "《美国队长3：内战》（2016）· 主线宇宙",
+        "work_ids": [
+          "cap-civil-war-2016"
+        ],
+        "evidence_ids": [
+          "ev-cw-split"
+        ],
+        "layer": "context"
+      },
+      {
+        "id": "e-tony-bruce-science",
+        "type": "team",
+        "nodes": [
+          "tony-stark",
+          "bruce-banner"
+        ],
+        "directed": false,
+        "label": "科研搭档",
+        "summary": "托尼与班纳在初代复联结为科研拍档，并在《复联2》共同促成奥创与幻视的诞生。",
+        "scope": "《复联1》《复联2》《复联4》· 主线宇宙",
+        "work_ids": [
+          "avengers-2012",
+          "avengers-age-of-ultron",
+          "avengers-endgame"
+        ],
+        "evidence_ids": [
+          "ev-av1-assemble",
+          "ev-av2-ultron",
+          "ev-endgame-synopsis"
+        ],
+        "layer": "core"
+      },
+      {
+        "id": "e-natasha-clint-bond",
+        "type": "team",
+        "nodes": [
+          "natasha-romanoff",
+          "clint-barton"
+        ],
+        "directed": false,
+        "label": "生死挚友",
+        "summary": "神盾局时期的老搭档与初代复联战友，在《复联4》沃米尔为灵魂宝石彼此争相赴死。",
+        "scope": "《复联1》《复联2》《复联4》· 主线宇宙",
+        "work_ids": [
+          "avengers-2012",
+          "avengers-age-of-ultron",
+          "avengers-endgame"
+        ],
+        "evidence_ids": [
+          "ev-av1-assemble",
+          "ev-endgame-synopsis"
+        ],
+        "layer": "core"
+      },
+      {
+        "id": "e-steve-natasha-ally",
+        "type": "team",
+        "nodes": [
+          "steve-rogers",
+          "natasha-romanoff"
+        ],
+        "directed": false,
+        "label": "长期战术搭档",
+        "summary": "纽约之战后在《美队2》联手揭露神盾局阴谋，并持续作为复联核心并肩作战。",
+        "scope": "《复联1》《美队2》《复联4》· 主线宇宙",
+        "work_ids": [
+          "avengers-2012",
+          "cap-winter-soldier-2014",
+          "avengers-endgame"
+        ],
+        "evidence_ids": [
+          "ev-av1-assemble",
+          "ev-cap2-falcon-ws",
+          "ev-endgame-synopsis"
+        ],
+        "layer": "core"
+      },
+      {
+        "id": "e-thor-bruce-ragnarok",
+        "type": "team",
+        "nodes": [
+          "thor",
+          "bruce-banner"
+        ],
+        "directed": false,
+        "label": "复联战友/萨卡重逢",
+        "summary": "初代复联并肩作战后，两人在《雷神3》萨卡星经历角斗重逢并携手反击海拉，直连《复联3》。",
+        "scope": "《复联1》《雷神3》《复联3》· 主线宇宙",
+        "work_ids": [
+          "avengers-2012",
+          "thor-ragnarok-2017",
+          "avengers-infinity-war"
+        ],
+        "evidence_ids": [
+          "ev-av1-assemble",
+          "ev-ragnarok-thor-hulk",
+          "ev-iw-thanos"
+        ],
+        "layer": "context"
+      },
+      {
+        "id": "e-thor-loki-family",
+        "type": "family",
+        "nodes": [
+          "thor",
+          "loki-sacred"
+        ],
+        "directed": false,
+        "label": "阿斯加德兄弟",
+        "summary": "索尔与主线洛基同为奥丁之子，因王位与野心在《雷神》《复联1》反目对抗，后在《复联3》前夕短暂并肩。",
+        "scope": "《雷神》《复联1》《复联3》· 主线宇宙",
+        "work_ids": [
+          "thor-2011",
+          "avengers-2012",
+          "avengers-infinity-war"
+        ],
+        "evidence_ids": [
+          "ev-thor-loki-origin",
+          "ev-av1-assemble",
+          "ev-iw-thanos"
+        ],
+        "layer": "core"
+      },
+      {
+        "id": "e-loki-vs-avengers",
+        "type": "conflict",
+        "nodes": [
+          "loki-sacred",
+          "steve-rogers"
+        ],
+        "directed": true,
+        "label": "纽约入侵对抗",
+        "summary": "洛基率齐塔瑞大军进攻纽约，直接触发初代复仇者首次全面协同作战。",
+        "scope": "《复仇者联盟》（2012）· 主线宇宙",
+        "work_ids": [
+          "avengers-2012"
+        ],
+        "evidence_ids": [
+          "ev-av1-assemble"
+        ],
+        "layer": "core"
+      },
+      {
+        "id": "e-tony-creates-ultron",
+        "type": "creation",
+        "nodes": [
+          "tony-stark",
+          "ultron"
+        ],
+        "directed": true,
+        "label": "意外造出失控 AI",
+        "summary": "托尼·斯塔克在善意防卫构想下意外制造出奥创，引发全球性生存危机。",
+        "scope": "《复仇者联盟2：奥创纪元》（2015）· 主线宇宙",
+        "work_ids": [
+          "avengers-age-of-ultron"
+        ],
+        "evidence_ids": [
+          "ev-av2-ultron"
+        ],
+        "layer": "core"
+      },
+      {
+        "id": "e-tony-creates-vision",
+        "type": "creation",
+        "nodes": [
+          "tony-stark",
+          "vision"
+        ],
+        "directed": true,
+        "label": "缔造合成体",
+        "summary": "托尼与班纳借心灵宝石与贾维斯在《复联2》中促成幻视诞生，以制衡奥创。",
+        "scope": "《复仇者联盟2：奥创纪元》（2015）· 主线宇宙",
+        "work_ids": [
+          "avengers-age-of-ultron"
+        ],
+        "evidence_ids": [
+          "ev-av2-ultron"
+        ],
+        "layer": "core"
+      },
+      {
+        "id": "e-ultron-vs-vision",
+        "type": "conflict",
+        "nodes": [
+          "ultron",
+          "vision"
+        ],
+        "directed": false,
+        "label": "造物对决",
+        "summary": "幻视站在人类与复仇者一方，在索科维亚决战中彻底清除奥创意识。",
+        "scope": "《复仇者联盟2：奥创纪元》（2015）· 主线宇宙",
+        "work_ids": [
+          "avengers-age-of-ultron"
+        ],
+        "evidence_ids": [
+          "ev-av2-ultron"
+        ],
+        "layer": "core"
+      },
+      {
+        "id": "e-clint-mentors-wanda",
+        "type": "mentor",
+        "nodes": [
+          "clint-barton",
+          "wanda-maximoff"
+        ],
+        "directed": true,
+        "label": "战地引导入队",
+        "summary": "鹰眼在索科维亚与《美队3》中鼓励并保护旺达，助其确立复仇者身份。",
+        "scope": "《复联2》《美队3》· 主线宇宙",
+        "work_ids": [
+          "avengers-age-of-ultron",
+          "cap-civil-war-2016"
+        ],
+        "evidence_ids": [
+          "ev-av2-ultron",
+          "ev-cw-split"
+        ],
+        "layer": "core"
+      },
+      {
+        "id": "e-wanda-vision-bond",
+        "type": "family",
+        "nodes": [
+          "wanda-maximoff",
+          "vision"
+        ],
+        "directed": false,
+        "label": "伴侣羁绊",
+        "summary": "旺达与幻视在复联共事中建立深厚爱侣关系，并在《复联3》共同面对灭霸夺取心灵宝石的悲剧。",
+        "scope": "《美队3》《复联3》· 主线宇宙",
+        "work_ids": [
+          "cap-civil-war-2016",
+          "avengers-infinity-war"
+        ],
+        "evidence_ids": [
+          "ev-cw-split",
+          "ev-iw-thanos"
+        ],
+        "layer": "core"
+      },
+      {
+        "id": "e-steve-bucky-friend",
+        "type": "family",
+        "nodes": [
+          "steve-rogers",
+          "bucky-barnes"
+        ],
+        "directed": false,
+        "label": "跨越时代的挚友",
+        "summary": "二战时期的生死挚友；即便巴基被洗脑为冬兵并在《美队2》对抗，史蒂夫仍在《美队3》不惜分裂复联以守护他。",
+        "scope": "《美队1》《美队2》《美队3》《复联4》· 主线宇宙",
+        "work_ids": [
+          "cap-first-avenger-2011",
+          "cap-winter-soldier-2014",
+          "cap-civil-war-2016",
+          "avengers-endgame"
+        ],
+        "evidence_ids": [
+          "ev-cap1-origin",
+          "ev-cap2-falcon-ws",
+          "ev-cw-split"
+        ],
+        "layer": "context"
+      },
+      {
+        "id": "e-steve-sam-succession",
+        "type": "succession",
+        "nodes": [
+          "steve-rogers",
+          "sam-wilson"
+        ],
+        "directed": true,
+        "label": "交接美队盾牌",
+        "summary": "山姆自《美队2》起作为猎鹰辅佐史蒂夫，最终承接盾牌并在《美队4》正式确立新一代美国队长称号。",
+        "scope": "《复联4》→《美国队长4：勇敢新世界》· 主线宇宙",
+        "work_ids": [
+          "cap-winter-soldier-2014",
+          "avengers-endgame",
+          "cap-brave-new-world-2025"
+        ],
+        "evidence_ids": [
+          "ev-cap2-falcon-ws",
+          "ev-cap4-sam-mantle"
+        ],
+        "layer": "context"
+      },
+      {
+        "id": "e-sam-scott-ally",
+        "type": "ally",
+        "nodes": [
+          "sam-wilson",
+          "scott-lang"
+        ],
+        "directed": false,
+        "label": "内战征召与复联协战",
+        "summary": "山姆在《美队3》引荐蚁人斯科特·朗加入史蒂夫阵营，两人同为《复联5》官宣复仇者班底。",
+        "scope": "《美队3》《复联4》· 主线宇宙",
+        "work_ids": [
+          "cap-civil-war-2016",
+          "avengers-endgame"
+        ],
+        "evidence_ids": [
+          "ev-cw-split",
+          "ev-endgame-synopsis"
+        ],
+        "layer": "context"
+      },
+      {
+        "id": "e-scott-endgame-catalyst",
+        "type": "ally",
+        "nodes": [
+          "scott-lang",
+          "steve-rogers"
+        ],
+        "directed": true,
+        "label": "带回量子时间构想",
+        "summary": "斯科特·朗在《复联4》五年后重返地面，向史蒂夫与娜塔莎提出利用量子领域逆转灭霸响指的设想。",
+        "scope": "《复仇者联盟4：终局之战》（2019）· 主线宇宙",
+        "work_ids": [
+          "avengers-endgame"
+        ],
+        "evidence_ids": [
+          "ev-endgame-synopsis"
+        ],
+        "layer": "core"
+      },
+      {
+        "id": "e-tony-peter-mentor",
+        "type": "mentor",
+        "nodes": [
+          "tony-stark",
+          "peter-parker"
+        ],
+        "directed": true,
+        "label": "招募与导师羁绊",
+        "summary": "托尼在《美队3》招募彼得·帕克，并在《复联3》《复联4》中成为其人生导师。",
+        "scope": "《美队3》《复联3》《复联4》· 主线宇宙",
+        "work_ids": [
+          "cap-civil-war-2016",
+          "avengers-infinity-war",
+          "avengers-endgame"
+        ],
+        "evidence_ids": [
+          "ev-cw-split",
+          "ev-iw-thanos",
+          "ev-endgame-synopsis"
+        ],
+        "layer": "core"
+      },
+      {
+        "id": "e-tony-strange-titan",
+        "type": "ally",
+        "nodes": [
+          "tony-stark",
+          "stephen-strange"
+        ],
+        "directed": false,
+        "label": "泰坦星联手与胜机托付",
+        "summary": "《复联3》两人在泰坦星共同迎战灭霸，奇异博士窥见唯一胜局并在《复联4》向托尼示意关键时刻。",
+        "scope": "《复联3》《复联4》· 主线宇宙",
+        "work_ids": [
+          "avengers-infinity-war",
+          "avengers-endgame"
+        ],
+        "evidence_ids": [
+          "ev-iw-thanos",
+          "ev-endgame-synopsis"
+        ],
+        "layer": "core"
+      },
+      {
+        "id": "e-quill-thor-ally",
+        "type": "ally",
+        "nodes": [
+          "peter-quill",
+          "thor"
+        ],
+        "directed": false,
+        "label": "太空营救与分线协作",
+        "summary": "《复联3》银河护卫队在太空救起索尔，由此打通阿斯加德、银河护卫队与地球复联三条战线。",
+        "scope": "《复仇者联盟3：无限战争》（2018）· 主线宇宙",
+        "work_ids": [
+          "avengers-infinity-war"
+        ],
+        "evidence_ids": [
+          "ev-iw-thanos"
+        ],
+        "layer": "core"
+      },
+      {
+        "id": "e-quill-tony-titan",
+        "type": "ally",
+        "nodes": [
+          "peter-quill",
+          "tony-stark"
+        ],
+        "directed": false,
+        "label": "泰坦星临时同盟",
+        "summary": "星爵与钢铁侠在泰坦星短暂冲突后迅速结盟，共同设计伏击灭霸。",
+        "scope": "《复仇者联盟3：无限战争》（2018）· 主线宇宙",
+        "work_ids": [
+          "avengers-infinity-war"
+        ],
+        "evidence_ids": [
+          "ev-iw-thanos"
+        ],
+        "layer": "core"
+      },
+      {
+        "id": "e-nebula-tony-ally",
+        "type": "ally",
+        "nodes": [
+          "nebula",
+          "tony-stark"
+        ],
+        "directed": false,
+        "label": "星际漂流与时间劫持战友",
+        "summary": "泰坦星败北后星云照料托尼返航，并作为复联盟友参与《复联4》时间劫持。",
+        "scope": "《复仇者联盟4：终局之战》（2019）· 主线宇宙",
+        "work_ids": [
+          "avengers-endgame"
+        ],
+        "evidence_ids": [
+          "ev-endgame-synopsis"
+        ],
+        "layer": "core"
+      },
+      {
+        "id": "e-thanos-nebula-conflict",
+        "type": "conflict",
+        "nodes": [
+          "thanos",
+          "nebula"
+        ],
+        "directed": false,
+        "label": "养父虐待与彻底反叛",
+        "summary": "长期遭灭霸改造压迫的星云在《复联3》《复联4》彻底倒戈，与复联联手对抗灭霸。",
+        "scope": "《复联3》《复联4》· 主线宇宙",
+        "work_ids": [
+          "avengers-infinity-war",
+          "avengers-endgame"
+        ],
+        "evidence_ids": [
+          "ev-iw-thanos",
+          "ev-endgame-synopsis"
+        ],
+        "layer": "core"
+      },
+      {
+        "id": "e-thanos-tony-duel",
+        "type": "conflict",
+        "nodes": [
+          "thanos",
+          "tony-stark"
+        ],
+        "directed": false,
+        "label": "泰坦星交锋与终局响指",
+        "summary": "托尼在《复联3》泰坦星与灭霸死战落败，最终在《复联4》夺得无限宝石以生命终结灭霸。",
+        "scope": "《复联3》《复联4》· 主线宇宙",
+        "work_ids": [
+          "avengers-infinity-war",
+          "avengers-endgame"
+        ],
+        "evidence_ids": [
+          "ev-iw-thanos",
+          "ev-endgame-synopsis"
+        ],
+        "layer": "core"
+      },
+      {
+        "id": "e-thanos-steve-duel",
+        "type": "conflict",
+        "nodes": [
+          "thanos",
+          "steve-rogers"
+        ],
+        "directed": false,
+        "label": "瓦坎达阻击与终局决战",
+        "summary": "史蒂夫在《复联3》瓦坎达力阻灭霸，并在《复联4》率领全宇宙集结援军展开决战。",
+        "scope": "《复联3》《复联4》· 主线宇宙",
+        "work_ids": [
+          "avengers-infinity-war",
+          "avengers-endgame"
+        ],
+        "evidence_ids": [
+          "ev-iw-thanos",
+          "ev-endgame-synopsis"
+        ],
+        "layer": "core"
+      },
+      {
+        "id": "e-thanos-thor-duel",
+        "type": "conflict",
+        "nodes": [
+          "thanos",
+          "thor"
+        ],
+        "directed": false,
+        "label": "阿斯加德血仇与战斧重创",
+        "summary": "灭霸在《复联3》开场屠戮阿斯加德难民并杀害主线洛基，索尔携暴风战斧跨星系复仇。",
+        "scope": "《复联3》《复联4》· 主线宇宙",
+        "work_ids": [
+          "avengers-infinity-war",
+          "avengers-endgame"
+        ],
+        "evidence_ids": [
+          "ev-iw-thanos",
+          "ev-endgame-synopsis"
+        ],
+        "layer": "core"
+      },
+      {
+        "id": "e-tchalla-steve-wakanda",
+        "type": "ally",
+        "nodes": [
+          "tchalla",
+          "steve-rogers"
+        ],
+        "directed": false,
+        "label": "庇护巴基与瓦坎达防线",
+        "summary": "《美队3》后特查拉向史蒂夫与巴基敞开瓦坎达，并在《复联3》共同抵御灭霸入侵。",
+        "scope": "《美队3》《复联3》《复联4》· 主线宇宙",
+        "work_ids": [
+          "cap-civil-war-2016",
+          "avengers-infinity-war",
+          "avengers-endgame"
+        ],
+        "evidence_ids": [
+          "ev-cw-split",
+          "ev-iw-thanos",
+          "ev-endgame-synopsis"
+        ],
+        "layer": "core"
+      },
+      {
+        "id": "e-tchalla-shuri-succession",
+        "type": "succession",
+        "nodes": [
+          "tchalla",
+          "shuri"
+        ],
+        "directed": true,
+        "label": "兄妹与黑豹继任",
+        "summary": "特查拉去世后，妹妹苏睿在《黑豹2》接过黑豹称号与守护瓦坎达的重任。",
+        "scope": "《黑豹2：瓦坎达万岁》（2022）· 主线宇宙",
+        "work_ids": [
+          "black-panther-wakanda-forever-2022"
+        ],
+        "evidence_ids": [
+          "ev-wf-shuri-namor"
+        ],
+        "layer": "context"
+      },
+      {
+        "id": "e-shuri-namor-conflict",
+        "type": "conflict",
+        "nodes": [
+          "shuri",
+          "namor"
+        ],
+        "directed": false,
+        "label": "瓦坎达与塔洛坎冲突",
+        "summary": "《黑豹2》中瓦坎达与纳摩统治的海底文明爆发剧烈冲突，最终在决战后达成停战。",
+        "scope": "《黑豹2：瓦坎达万岁》（2022）· 主线宇宙",
+        "work_ids": [
+          "black-panther-wakanda-forever-2022"
+        ],
+        "evidence_ids": [
+          "ev-wf-shuri-namor"
+        ],
+        "layer": "context"
+      },
+      {
+        "id": "e-natasha-yelena-family",
+        "type": "family",
+        "nodes": [
+          "natasha-romanoff",
+          "yelena-belova"
+        ],
+        "directed": false,
+        "label": "红房姐妹羁绊",
+        "summary": "叶莲娜同为红房出身的黑寡妇特工，与娜塔莎情同姐妹，后续在《雷霆特攻队*》成长为新复仇者骨干。",
+        "scope": "《黑寡妇》→《雷霆特攻队*》· 主线宇宙",
+        "work_ids": [
+          "thunderbolts-2025"
+        ],
+        "evidence_ids": [
+          "ev-thunderbolts-new-avengers"
+        ],
+        "layer": "context"
+      },
+      {
+        "id": "e-yelena-bucky-new-avengers",
+        "type": "team",
+        "nodes": [
+          "yelena-belova",
+          "bucky-barnes"
+        ],
+        "directed": false,
+        "label": "新复仇者核心队友",
+        "summary": "两人在《雷霆特攻队*》共同突破瓦伦蒂娜陷阱并组成“新复仇者”（The New Avengers）。",
+        "scope": "《雷霆特攻队*》（2025）· 主线宇宙",
+        "work_ids": [
+          "thunderbolts-2025"
+        ],
+        "evidence_ids": [
+          "ev-thunderbolts-new-avengers"
+        ],
+        "layer": "context"
+      },
+      {
+        "id": "e-yelena-bob-new-avengers",
+        "type": "team",
+        "nodes": [
+          "yelena-belova",
+          "bob-reynolds"
+        ],
+        "directed": false,
+        "label": "新复仇者队友",
+        "summary": "哨兵鲍勃在《雷霆特攻队*》与叶莲娜等并肩成为新复仇者成员，同时伴随“虚无”人格风险。",
+        "scope": "《雷霆特攻队*》（2025）· 主线宇宙",
+        "work_ids": [
+          "thunderbolts-2025"
+        ],
+        "evidence_ids": [
+          "ev-thunderbolts-new-avengers"
+        ],
+        "layer": "context"
+      },
+      {
+        "id": "e-loki-variant-link",
+        "type": "variant",
+        "nodes": [
+          "loki-sacred",
+          "loki-tva"
+        ],
+        "directed": true,
+        "label": "2012 分支变体分化",
+        "summary": "《复联4》时间劫持导致 2012 纽约分支洛基逃脱并进入 TVA，分化为独立于主线洛基的多元宇宙核心变体。",
+        "scope": "《复联4》→《洛基》· 跨时间线",
+        "work_ids": [
+          "avengers-endgame",
+          "loki-series"
+        ],
+        "evidence_ids": [
+          "ev-endgame-synopsis",
+          "ev-loki-tva-series"
+        ],
+        "layer": "variant"
+      },
+      {
+        "id": "e-reed-sue-family",
+        "type": "family",
+        "nodes": [
+          "reed-richards",
+          "sue-storm"
+        ],
+        "directed": false,
+        "label": "神奇4侠家庭核心",
+        "summary": "里德·理查兹与苏·斯通共同构成《神奇4侠：初露锋芒》的家庭与团队支柱。",
+        "scope": "《神奇4侠：初露锋芒》（2025）· 复古未来宇宙",
+        "work_ids": [
+          "f4-first-steps-2025"
+        ],
+        "evidence_ids": [
+          "ev-f4-first-steps"
+        ],
+        "layer": "variant"
+      },
+      {
+        "id": "e-xavier-magneto-rivalry",
+        "type": "conflict",
+        "nodes": [
+          "charles-xavier",
+          "erik-lehnsherr"
+        ],
+        "directed": false,
+        "label": "旧友与理念宿敌",
+        "summary": "X 教授与万磁王在经典 X 战警宇宙中互为旧友与理念对立者，面对共同危机时偶有联手。",
+        "scope": "《X战警》《X战警2》· 经典 X 战警宇宙",
+        "work_ids": [
+          "xmen-legacy-2000-2006"
+        ],
+        "evidence_ids": [
+          "ev-xmen-legacy"
+        ],
+        "layer": "variant"
+      },
+      {
+        "id": "e-promo-steve-meets-thor",
+        "type": "promo_observation",
+        "nodes": [
+          "steve-rogers",
+          "thor"
+        ],
+        "directed": false,
+        "label": "官方剧照：再度会面",
+        "summary": "Disney+ 官方专题图注明示史蒂夫·罗杰斯与索尔在《复联5》中会面（预告层观察，具体时间线待公映核实）。",
+        "scope": "《复仇者联盟5：毁灭之日》官方宣发（截至 2026-12-12）",
+        "work_ids": [
+          "avengers-doomsday"
+        ],
+        "evidence_ids": [
+          "ev-doomsday-promo-steve-thor"
+        ],
+        "layer": "promo"
+      },
+      {
+        "id": "e-promo-doom-stops-thor",
+        "type": "promo_observation",
+        "nodes": [
+          "victor-von-doom",
+          "thor"
+        ],
+        "directed": true,
+        "label": "官方剧照：挡下暴风战斧",
+        "summary": "Disney+ 官方专题图注明示“Doctor Doom stops Stormbreaker”，显示毁灭博士与索尔发生正面交锋瞬间。",
+        "scope": "《复仇者联盟5：毁灭之日》官方宣发（截至 2026-12-12）",
+        "work_ids": [
+          "avengers-doomsday"
+        ],
+        "evidence_ids": [
+          "ev-doomsday-promo-doom-thor"
+        ],
+        "layer": "promo"
+      },
+      {
+        "id": "e-promo-doom-reed-rivalry",
+        "type": "promo_observation",
+        "nodes": [
+          "victor-von-doom",
+          "reed-richards"
+        ],
+        "directed": false,
+        "label": "官方简介：宿敌渊源",
+        "summary": "Disney+ 官方专题与选角指南均指出毁灭博士是里德·理查兹的宿敌，预期神奇4侠将成为跨宇宙交汇的关键纽带。",
+        "scope": "《复仇者联盟5：毁灭之日》官方角色说明（截至 2026-12-12）",
+        "work_ids": [
+          "avengers-doomsday"
+        ],
+        "evidence_ids": [
+          "ev-doomsday-doom-cast"
+        ],
+        "layer": "promo"
+      },
+      {
+        "id": "e-promo-f4-wakanda-bucky",
+        "type": "promo_observation",
+        "nodes": [
+          "reed-richards",
+          "shuri"
+        ],
+        "directed": false,
+        "label": "官方剧照：跨宇宙会面",
+        "summary": "Disney+ 官方专题图注明示神奇4侠与瓦坎达人及巴基会面（不提前推断具体结盟条款）。",
+        "scope": "《复仇者联盟5：毁灭之日》官方宣发（截至 2026-12-12）",
+        "work_ids": [
+          "avengers-doomsday"
+        ],
+        "evidence_ids": [
+          "ev-doomsday-promo-f4-wakanda-bucky"
+        ],
+        "layer": "promo"
+      },
+      {
+        "id": "e-promo-bucky-f4-meet",
+        "type": "promo_observation",
+        "nodes": [
+          "bucky-barnes",
+          "reed-richards"
+        ],
+        "directed": false,
+        "label": "官方剧照：同场会面",
+        "summary": "Disney+ 官方专题图注明示巴基与神奇4侠、瓦坎达人同场会面，预示新复仇者与跨宇宙英雄接触。",
+        "scope": "《复仇者联盟5：毁灭之日》官方宣发（截至 2026-12-12）",
+        "work_ids": [
+          "avengers-doomsday"
+        ],
+        "evidence_ids": [
+          "ev-doomsday-promo-f4-wakanda-bucky"
+        ],
+        "layer": "promo"
+      }
+    ],
+    "tour": [
+      {
+        "id": "tour-1-avengers-2012",
+        "work_id": "avengers-2012",
+        "title": "1. 初代集结：纽约之战与复仇者诞生（2012）",
+        "text": "洛基率齐塔瑞大军进攻纽约，神盾局局长尼克·弗瑞促成托尼、史蒂夫、索尔、班纳、娜塔莎与克林特首次协同作战，奠定复联双核与初代六人格局。",
+        "node_ids": [
+          "nick-fury",
+          "tony-stark",
+          "steve-rogers",
+          "thor",
+          "bruce-banner",
+          "natasha-romanoff",
+          "clint-barton",
+          "loki-sacred"
+        ],
+        "edge_ids": [
+          "e-fury-assembles-tony",
+          "e-fury-assembles-steve",
+          "e-tony-steve-team",
+          "e-loki-vs-avengers"
+        ],
+        "evidence_ids": [
+          "ev-av1-assemble",
+          "ev-thor-loki-origin"
+        ],
+        "spoiler": false
+      },
+      {
+        "id": "tour-2-age-of-ultron",
+        "work_id": "avengers-age-of-ultron",
+        "title": "2. 造物反噬：奥创危机与新血入队（2015）",
+        "text": "托尼与班纳防患未然却造出失控 AI 奥创；复联在索科维亚迎来幻视诞生与旺达入队，但剧烈附带损伤也为队内理念裂痕埋下伏笔。",
+        "node_ids": [
+          "tony-stark",
+          "bruce-banner",
+          "ultron",
+          "vision",
+          "wanda-maximoff",
+          "clint-barton"
+        ],
+        "edge_ids": [
+          "e-tony-creates-ultron",
+          "e-tony-creates-vision",
+          "e-ultron-vs-vision",
+          "e-clint-mentors-wanda"
+        ],
+        "evidence_ids": [
+          "ev-av2-ultron"
+        ],
+        "spoiler": false
+      },
+      {
+        "id": "tour-3-civil-war",
+        "work_id": "cap-civil-war-2016",
+        "title": "3. 队内分裂：《美队3》监管之争（2016）",
+        "text": "政府监管协议与巴基事件令复仇者一分为二：托尼支持问责并招募蜘蛛侠，史蒂夫守护巴基并携山姆、蚁人、旺达等坚持独立，复联在强敌降临前分崩离析。",
+        "node_ids": [
+          "tony-stark",
+          "steve-rogers",
+          "bucky-barnes",
+          "sam-wilson",
+          "peter-parker",
+          "scott-lang",
+          "tchalla"
+        ],
+        "edge_ids": [
+          "e-tony-steve-civil-war",
+          "e-steve-bucky-friend",
+          "e-tony-peter-mentor",
+          "e-sam-scott-ally"
+        ],
+        "evidence_ids": [
+          "ev-cw-split"
+        ],
+        "spoiler": true
+      },
+      {
+        "id": "tour-4-infinity-war",
+        "work_id": "avengers-infinity-war",
+        "title": "4. 多线败北：泰坦星与瓦坎达阻击灭霸（2018）",
+        "text": "灭霸横扫宇宙夺取无限宝石。地球复联、奇异博士、银河护卫队与瓦坎达虽跨线结盟，仍因分裂余波与实力悬殊未能阻止弹指抹去半数生命。",
+        "node_ids": [
+          "thanos",
+          "tony-stark",
+          "stephen-strange",
+          "peter-quill",
+          "thor",
+          "steve-rogers",
+          "tchalla",
+          "vision",
+          "wanda-maximoff"
+        ],
+        "edge_ids": [
+          "e-thanos-tony-duel",
+          "e-tony-strange-titan",
+          "e-quill-thor-ally",
+          "e-tchalla-steve-wakanda"
+        ],
+        "evidence_ids": [
+          "ev-iw-thanos"
+        ],
+        "spoiler": true
+      },
+      {
+        "id": "tour-5-endgame",
+        "work_id": "avengers-endgame",
+        "title": "5. 终局逆转：时间劫持与薪火交接（2019 / 2026 Encore）",
+        "text": "蚁人带回量子时间构想，幸存英雄重聚逆转弹指；娜塔莎与托尼先后献身，史蒂夫将盾牌交托山姆。同时 2012 纽约分支洛基逃脱，撬动多元宇宙新篇。",
+        "node_ids": [
+          "scott-lang",
+          "tony-stark",
+          "steve-rogers",
+          "natasha-romanoff",
+          "clint-barton",
+          "nebula",
+          "thanos",
+          "sam-wilson",
+          "loki-tva"
+        ],
+        "edge_ids": [
+          "e-scott-endgame-catalyst",
+          "e-natasha-clint-bond",
+          "e-steve-sam-succession",
+          "e-loki-variant-link"
+        ],
+        "evidence_ids": [
+          "ev-endgame-synopsis",
+          "ev-endgame-encore"
+        ],
+        "spoiler": true
+      },
+      {
+        "id": "tour-6-multiverse-prelude",
+        "work_id": "thunderbolts-2025",
+        "title": "6. 新阵营成型：美队4、新复仇者与跨宇宙前情（2021–2025）",
+        "text": "主线端迎来山姆正式履新美队、苏睿继任黑豹、叶莲娜与巴基等组建“新复仇者”；时间线端 TVA 洛基站上枢纽；跨宇宙端《神奇4侠：初露锋芒》与经典 X 战警就位。",
+        "node_ids": [
+          "sam-wilson",
+          "shuri",
+          "yelena-belova",
+          "bucky-barnes",
+          "bob-reynolds",
+          "loki-tva",
+          "reed-richards",
+          "sue-storm",
+          "charles-xavier",
+          "erik-lehnsherr"
+        ],
+        "edge_ids": [
+          "e-tchalla-shuri-succession",
+          "e-yelena-bucky-new-avengers",
+          "e-reed-sue-family",
+          "e-xavier-magneto-rivalry"
+        ],
+        "evidence_ids": [
+          "ev-cap4-sam-mantle",
+          "ev-thunderbolts-new-avengers",
+          "ev-f4-first-steps",
+          "ev-xmen-legacy"
+        ],
+        "spoiler": false
+      },
+      {
+        "id": "tour-7-doomsday-promo",
+        "work_id": "avengers-doomsday",
+        "title": "7. 官方预告前瞻：《复联5：毁灭之日》（公映前 · 截至 2026-12-12）",
+        "text": "本片定档内地 12 月 16 日、北美 12 月 18 日。官方确认三大宇宙英雄陷入致命碰撞，小罗伯特·唐尼以毁灭博士身份登场（与托尼无已证关联）。开启“预告观察层”可查看官方剧照已明示的会面与交锋瞬间。",
+        "node_ids": [
+          "victor-von-doom",
+          "steve-rogers",
+          "thor",
+          "sam-wilson",
+          "reed-richards",
+          "shuri",
+          "bucky-barnes",
+          "charles-xavier",
+          "erik-lehnsherr"
+        ],
+        "edge_ids": [
+          "e-promo-steve-meets-thor",
+          "e-promo-doom-stops-thor",
+          "e-promo-doom-reed-rivalry",
+          "e-promo-f4-wakanda-bucky"
+        ],
+        "evidence_ids": [
+          "ev-doomsday-us-release",
+          "ev-doomsday-cn-release",
+          "ev-doomsday-doom-cast",
+          "ev-doomsday-promo-doom-thor"
+        ],
+        "spoiler": false
+      }
+    ],
+    "evidence_cards": [
+      {
+        "id": "card-rdj-separation",
+        "title": "身份边界：托尼·斯塔克 ≠ 维克多·冯·杜姆",
+        "text": "Disney+ 官方专题明确说明：小罗伯特·唐尼在《复联5》中饰演全新反派毁灭博士，与托尼·斯塔克之间“没有任何经证实的关联”。本图谱严格分配两个独立角色 ID，不因同演员生成剧情连线。",
+        "node_ids": [
+          "tony-stark",
+          "victor-von-doom"
+        ],
+        "edge_ids": [],
+        "evidence_ids": [
+          "ev-doomsday-doom-cast"
+        ]
+      },
+      {
+        "id": "card-doomsday-release-window",
+        "title": "档期核验：《复联5》仍处于公映前（截至 2026-12-12）",
+        "text": "中国内地定档 2026-12-16（全球领先上映），北美定档 2026-12-18。当前所有复联 5 节点与观察边均锁定在官宣/预告证据层，待正片公映核验后再逐条升级。",
+        "node_ids": [
+          "victor-von-doom",
+          "steve-rogers",
+          "reed-richards"
+        ],
+        "edge_ids": [
+          "e-promo-doom-stops-thor",
+          "e-promo-steve-meets-thor"
+        ],
+        "evidence_ids": [
+          "ev-doomsday-cn-release",
+          "ev-doomsday-us-release"
+        ]
+      },
+      {
+        "id": "card-loki-variants",
+        "title": "变体区分：主线洛基与 2012/TVA 分支洛基",
+        "text": "主线洛基在《复联3》殒命；《复联4》时间劫持逃脱的 2012 分支洛基进入剧集《洛基》成为多元宇宙关键人物并回归《复联5》。图谱以 variant 边明示分化。",
+        "node_ids": [
+          "loki-sacred",
+          "loki-tva"
+        ],
+        "edge_ids": [
+          "e-loki-variant-link"
+        ],
+        "evidence_ids": [
+          "ev-loki-tva-series",
+          "ev-endgame-synopsis"
+        ]
+      },
+      {
+        "id": "card-endgame-encore",
+        "title": "版本区分：《终局之战》2019 版与 2026 Encore 版",
+        "text": "2026 年 9 月 25 日重映并上线 Disney+ 的 Avengers Endgame: Encore 比原版长约 4 分钟，含新调色及衔接《复联5》的新增镜头；具体新增对话暂列待核项。",
+        "node_ids": [
+          "tony-stark",
+          "steve-rogers"
+        ],
+        "edge_ids": [
+          "e-tony-steve-team"
+        ],
+        "evidence_ids": [
+          "ev-endgame-encore"
+        ]
+      }
+    ]
+  },
+  "artwork_brief": [
+    {
+      "node_id": "tony-stark",
+      "presentation": "portrait",
+      "status": "verified",
+      "work_id": "avengers-endgame",
+      "edition": "2019 公映版 Mark 85",
+      "look": "红金分色贴身装甲与胸口亮青色反应堆",
+      "signature_features": [
+        "红金高对比装甲头盔与面甲",
+        "胸口三角形/发光青色方舟反应堆"
+      ],
+      "prop": "无（双掌略展呈掌心炮备战姿态）",
+      "evidence_ids": [
+        "ev-av1-assemble"
+      ],
+      "reference_url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+      "design_choices": "几何切面简化装甲接缝，保留核心色块与头盔轮廓",
+      "asset_path": "assets/standing-svg-minimal/tony-stark-standing.svg",
+      "priority": 1
+    },
+    {
+      "node_id": "steve-rogers",
+      "presentation": "portrait",
+      "status": "verified",
+      "work_id": "avengers-endgame",
+      "edition": "2019 公映版战术鳞甲战衣",
+      "look": "深蓝战术服、胸前银星与红白条纹腰腹色块",
+      "signature_features": [
+        "胸口银星与露下颌蓝头盔",
+        "左臂标志性红白蓝振金圆盾"
+      ],
+      "prop": "红白蓝星形振金圆盾（左手臂稳固持握）",
+      "evidence_ids": [
+        "ev-cap1-origin"
+      ],
+      "reference_url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+      "design_choices": "盾牌采用四层同心色环简化，鳞甲以平整色面交代",
+      "asset_path": "assets/standing-svg-minimal/steve-rogers-standing.svg",
+      "priority": 1
+    },
+    {
+      "node_id": "thor",
+      "presentation": "portrait",
+      "status": "verified",
+      "work_id": "avengers-infinity-war",
+      "edition": "2018 公映版瓦坎达降临造型",
+      "look": "深灰金属圆盘战甲、大面积猩红披风与短发胡须",
+      "signature_features": [
+        "猩红色长披风轮廓",
+        "右手斜握暴风战斧（Stormbreaker）"
+      ],
+      "prop": "暴风战斧（右手自然握持木柄）",
+      "evidence_ids": [
+        "ev-thor-loki-origin"
+      ],
+      "reference_url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+      "design_choices": "披风用双层明暗红面塑造体积，省略细碎雷电光效",
+      "asset_path": "assets/standing-svg-minimal/thor-standing.svg",
+      "priority": 2
+    },
+    {
+      "node_id": "bruce-banner",
+      "presentation": "portrait",
+      "status": "verified",
+      "work_id": "avengers-2012",
+      "edition": "2012 公映版绿巨人形态",
+      "look": "宽肩厚实绿色巨汉剪影与紫色撕裂弹力长裤",
+      "signature_features": [
+        "显著宽大于常人的上肢与肩背剪影",
+        "草绿肤色与紫灰撕裂长裤对比"
+      ],
+      "prop": "无（双拳微握、双脚扎稳重心）",
+      "evidence_ids": [
+        "ev-av1-assemble"
+      ],
+      "reference_url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+      "design_choices": "肌肉块以大面积明暗平涂色面表现，不画细碎血管纹理",
+      "asset_path": "assets/standing-svg-minimal/bruce-banner-standing.svg",
+      "priority": 1
+    },
+    {
+      "node_id": "natasha-romanoff",
+      "presentation": "portrait",
+      "status": "verified",
+      "work_id": "avengers-endgame",
+      "edition": "2019 公映版战术黑衣",
+      "look": "修身黑色特工战衣、腰间红黑沙漏扣与红棕色发辫",
+      "signature_features": [
+        "修长敏捷剪影与红棕长发",
+        "腰间红色标识与双持电击棍"
+      ],
+      "prop": "双根金属短电击棍（左右手自然下垂握持）",
+      "evidence_ids": [
+        "ev-av1-assemble"
+      ],
+      "reference_url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+      "design_choices": "以灰黑两阶色面区分战衣护甲与布料，面部插画化",
+      "asset_path": "assets/standing-svg-minimal/natasha-romanoff-standing.svg",
+      "priority": 2
+    },
+    {
+      "node_id": "clint-barton",
+      "presentation": "portrait",
+      "status": "placeholder",
+      "work_id": "avengers-2012",
+      "edition": "2012 公映版",
+      "look": "克林特·巴顿在《avengers-2012》中的标志性影视造型（首版占位，待后续批次按规范绘制）",
+      "signature_features": [
+        "克林特·巴顿核心剪影与标志配色"
+      ],
+      "prop": "待批次立绘核定",
+      "evidence_ids": [
+        "ev-av1-assemble"
+      ],
+      "reference_url": null,
+      "design_choices": "首版在关系图与图鉴中明确标示为占位节点，不以未验收图形冒充实绘素材。",
+      "asset_path": "assets/standing-svg-minimal/clint-barton-standing.svg",
+      "priority": 3
+    },
+    {
+      "node_id": "nick-fury",
+      "presentation": "portrait",
+      "status": "placeholder",
+      "work_id": "avengers-2012",
+      "edition": "2012 公映版",
+      "look": "尼克·弗瑞在《avengers-2012》中的标志性影视造型（首版占位，待后续批次按规范绘制）",
+      "signature_features": [
+        "尼克·弗瑞核心剪影与标志配色"
+      ],
+      "prop": "待批次立绘核定",
+      "evidence_ids": [
+        "ev-av1-assemble"
+      ],
+      "reference_url": null,
+      "design_choices": "首版在关系图与图鉴中明确标示为占位节点，不以未验收图形冒充实绘素材。",
+      "asset_path": "assets/standing-svg-minimal/nick-fury-standing.svg",
+      "priority": 3
+    },
+    {
+      "node_id": "sam-wilson",
+      "presentation": "portrait",
+      "status": "verified",
+      "work_id": "cap-brave-new-world-2025",
+      "edition": "2025 蓝白红美队战术飞行服",
+      "look": "白蓝红拼色战衣、护目镜、背后收拢银灰双翼与圆盾",
+      "signature_features": [
+        "背后对称收拢的机械飞行翼剪影",
+        "左臂持握美国队长振金圆盾"
+      ],
+      "prop": "美国队长振金圆盾（左臂持握）",
+      "evidence_ids": [
+        "ev-cap2-falcon-ws"
+      ],
+      "reference_url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+      "design_choices": "机械羽翼简化为清晰几何折面，突出与史蒂夫的剪影差异",
+      "asset_path": "assets/standing-svg-minimal/sam-wilson-standing.svg",
+      "priority": 2
+    },
+    {
+      "node_id": "bucky-barnes",
+      "presentation": "portrait",
+      "status": "placeholder",
+      "work_id": "cap-first-avenger-2011",
+      "edition": "2011 公映版",
+      "look": "巴基·巴恩斯在《cap-first-avenger-2011》中的标志性影视造型（首版占位，待后续批次按规范绘制）",
+      "signature_features": [
+        "巴基·巴恩斯核心剪影与标志配色"
+      ],
+      "prop": "待批次立绘核定",
+      "evidence_ids": [
+        "ev-cap1-origin"
+      ],
+      "reference_url": null,
+      "design_choices": "首版在关系图与图鉴中明确标示为占位节点，不以未验收图形冒充实绘素材。",
+      "asset_path": "assets/standing-svg-minimal/bucky-barnes-standing.svg",
+      "priority": 3
+    },
+    {
+      "node_id": "wanda-maximoff",
+      "presentation": "portrait",
+      "status": "placeholder",
+      "work_id": "avengers-age-of-ultron",
+      "edition": "2015 公映版",
+      "look": "旺达·马克西莫夫在《avengers-age-of-ultron》中的标志性影视造型（首版占位，待后续批次按规范绘制）",
+      "signature_features": [
+        "旺达·马克西莫夫核心剪影与标志配色"
+      ],
+      "prop": "待批次立绘核定",
+      "evidence_ids": [
+        "ev-av2-ultron"
+      ],
+      "reference_url": null,
+      "design_choices": "首版在关系图与图鉴中明确标示为占位节点，不以未验收图形冒充实绘素材。",
+      "asset_path": "assets/standing-svg-minimal/wanda-maximoff-standing.svg",
+      "priority": 3
+    },
+    {
+      "node_id": "vision",
+      "presentation": "portrait",
+      "status": "placeholder",
+      "work_id": "avengers-age-of-ultron",
+      "edition": "2015 公映版",
+      "look": "幻视在《avengers-age-of-ultron》中的标志性影视造型（首版占位，待后续批次按规范绘制）",
+      "signature_features": [
+        "幻视核心剪影与标志配色"
+      ],
+      "prop": "待批次立绘核定",
+      "evidence_ids": [
+        "ev-av2-ultron"
+      ],
+      "reference_url": null,
+      "design_choices": "首版在关系图与图鉴中明确标示为占位节点，不以未验收图形冒充实绘素材。",
+      "asset_path": "assets/standing-svg-minimal/vision-standing.svg",
+      "priority": 3
+    },
+    {
+      "node_id": "scott-lang",
+      "presentation": "portrait",
+      "status": "placeholder",
+      "work_id": "cap-civil-war-2016",
+      "edition": "2016 公映版",
+      "look": "斯科特·朗在《cap-civil-war-2016》中的标志性影视造型（首版占位，待后续批次按规范绘制）",
+      "signature_features": [
+        "斯科特·朗核心剪影与标志配色"
+      ],
+      "prop": "待批次立绘核定",
+      "evidence_ids": [
+        "ev-cw-split"
+      ],
+      "reference_url": null,
+      "design_choices": "首版在关系图与图鉴中明确标示为占位节点，不以未验收图形冒充实绘素材。",
+      "asset_path": "assets/standing-svg-minimal/scott-lang-standing.svg",
+      "priority": 3
+    },
+    {
+      "node_id": "peter-parker",
+      "presentation": "portrait",
+      "status": "placeholder",
+      "work_id": "cap-civil-war-2016",
+      "edition": "2016 公映版",
+      "look": "彼得·帕克在《cap-civil-war-2016》中的标志性影视造型（首版占位，待后续批次按规范绘制）",
+      "signature_features": [
+        "彼得·帕克核心剪影与标志配色"
+      ],
+      "prop": "待批次立绘核定",
+      "evidence_ids": [
+        "ev-cw-split"
+      ],
+      "reference_url": null,
+      "design_choices": "首版在关系图与图鉴中明确标示为占位节点，不以未验收图形冒充实绘素材。",
+      "asset_path": "assets/standing-svg-minimal/peter-parker-standing.svg",
+      "priority": 3
+    },
+    {
+      "node_id": "stephen-strange",
+      "presentation": "portrait",
+      "status": "placeholder",
+      "work_id": "avengers-infinity-war",
+      "edition": "2018 公映版",
+      "look": "史蒂芬·斯特兰奇在《avengers-infinity-war》中的标志性影视造型（首版占位，待后续批次按规范绘制）",
+      "signature_features": [
+        "史蒂芬·斯特兰奇核心剪影与标志配色"
+      ],
+      "prop": "待批次立绘核定",
+      "evidence_ids": [
+        "ev-iw-thanos"
+      ],
+      "reference_url": null,
+      "design_choices": "首版在关系图与图鉴中明确标示为占位节点，不以未验收图形冒充实绘素材。",
+      "asset_path": "assets/standing-svg-minimal/stephen-strange-standing.svg",
+      "priority": 3
+    },
+    {
+      "node_id": "loki-sacred",
+      "presentation": "portrait",
+      "status": "placeholder",
+      "work_id": "thor-2011",
+      "edition": "2011 公映版",
+      "look": "洛基（主线宇宙）在《thor-2011》中的标志性影视造型（首版占位，待后续批次按规范绘制）",
+      "signature_features": [
+        "洛基（主线宇宙）核心剪影与标志配色"
+      ],
+      "prop": "待批次立绘核定",
+      "evidence_ids": [
+        "ev-thor-loki-origin"
+      ],
+      "reference_url": null,
+      "design_choices": "首版在关系图与图鉴中明确标示为占位节点，不以未验收图形冒充实绘素材。",
+      "asset_path": "assets/standing-svg-minimal/loki-sacred-standing.svg",
+      "priority": 3
+    },
+    {
+      "node_id": "loki-tva",
+      "presentation": "portrait",
+      "status": "placeholder",
+      "work_id": "avengers-endgame",
+      "edition": "2019 公映版",
+      "look": "洛基（2012 分支 / TVA 变体）在《avengers-endgame》中的标志性影视造型（首版占位，待后续批次按规范绘制）",
+      "signature_features": [
+        "洛基（2012 分支 / TVA 变体）核心剪影与标志配色"
+      ],
+      "prop": "待批次立绘核定",
+      "evidence_ids": [
+        "ev-endgame-synopsis"
+      ],
+      "reference_url": null,
+      "design_choices": "首版在关系图与图鉴中明确标示为占位节点，不以未验收图形冒充实绘素材。",
+      "asset_path": "assets/standing-svg-minimal/loki-tva-standing.svg",
+      "priority": 3
+    },
+    {
+      "node_id": "peter-quill",
+      "presentation": "portrait",
+      "status": "placeholder",
+      "work_id": "guardians-2014",
+      "edition": "2014 公映版",
+      "look": "彼得·奎尔在《guardians-2014》中的标志性影视造型（首版占位，待后续批次按规范绘制）",
+      "signature_features": [
+        "彼得·奎尔核心剪影与标志配色"
+      ],
+      "prop": "待批次立绘核定",
+      "evidence_ids": [
+        "ev-gotg-origin"
+      ],
+      "reference_url": null,
+      "design_choices": "首版在关系图与图鉴中明确标示为占位节点，不以未验收图形冒充实绘素材。",
+      "asset_path": "assets/standing-svg-minimal/peter-quill-standing.svg",
+      "priority": 3
+    },
+    {
+      "node_id": "nebula",
+      "presentation": "portrait",
+      "status": "placeholder",
+      "work_id": "avengers-infinity-war",
+      "edition": "2018 公映版",
+      "look": "星云在《avengers-infinity-war》中的标志性影视造型（首版占位，待后续批次按规范绘制）",
+      "signature_features": [
+        "星云核心剪影与标志配色"
+      ],
+      "prop": "待批次立绘核定",
+      "evidence_ids": [
+        "ev-iw-thanos"
+      ],
+      "reference_url": null,
+      "design_choices": "首版在关系图与图鉴中明确标示为占位节点，不以未验收图形冒充实绘素材。",
+      "asset_path": "assets/standing-svg-minimal/nebula-standing.svg",
+      "priority": 3
+    },
+    {
+      "node_id": "tchalla",
+      "presentation": "portrait",
+      "status": "placeholder",
+      "work_id": "cap-civil-war-2016",
+      "edition": "2016 公映版",
+      "look": "特查拉在《cap-civil-war-2016》中的标志性影视造型（首版占位，待后续批次按规范绘制）",
+      "signature_features": [
+        "特查拉核心剪影与标志配色"
+      ],
+      "prop": "待批次立绘核定",
+      "evidence_ids": [
+        "ev-cw-split"
+      ],
+      "reference_url": null,
+      "design_choices": "首版在关系图与图鉴中明确标示为占位节点，不以未验收图形冒充实绘素材。",
+      "asset_path": "assets/standing-svg-minimal/tchalla-standing.svg",
+      "priority": 3
+    },
+    {
+      "node_id": "shuri",
+      "presentation": "portrait",
+      "status": "placeholder",
+      "work_id": "avengers-infinity-war",
+      "edition": "2018 公映版",
+      "look": "苏睿在《avengers-infinity-war》中的标志性影视造型（首版占位，待后续批次按规范绘制）",
+      "signature_features": [
+        "苏睿核心剪影与标志配色"
+      ],
+      "prop": "待批次立绘核定",
+      "evidence_ids": [
+        "ev-iw-thanos"
+      ],
+      "reference_url": null,
+      "design_choices": "首版在关系图与图鉴中明确标示为占位节点，不以未验收图形冒充实绘素材。",
+      "asset_path": "assets/standing-svg-minimal/shuri-standing.svg",
+      "priority": 3
+    },
+    {
+      "node_id": "namor",
+      "presentation": "portrait",
+      "status": "placeholder",
+      "work_id": "black-panther-wakanda-forever-2022",
+      "edition": "2022 公映版",
+      "look": "纳摩在《black-panther-wakanda-forever-2022》中的标志性影视造型（首版占位，待后续批次按规范绘制）",
+      "signature_features": [
+        "纳摩核心剪影与标志配色"
+      ],
+      "prop": "待批次立绘核定",
+      "evidence_ids": [
+        "ev-wf-shuri-namor"
+      ],
+      "reference_url": null,
+      "design_choices": "首版在关系图与图鉴中明确标示为占位节点，不以未验收图形冒充实绘素材。",
+      "asset_path": "assets/standing-svg-minimal/namor-standing.svg",
+      "priority": 3
+    },
+    {
+      "node_id": "yelena-belova",
+      "presentation": "portrait",
+      "status": "placeholder",
+      "work_id": "thunderbolts-2025",
+      "edition": "2025 公映版",
+      "look": "叶莲娜·贝洛娃在《thunderbolts-2025》中的标志性影视造型（首版占位，待后续批次按规范绘制）",
+      "signature_features": [
+        "叶莲娜·贝洛娃核心剪影与标志配色"
+      ],
+      "prop": "待批次立绘核定",
+      "evidence_ids": [
+        "ev-thunderbolts-new-avengers"
+      ],
+      "reference_url": null,
+      "design_choices": "首版在关系图与图鉴中明确标示为占位节点，不以未验收图形冒充实绘素材。",
+      "asset_path": "assets/standing-svg-minimal/yelena-belova-standing.svg",
+      "priority": 3
+    },
+    {
+      "node_id": "bob-reynolds",
+      "presentation": "portrait",
+      "status": "placeholder",
+      "work_id": "thunderbolts-2025",
+      "edition": "2025 公映版",
+      "look": "鲍勃·雷诺兹在《thunderbolts-2025》中的标志性影视造型（首版占位，待后续批次按规范绘制）",
+      "signature_features": [
+        "鲍勃·雷诺兹核心剪影与标志配色"
+      ],
+      "prop": "待批次立绘核定",
+      "evidence_ids": [
+        "ev-thunderbolts-new-avengers"
+      ],
+      "reference_url": null,
+      "design_choices": "首版在关系图与图鉴中明确标示为占位节点，不以未验收图形冒充实绘素材。",
+      "asset_path": "assets/standing-svg-minimal/bob-reynolds-standing.svg",
+      "priority": 3
+    },
+    {
+      "node_id": "reed-richards",
+      "presentation": "portrait",
+      "status": "placeholder",
+      "work_id": "f4-first-steps-2025",
+      "edition": "2025 公映版",
+      "look": "里德·理查兹在《f4-first-steps-2025》中的标志性影视造型（首版占位，待后续批次按规范绘制）",
+      "signature_features": [
+        "里德·理查兹核心剪影与标志配色"
+      ],
+      "prop": "待批次立绘核定",
+      "evidence_ids": [
+        "ev-f4-first-steps"
+      ],
+      "reference_url": null,
+      "design_choices": "首版在关系图与图鉴中明确标示为占位节点，不以未验收图形冒充实绘素材。",
+      "asset_path": "assets/standing-svg-minimal/reed-richards-standing.svg",
+      "priority": 3
+    },
+    {
+      "node_id": "sue-storm",
+      "presentation": "portrait",
+      "status": "placeholder",
+      "work_id": "f4-first-steps-2025",
+      "edition": "2025 公映版",
+      "look": "苏·斯通在《f4-first-steps-2025》中的标志性影视造型（首版占位，待后续批次按规范绘制）",
+      "signature_features": [
+        "苏·斯通核心剪影与标志配色"
+      ],
+      "prop": "待批次立绘核定",
+      "evidence_ids": [
+        "ev-f4-first-steps"
+      ],
+      "reference_url": null,
+      "design_choices": "首版在关系图与图鉴中明确标示为占位节点，不以未验收图形冒充实绘素材。",
+      "asset_path": "assets/standing-svg-minimal/sue-storm-standing.svg",
+      "priority": 3
+    },
+    {
+      "node_id": "charles-xavier",
+      "presentation": "portrait",
+      "status": "placeholder",
+      "work_id": "xmen-legacy-2000-2006",
+      "edition": "2000/2003 经典影版",
+      "look": "查尔斯·泽维尔在《xmen-legacy-2000-2006》中的标志性影视造型（首版占位，待后续批次按规范绘制）",
+      "signature_features": [
+        "查尔斯·泽维尔核心剪影与标志配色"
+      ],
+      "prop": "待批次立绘核定",
+      "evidence_ids": [
+        "ev-xmen-legacy"
+      ],
+      "reference_url": null,
+      "design_choices": "首版在关系图与图鉴中明确标示为占位节点，不以未验收图形冒充实绘素材。",
+      "asset_path": "assets/standing-svg-minimal/charles-xavier-standing.svg",
+      "priority": 3
+    },
+    {
+      "node_id": "erik-lehnsherr",
+      "presentation": "portrait",
+      "status": "placeholder",
+      "work_id": "xmen-legacy-2000-2006",
+      "edition": "2000/2003 经典影版",
+      "look": "埃里克·兰谢尔在《xmen-legacy-2000-2006》中的标志性影视造型（首版占位，待后续批次按规范绘制）",
+      "signature_features": [
+        "埃里克·兰谢尔核心剪影与标志配色"
+      ],
+      "prop": "待批次立绘核定",
+      "evidence_ids": [
+        "ev-xmen-legacy"
+      ],
+      "reference_url": null,
+      "design_choices": "首版在关系图与图鉴中明确标示为占位节点，不以未验收图形冒充实绘素材。",
+      "asset_path": "assets/standing-svg-minimal/erik-lehnsherr-standing.svg",
+      "priority": 3
+    },
+    {
+      "node_id": "ultron",
+      "presentation": "portrait",
+      "status": "placeholder",
+      "work_id": "avengers-age-of-ultron",
+      "edition": "2015 公映版",
+      "look": "奥创在《avengers-age-of-ultron》中的标志性影视造型（首版占位，待后续批次按规范绘制）",
+      "signature_features": [
+        "奥创核心剪影与标志配色"
+      ],
+      "prop": "待批次立绘核定",
+      "evidence_ids": [
+        "ev-av2-ultron"
+      ],
+      "reference_url": null,
+      "design_choices": "首版在关系图与图鉴中明确标示为占位节点，不以未验收图形冒充实绘素材。",
+      "asset_path": "assets/standing-svg-minimal/ultron-standing.svg",
+      "priority": 3
+    },
+    {
+      "node_id": "thanos",
+      "presentation": "portrait",
+      "status": "verified",
+      "work_id": "avengers-infinity-war",
+      "edition": "2018/2019 金色战甲与无限手套",
+      "look": "高大魁梧紫色泰坦体型、暗金肩甲胸甲与左手无限手套",
+      "signature_features": [
+        "高大厚重剪影与下颌折线特征",
+        "左手金色无限手套与六色宝石点缀"
+      ],
+      "prop": "左手佩戴无限手套",
+      "evidence_ids": [
+        "ev-iw-thanos"
+      ],
+      "reference_url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+      "design_choices": "战甲采用暗金与深蓝灰大色块，宝石用极简六色圆点标识",
+      "asset_path": "assets/standing-svg-minimal/thanos-standing.svg",
+      "priority": 2
+    },
+    {
+      "node_id": "victor-von-doom",
+      "presentation": "portrait",
+      "status": "verified",
+      "work_id": "avengers-doomsday",
+      "edition": "2026 官方宣传剧照造型",
+      "look": "冷银金属面具与重甲、深墨绿兜帽长披风与金色领扣",
+      "signature_features": [
+        "深墨绿兜帽披风与银色金属面具",
+        "胸口双金扣与冷灰重装护手"
+      ],
+      "prop": "无（一手自然垂落、一手微抬呈威压站姿）",
+      "evidence_ids": [
+        "ev-doomsday-doom-cast",
+        "ev-doomsday-promo-doom-thor"
+      ],
+      "reference_url": "https://www.disneyplus.com/explore/articles/marvel-movies-in-order",
+      "design_choices": "披风以深浅墨绿双色面交代层次，严格不加绿色魔法光环",
+      "asset_path": "assets/standing-svg-minimal/victor-von-doom-standing.svg",
+      "priority": 1
+    }
+  ],
+  "pending": [
+    {
+      "id": "pend-doomsday-theatrical",
+      "question": "《复仇者联盟5：毁灭之日》正片中的阵营归属、时间线碰撞机制与角色命运尚未公映核验。",
+      "related_ids": [
+        "avengers-doomsday",
+        "victor-von-doom",
+        "steve-rogers",
+        "reed-richards",
+        "charles-xavier"
+      ],
+      "missing_evidence": "中国内地（2026-12-16）与北美（2026-12-18）公映正片。",
+      "impact": "复联 5 所有剧情观察边保持在 promo 预告层且默认隐藏，不混入主线事实。",
+      "next_check": "2026-12-16 中国内地上映后逐条核对正片，将确证条目升为 released_work。"
+    },
+    {
+      "id": "pend-doomsday-unassigned-cast",
+      "question": "Marvel.com 演职表中列出 Alex Livinalli 与 Hailee Steinfeld，但截至 2026-12-12 Disney+ 选角指南未公开其在本片的具体角色档案。",
+      "related_ids": [
+        "avengers-doomsday"
+      ],
+      "missing_evidence": "官方角色条目或正片演职表核对。",
+      "impact": "按“官宣演员但角色未明只进研究记录”原则，首版暂不为其创建图谱角色节点。",
+      "next_check": "关注 Disney+ 选角指南更新或公映后按片尾字幕补录。"
+    },
+    {
+      "id": "pend-endgame-encore-scenes",
+      "question": "Avengers Endgame: Encore（2026）新增约 4 分钟衔接《复联5》的具体画面与对白尚未逐帧核验。",
+      "related_ids": [
+        "avengers-endgame",
+        "avengers-doomsday"
+      ],
+      "missing_evidence": "Encore 正片新增镜头时间码与画面实看记录。",
+      "impact": "仅在版本说明中记录其存在与公映日期，不据此推导具体剧情关系。",
+      "next_check": "观影核对 Disney+ Encore 版新增段落并补录时间码。"
+    },
+    {
+      "id": "pend-disney-movie-page-access",
+      "question": "https://movies.disney.com/avengers-doomsday 在自动化抓取时返回访问受限，已改用 Marvel.com 官方影片页与 Disney+ Explore 专题交叉核验。",
+      "related_ids": [
+        "avengers-doomsday"
+      ],
+      "missing_evidence": "movies.disney.com 直连页面文本快照。",
+      "impact": "档期与阵容已由 Marvel.com 与 Disney+ Explore 官方页面完全覆核，无核心事实缺口。",
+      "next_check": "本地浏览器复核 movies.disney.com 页面是否有额外补充物料。"
+    }
+  ],
+  "release_change_notes": [
+    {
+      "version": "0.1.0",
+      "date": "2026-12-12",
+      "note": "首次建立候选研究快照（as_of 2026-12-12 Asia/Shanghai）。完成复联 1–4 主线关系、关键 MCU 及跨宇宙背景、复联 5 公映前官宣与预告观察分层，并接入首批 8 件已验收扁平极简站姿 SVG。"
+    }
+  ]
+}

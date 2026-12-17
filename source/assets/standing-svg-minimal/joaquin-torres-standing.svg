@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+<g id="joaquin-torres-wings" data-part="wings">
+    <!-- Olive-green & silver EXO-7 Falcon wings -->
+    <polygon points="218,220 34,126 52,238 198,284" fill="#3F6212"/>
+    <polygon points="204,254 66,222 86,288 198,298" fill="#65A30D"/>
+    <polygon points="302,220 486,126 468,238 322,284" fill="#365314"/>
+    <polygon points="316,254 454,222 434,288 322,298" fill="#84CC16"/>
+  </g>
+  <g id="joaquin-torres-legs" data-part="legs">
+    <polygon points="218,396 254,396 246,536 210,536" fill="#365314"/>
+    <polygon points="210,536 246,536 242,654 204,654" fill="#1E293B"/>
+    <path d="M194,654 L244,654 L246,682 L184,682 C184,668 188,658 194,654 Z" fill="#0F172A"/>
+    <polygon points="266,396 302,396 310,536 274,536" fill="#3F6212"/>
+    <polygon points="274,536 310,536 316,654 278,654" fill="#1E293B"/>
+    <path d="M276,654 L326,654 C332,658 336,668 336,682 L274,682 Z" fill="#0F172A"/>
+  </g>
+  <g id="joaquin-torres-torso" data-part="torso">
+    <polygon points="188,184 332,184 312,398 208,398" fill="#3F6212"/>
+    <polygon points="210,194 310,194 294,344 226,344" fill="#CBD5E1"/>
+    <polygon points="224,210 260,256 296,210 292,232 260,276 228,232" fill="#4D7C0F"/>
+    <rect x="208" y="348" width="104" height="18" rx="4" fill="#1E293B"/>
+  </g>
+  <g id="joaquin-torres-left-arm" data-part="arm-l">
+    <polygon points="188,192 208,214 176,324 148,316" fill="#365314"/>
+    <polygon points="148,316 176,324 166,408 140,402" fill="#CBD5E1"/>
+    <circle cx="152" cy="416" r="13" fill="#1E293B"/>
+  </g>
+  <g id="joaquin-torres-right-arm" data-part="arm-r">
+    <polygon points="332,192 312,214 344,324 372,316" fill="#3F6212"/>
+    <polygon points="344,324 372,316 380,402 354,408" fill="#CBD5E1"/>
+    <circle cx="368" cy="416" r="13" fill="#1E293B"/>
+  </g>
+  <g id="joaquin-torres-head" data-part="head">
+    <rect x="244" y="152" width="32" height="34" rx="10" fill="#B57B4C"/>
+    <path d="M224,98 C224,68 296,68 296,98 L292,144 C290,162 276,172 260,172 C244,172 230,162 228,144 Z" fill="#C68B59"/>
+    <path d="M222,94 C224,58 296,58 298,94 C282,78 238,78 222,94 Z" fill="#18181B"/>
+    <!-- Green-tinted Falcon flight goggles -->
+    <rect x="220" y="106" width="80" height="22" rx="6" fill="#334155"/>
+    <rect x="226" y="110" width="30" height="14" rx="4" fill="#84CC16"/>
+    <rect x="264" y="110" width="30" height="14" rx="4" fill="#84CC16"/>
+  </g>
+</svg>

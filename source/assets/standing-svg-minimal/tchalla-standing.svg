@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="tchalla-legs" data-part="legs">
+    <polygon points="218,396 254,396 246,536 210,536" fill="#18181B" />
+    <polygon points="210,536 246,536 242,654 202,654" fill="#09090B" />
+    <path d="M192,654 L244,654 L246,682 L182,682 C182,668 186,658 192,654 Z" fill="#18181B" />
+    <polygon points="266,396 302,396 310,536 274,536" fill="#09090B" />
+    <polygon points="274,536 310,536 318,654 278,654" fill="#18181B" />
+    <path d="M276,654 L328,654 C334,658 338,668 338,682 L274,682 Z" fill="#09090B" />
+  </g>
+  <g id="tchalla-torso" data-part="torso">
+    <polygon points="184,184 336,184 316,398 204,398" fill="#18181B" />
+    <polygon points="184,184 260,184 260,398 204,398" fill="#09090B" />
+    <path d="M214,192 Q260,240 306,192" fill="none" stroke="#E2E8F0" stroke-width="6" stroke-linecap="round" />
+    <polygon points="234,208 242,228 248,210" fill="#CBD5E1" />
+    <polygon points="254,214 260,238 266,214" fill="#F8FAFC" />
+    <polygon points="272,210 278,228 286,208" fill="#CBD5E1" />
+    <polygon points="224,256 260,294 296,256 292,268 260,304 228,268" fill="#A855F7" fill-opacity="0.82" />
+    <line x1="214" y1="330" x2="306" y2="330" stroke="#C084FC" stroke-width="4" stroke-linecap="round" />
+  </g>
+  <g id="tchalla-left-arm" data-part="arm-l">
+    <polygon points="184,192 208,214 176,326 146,318" fill="#18181B" />
+    <polygon points="146,318 176,326 168,412 140,406" fill="#09090B" />
+    <polygon points="142,418 136,442 148,424" fill="#E2E8F0" />
+    <polygon points="154,420 152,446 162,424" fill="#E2E8F0" />
+  </g>
+  <g id="tchalla-right-arm" data-part="arm-r">
+    <polygon points="336,192 312,214 344,326 374,318" fill="#09090B" />
+    <polygon points="344,326 374,318 380,406 352,412" fill="#18181B" />
+    <polygon points="378,418 384,442 372,424" fill="#E2E8F0" />
+    <polygon points="366,420 368,446 358,424" fill="#E2E8F0" />
+  </g>
+  <g id="tchalla-head" data-part="head">
+    <rect x="242" y="152" width="36" height="34" rx="10" fill="#18181B" />
+    <polygon points="222,86 226,52 248,74" fill="#18181B" />
+    <polygon points="298,86 294,52 272,74" fill="#18181B" />
+    <ellipse cx="260" cy="116" rx="40" ry="48" fill="#18181B" />
+    <polygon points="230,112 252,118 248,126 232,122" fill="#E2E8F0" />
+    <polygon points="290,112 268,118 272,126 288,122" fill="#E2E8F0" />
+    <path d="M242,84 L260,96 L278,84" fill="none" stroke="#64748B" stroke-width="3" />
+  </g>
+</svg>

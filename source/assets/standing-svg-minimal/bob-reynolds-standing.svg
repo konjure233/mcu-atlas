@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+<g id="bob-reynolds-fx" data-part="prop">
+    <!-- Radiant golden solar aura -->
+    <circle cx="260" cy="280" r="142" fill="#FACC15" fill-opacity="0.14"/>
+    <circle cx="260" cy="280" r="102" fill="#FEF08A" fill-opacity="0.18"/>
+  </g>
+  <g id="bob-reynolds-cape" data-part="cape">
+    <polygon points="178,184 342,184 390,626 130,626" fill="#1E3A8A"/>
+    <polygon points="178,184 240,184 192,626 130,626" fill="#1D4ED8"/>
+    <polygon points="280,184 342,184 390,626 328,626" fill="#172554"/>
+  </g>
+  <g id="bob-reynolds-legs" data-part="legs">
+    <polygon points="218,396 254,396 246,538 210,538" fill="#EAB308"/>
+    <polygon points="210,538 246,538 242,654 202,654" fill="#1E3A8A"/>
+    <path d="M192,654 L244,654 L246,682 L182,682 C182,668 186,658 192,654 Z" fill="#172554"/>
+    <polygon points="266,396 302,396 310,538 274,538" fill="#CA8A04"/>
+    <polygon points="274,538 310,538 318,654 278,654" fill="#1D4ED8"/>
+    <path d="M276,654 L328,654 C334,658 338,668 338,682 L274,682 Z" fill="#172554"/>
+  </g>
+  <g id="bob-reynolds-torso" data-part="torso">
+    <polygon points="184,184 336,184 316,398 204,398" fill="#EAB308"/>
+    <polygon points="184,184 260,184 260,398 204,398" fill="#CA8A04"/>
+    <!-- Navy collar & iconic S belt buckle -->
+    <polygon points="220,184 300,184 260,218" fill="#1E3A8A"/>
+    <rect x="204" y="344" width="112" height="24" rx="4" fill="#1E3A8A"/>
+    <circle cx="260" cy="356" r="18" fill="#FACC15" stroke="#1E3A8A" stroke-width="4"/>
+  </g>
+  <g id="bob-reynolds-left-arm" data-part="arm-l">
+    <polygon points="184,192 208,214 176,326 148,318" fill="#CA8A04"/>
+    <polygon points="148,318 176,326 168,412 140,406" fill="#1E3A8A"/>
+    <circle cx="152" cy="420" r="14" fill="#172554"/>
+  </g>
+  <g id="bob-reynolds-right-arm" data-part="arm-r">
+    <polygon points="336,192 312,214 344,326 372,318" fill="#EAB308"/>
+    <polygon points="344,326 372,318 380,406 352,412" fill="#1D4ED8"/>
+    <circle cx="368" cy="420" r="14" fill="#172554"/>
+  </g>
+  <g id="bob-reynolds-head" data-part="head">
+    <path d="M214,98 C212,56 308,56 306,98 L312,162 L208,162 Z" fill="#FACC15"/>
+    <rect x="244" y="152" width="32" height="34" rx="10" fill="#E3B9A1"/>
+    <path d="M224,98 C224,70 296,70 296,98 L292,144 C290,160 276,170 260,170 C244,170 230,160 228,144 Z" fill="#F2C9B2"/>
+    <circle cx="245" cy="122" r="4" fill="#FEF08A"/>
+    <circle cx="275" cy="122" r="4" fill="#FEF08A"/>
+  </g>
+</svg>

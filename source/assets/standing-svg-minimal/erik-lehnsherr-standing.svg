@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+<g id="erik-lehnsherr-cape" data-part="cape">
+    <!-- Iconic flowing royal purple cape -->
+    <polygon points="172,184 348,184 402,626 118,626" fill="#581C87"/>
+    <polygon points="172,184 240,184 190,626 118,626" fill="#6B21A8"/>
+    <polygon points="280,184 348,184 402,626 330,626" fill="#3B0764"/>
+  </g>
+  <g id="erik-lehnsherr-legs" data-part="legs">
+    <polygon points="216,396 254,396 246,536 208,536" fill="#991B1B"/>
+    <polygon points="208,536 246,536 242,654 202,654" fill="#581C87"/>
+    <path d="M192,654 L244,654 L246,682 L182,682 C182,668 186,658 192,654 Z" fill="#3B0764"/>
+    <polygon points="266,396 304,396 312,536 274,536" fill="#7F1D1D"/>
+    <polygon points="274,536 312,536 318,654 278,654" fill="#6B21A8"/>
+    <path d="M276,654 L328,654 C334,658 338,668 338,682 L274,682 Z" fill="#3B0764"/>
+  </g>
+  <g id="erik-lehnsherr-torso" data-part="torso">
+    <polygon points="184,184 336,184 316,398 204,398" fill="#991B1B"/>
+    <polygon points="184,184 260,184 260,398 204,398" fill="#B91C1C"/>
+    <!-- Purple shoulder armor & belt -->
+    <polygon points="176,184 344,184 328,224 192,224" fill="#6B21A8"/>
+    <rect x="204" y="346" width="112" height="22" rx="4" fill="#581C87"/>
+  </g>
+  <g id="erik-lehnsherr-left-arm" data-part="arm-l">
+    <polygon points="184,192 208,214 170,310 144,298" fill="#991B1B"/>
+    <polygon points="144,298 170,310 132,344 114,328" fill="#6B21A8"/>
+    <circle cx="118" cy="336" r="14" fill="#581C87"/>
+  </g>
+  <g id="erik-lehnsherr-right-arm" data-part="arm-r">
+    <polygon points="336,192 312,214 350,310 376,298" fill="#991B1B"/>
+    <polygon points="350,310 376,298 406,328 388,344" fill="#6B21A8"/>
+    <circle cx="402" cy="336" r="14" fill="#581C87"/>
+  </g>
+  <g id="erik-lehnsherr-head" data-part="head">
+    <rect x="244" y="152" width="32" height="34" rx="10" fill="#D9A78A"/>
+    <ellipse cx="260" cy="118" rx="34" ry="44" fill="#E8BEA2"/>
+    <!-- Iconic Magneto domed helmet -->
+    <path d="M216,120 C214,52 306,52 304,120 L296,158 L278,152 L282,114 L260,104 L238,114 L242,152 L224,158 Z" fill="#991B1B"/>
+    <path d="M226,96 L260,72 L294,96 L284,104 L260,88 L236,104 Z" fill="#6B21A8"/>
+    <circle cx="246" cy="122" r="3.5" fill="#18181B"/>
+    <circle cx="274" cy="122" r="3.5" fill="#18181B"/>
+  </g>
+  <g id="erik-lehnsherr-fx" data-part="prop">
+    <!-- Floating magnetic field arcs -->
+    <circle cx="104" cy="336" r="24" fill="none" stroke="#C084FC" stroke-width="3.5" stroke-dasharray="10 6"/>
+    <circle cx="416" cy="336" r="24" fill="none" stroke="#C084FC" stroke-width="3.5" stroke-dasharray="10 6"/>
+  </g>
+</svg>

@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="thor-cape" data-part="cape">
+    <polygon points="172,188 348,188 396,658 124,658" fill="#991B1B" />
+    <polygon points="172,188 260,188 260,658 124,658" fill="#7F1D1D" />
+  </g>
+  <g id="thor-legs" data-part="legs">
+    <polygon points="212,398 252,398 248,546 206,546" fill="#1F2937" />
+    <polygon points="268,398 308,398 314,546 272,546" fill="#273244" />
+    <polygon points="204,546 248,546 244,656 198,656" fill="#111827" />
+    <path d="M188,656 L246,656 L246,682 L180,682 C180,668 184,660 188,656 Z" fill="#0F172A" />
+    <polygon points="272,546 316,546 322,656 276,656" fill="#1F2937" />
+    <path d="M274,656 L332,656 C336,660 340,668 340,682 L274,682 Z" fill="#111827" />
+  </g>
+  <g id="thor-torso" data-part="torso">
+    <polygon points="178,184 342,184 318,400 202,400" fill="#1F2937" />
+    <polygon points="178,184 260,184 260,400 202,400" fill="#161E2B" />
+    <circle cx="222" cy="222" r="14" fill="#9CA3AF" />
+    <circle cx="298" cy="222" r="14" fill="#CBD5E1" />
+    <circle cx="228" cy="272" r="12" fill="#9CA3AF" />
+    <circle cx="292" cy="272" r="12" fill="#CBD5E1" />
+    <circle cx="234" cy="320" r="11" fill="#9CA3AF" />
+    <circle cx="286" cy="320" r="11" fill="#CBD5E1" />
+    <rect x="202" y="362" width="116" height="22" rx="4" fill="#374151" />
+    <rect x="246" y="360" width="28" height="26" rx="4" fill="#9CA3AF" />
+  </g>
+  <g id="thor-left-arm" data-part="arm-l">
+    <path d="M180,192 L148,202 L138,308 L174,308 Z" fill="#161E2B" />
+    <path d="M138,308 L174,308 L166,396 L134,392 Z" fill="#374151" />
+    <circle cx="150" cy="408" r="16" fill="#E3B391" />
+  </g>
+  <g id="thor-right-arm" data-part="arm-r">
+    <path d="M340,192 L372,202 L386,306 L348,308 Z" fill="#1F2937" />
+    <path d="M348,308 L386,306 L392,386 L358,392 Z" fill="#4B5563" />
+    <circle cx="374" cy="404" r="16" fill="#F1C7A8" />
+    <polygon points="364,254 382,254 388,526 370,526" fill="#6B4423" />
+    <path d="M378,242 L444,218 C452,248 450,282 438,306 L376,288 Z" fill="#CBD5E1" />
+    <path d="M418,228 L444,218 C452,248 450,282 438,306 L414,299 Z" fill="#E2E8F0" />
+    <polygon points="334,244 374,244 374,284 334,284" fill="#64748B" />
+    <rect x="366" y="240" width="14" height="48" rx="3" fill="#475569" />
+  </g>
+  <g id="thor-head" data-part="head">
+    <rect x="242" y="150" width="36" height="34" rx="8" fill="#E3B391" />
+    <path d="M222,100 C222,64 298,64 298,100 L294,148 C290,164 276,172 260,172 C244,172 230,164 226,148 Z" fill="#F1C7A8" />
+    <path d="M218,102 C218,58 298,54 302,102 L288,88 L260,86 L232,90 Z" fill="#C69C4B" />
+    <path d="M226,138 L244,148 L276,148 L294,138 L290,160 C282,174 238,174 230,160 Z" fill="#B58938" />
+    <rect x="242" y="116" width="10" height="5" rx="2" fill="#1E293B" />
+    <rect x="268" y="116" width="10" height="5" rx="2" fill="#1E293B" />
+  </g>
+</svg>

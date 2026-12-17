@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+<g id="bruce-banner-legs" data-part="legs">
+    <!-- Massive green calves & feet -->
+    <polygon points="172,498 242,498 234,648 160,648" fill="#4E8A3A"/>
+    <polygon points="172,498 206,498 198,648 160,648" fill="#3D702C"/>
+    <path d="M148,648 L236,648 L238,682 L134,682 C134,664 140,654 148,648 Z" fill="#3D702C"/>
+    <polygon points="278,498 348,498 360,648 286,648" fill="#5A9C44"/>
+    <polygon points="314,498 348,498 360,648 322,648" fill="#467E33"/>
+    <path d="M284,648 L372,648 C380,654 386,664 386,682 L282,682 Z" fill="#4E8A3A"/>
+    <!-- Purple torn pants -->
+    <polygon points="164,376 356,376 364,524 334,510 310,528 276,512 260,446 244,512 210,528 186,510 156,524" fill="#5B3A70"/>
+    <polygon points="164,376 260,376 260,446 244,512 210,528 186,510 156,524" fill="#482C59"/>
+  </g>
+  <g id="bruce-banner-torso" data-part="torso">
+    <!-- Broad traps & chest -->
+    <polygon points="134,174 214,132 306,132 386,174 358,382 162,382" fill="#5A9C44"/>
+    <polygon points="134,174 214,132 260,132 260,382 162,382" fill="#4B8537"/>
+    <!-- Pecs & abs flat planes -->
+    <polygon points="166,204 252,212 248,274 176,268" fill="#68AD51"/>
+    <polygon points="354,204 268,212 272,274 344,268" fill="#73BA5B"/>
+    <rect x="202" y="286" width="50" height="32" rx="6" fill="#467E33"/>
+    <rect x="268" y="286" width="50" height="32" rx="6" fill="#52913E"/>
+    <rect x="208" y="328" width="44" height="30" rx="6" fill="#467E33"/>
+    <rect x="268" y="328" width="44" height="30" rx="6" fill="#52913E"/>
+  </g>
+  <g id="bruce-banner-left-arm" data-part="arm-l">
+    <ellipse cx="136" cy="216" rx="44" ry="42" fill="#4B8537"/>
+    <polygon points="94,232 162,238 148,364 82,356" fill="#4E8A3A"/>
+    <polygon points="82,356 148,364 136,466 76,456" fill="#3D702C"/>
+    <rect x="74" y="450" width="64" height="58" rx="18" fill="#4B8537"/>
+  </g>
+  <g id="bruce-banner-right-arm" data-part="arm-r">
+    <ellipse cx="384" cy="216" rx="44" ry="42" fill="#5A9C44"/>
+    <polygon points="358,238 426,232 438,356 372,364" fill="#68AD51"/>
+    <polygon points="372,364 438,356 444,456 384,466" fill="#4E8A3A"/>
+    <rect x="382" y="450" width="64" height="58" rx="18" fill="#5A9C44"/>
+  </g>
+  <g id="bruce-banner-head" data-part="head">
+    <path d="M214,96 C214,56 306,56 306,96 L302,150 C298,170 282,178 260,178 C238,178 222,170 218,150 Z" fill="#5A9C44"/>
+    <path d="M214,96 C214,56 260,56 260,56 L260,178 C238,178 222,170 218,150 Z" fill="#4B8537"/>
+    <!-- Dark hair -->
+    <path d="M208,98 C206,54 252,44 274,48 C302,52 314,70 310,100 L294,88 L272,96 L248,88 L224,96 Z" fill="#1F2937"/>
+    <!-- Heavy brow & mouth -->
+    <polygon points="228,112 256,118 256,124 228,120" fill="#2A4F1E"/>
+    <polygon points="292,112 264,118 264,124 292,120" fill="#2A4F1E"/>
+    <rect x="238" y="148" width="44" height="10" rx="4" fill="#2A4F1E"/>
+    <rect x="244" y="150" width="32" height="5" rx="2" fill="#E5E7EB"/>
+  </g>
+</svg>

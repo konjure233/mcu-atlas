@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="vulture-legs" data-part="legs">
+    <polygon points="218,398 254,398 248,546 212,546" fill="#3F3F46" />
+    <polygon points="212,546 248,546 244,658 206,658" fill="#18181B" />
+    <path d="M192,658 L246,658 L248,682 L184,682 Z" fill="#64748B" />
+    <polygon points="266,398 302,398 308,546 272,546" fill="#3F3F46" />
+    <polygon points="272,546 308,546 314,658 276,658" fill="#18181B" />
+    <path d="M274,658 L328,658 L336,682 L272,682 Z" fill="#64748B" />
+  </g>
+  <g id="vulture-wings" data-part="wings">
+    <polygon points="204,228 42,166 56,238 188,284" fill="#334155" />
+    <polygon points="188,284 72,262 92,318 196,326" fill="#475569" />
+    <polygon points="316,228 478,166 464,238 332,284" fill="#334155" />
+    <polygon points="332,284 448,262 428,318 324,326" fill="#475569" />
+    <circle cx="116" cy="222" r="14" fill="#22C55E" opacity="0.8" />
+    <circle cx="404" cy="222" r="14" fill="#22C55E" opacity="0.8" />
+  </g>
+  <g id="vulture-torso" data-part="torso">
+    <polygon points="190,188 330,188 314,400 206,400" fill="#365314" />
+    <path d="M196,184 Q260,218 324,184 L318,214 Q260,240 202,214 Z" fill="#D6D3D1" />
+    <rect x="206" y="348" width="108" height="18" rx="4" fill="#1E293B" />
+  </g>
+  <g id="vulture-left-arm" data-part="arm-l">
+    <polygon points="190,196 210,218 174,320 148,312" fill="#365314" />
+    <polygon points="148,312 174,320 162,400 138,394" fill="#1E293B" />
+    <circle cx="148" cy="408" r="12" fill="#475569" />
+  </g>
+  <g id="vulture-right-arm" data-part="arm-r">
+    <polygon points="330,196 310,218 346,320 372,312" fill="#365314" />
+    <polygon points="346,320 372,312 382,394 358,400" fill="#1E293B" />
+    <circle cx="372" cy="408" r="12" fill="#475569" />
+  </g>
+  <g id="vulture-head" data-part="head">
+    <rect x="246" y="156" width="28" height="32" rx="10" fill="#1E293B" />
+    <path d="M222,102 C222,70 298,70 298,102 L294,148 C292,164 276,174 260,174 C244,174 228,164 226,148 Z" fill="#334155" />
+    <polygon points="234,114 256,120 236,128" fill="#4ADE80" />
+    <polygon points="286,114 264,120 284,128" fill="#4ADE80" />
+    <rect x="246" y="142" width="28" height="16" rx="4" fill="#0F172A" />
+  </g>
+</svg>

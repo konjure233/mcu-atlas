@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="clint-barton-legs" data-part="legs">
+    <polygon points="218,396 254,396 246,536 210,536" fill="#18181B" />
+    <polygon points="210,536 246,536 242,654 202,654" fill="#27272A" />
+    <path d="M192,654 L244,654 L246,682 L182,682 C182,668 186,658 192,654 Z" fill="#18181B" />
+    <polygon points="266,396 302,396 310,536 274,536" fill="#27272A" />
+    <polygon points="274,536 310,536 318,654 278,654" fill="#18181B" />
+    <path d="M276,654 L328,654 C334,658 338,668 338,682 L274,682 Z" fill="#18181B" />
+  </g>
+  <g id="clint-barton-back" data-part="back">
+    <polygon points="292,162 324,154 304,316 278,312" fill="#27272A" />
+    <polygon points="298,136 306,162 300,164 292,138" fill="#A855F7" />
+    <polygon points="310,132 316,158 310,160 304,134" fill="#C084FC" />
+    <polygon points="322,138 324,162 318,164 316,140" fill="#A855F7" />
+  </g>
+  <g id="clint-barton-torso" data-part="torso">
+    <polygon points="186,184 334,184 314,398 206,398" fill="#18181B" />
+    <polygon points="196,192 260,192 260,360 208,360" fill="#27272A" />
+    <polygon points="196,204 260,248 324,204 320,236 260,280 200,236" fill="#7E22CE" />
+    <polygon points="216,248 260,278 304,248 300,266 260,294 220,266" fill="#9333EA" />
+    <rect x="204" y="352" width="112" height="18" rx="4" fill="#3F3F46" />
+    <rect x="248" y="349" width="24" height="24" rx="4" fill="#A855F7" />
+  </g>
+  <g id="clint-barton-left-arm" data-part="arm-l">
+    <polygon points="186,192 208,210 166,310 138,300" fill="#27272A" />
+    <polygon points="166,310 138,300 112,334 134,348" fill="#7E22CE" />
+    <circle cx="122" cy="336" r="14" fill="#E5B89B" />
+    <path d="M126,136 C86,210 82,276 112,334 C86,390 92,452 132,516" fill="none" stroke="#18181B" stroke-width="11" stroke-linecap="round" />
+    <path d="M124,144 C94,212 90,274 114,332 C94,388 98,448 130,508" fill="none" stroke="#7E22CE" stroke-width="4" stroke-linecap="round" />
+    <line x1="126" y1="136" x2="132" y2="516" stroke="#D4D4D8" stroke-width="2.5" />
+    <line x1="88" y1="332" x2="210" y2="332" stroke="#E4E4E7" stroke-width="4" stroke-linecap="round" />
+    <polygon points="74,332 94,324 94,340" fill="#A855F7" />
+  </g>
+  <g id="clint-barton-right-arm" data-part="arm-r">
+    <polygon points="334,192 312,212 344,308 368,298" fill="#18181B" />
+    <polygon points="344,308 368,298 354,370 330,364" fill="#27272A" />
+    <circle cx="342" cy="374" r="14" fill="#E5B89B" />
+  </g>
+  <g id="clint-barton-head" data-part="head">
+    <rect x="244" y="152" width="32" height="36" rx="10" fill="#D9A78A" />
+    <path d="M222,102 C222,68 298,68 298,102 L294,142 C292,162 278,172 260,172 C242,172 228,162 226,142 Z" fill="#E5B89B" />
+    <path d="M220,104 C218,66 244,50 274,54 C298,58 306,80 300,106 L292,90 C276,78 244,78 228,94 Z" fill="#573B26" />
+    <rect x="237" y="114" width="14" height="4" rx="2" fill="#3F2A1A" />
+    <rect x="269" y="114" width="14" height="4" rx="2" fill="#3F2A1A" />
+    <circle cx="244" cy="124" r="3.5" fill="#18181B" />
+    <circle cx="276" cy="124" r="3.5" fill="#18181B" />
+    <path d="M248,148 Q260,154 272,148" fill="none" stroke="#8C5A3C" stroke-width="3" stroke-linecap="round" />
+  </g>
+</svg>

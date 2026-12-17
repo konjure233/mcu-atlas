@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="720" viewBox="0 0 520 720">
+  <g id="monica-rambeau-legs" data-part="legs">
+    <polygon points="222,398 254,398 248,546 214,546" fill="#18181B" />
+    <polygon points="214,546 248,546 244,658 206,658" fill="#F8FAFC" />
+    <path d="M196,658 L246,658 L248,682 L188,682 Z" fill="#0F172A" />
+    <polygon points="266,398 298,398 306,546 272,546" fill="#18181B" />
+    <polygon points="272,546 306,546 314,658 276,658" fill="#F8FAFC" />
+    <path d="M274,658 L324,658 L332,682 L272,682 Z" fill="#0F172A" />
+  </g>
+  <g id="monica-rambeau-torso" data-part="torso">
+    <polygon points="196,188 324,188 308,400 212,400" fill="#F8FAFC" />
+    <polygon points="214,230 306,230 296,348 224,348" fill="#18181B" />
+    <polygon points="234,200 286,200 260,264" fill="#F8FAFC" />
+    <rect x="212" y="348" width="96" height="16" rx="4" fill="#38BDF8" />
+  </g>
+  <g id="monica-rambeau-left-arm" data-part="arm-l">
+    <polygon points="196,194 214,216 176,320 150,312" fill="#F8FAFC" />
+    <polygon points="150,312 176,320 164,400 140,394" fill="#18181B" />
+    <circle cx="150" cy="408" r="13" fill="#38BDF8" />
+    <circle cx="150" cy="408" r="24" fill="#38BDF8" opacity="0.35" />
+  </g>
+  <g id="monica-rambeau-right-arm" data-part="arm-r">
+    <polygon points="324,194 306,216 344,320 370,312" fill="#F8FAFC" />
+    <polygon points="344,320 370,312 380,394 356,400" fill="#18181B" />
+    <circle cx="370" cy="408" r="13" fill="#38BDF8" />
+    <circle cx="370" cy="408" r="24" fill="#38BDF8" opacity="0.35" />
+  </g>
+  <g id="monica-rambeau-head" data-part="head">
+    <circle cx="260" cy="100" r="52" fill="#1C1917" />
+    <rect x="246" y="156" width="28" height="34" rx="10" fill="#78350F" />
+    <path d="M226,104 C226,76 294,76 294,104 L290,146 C288,162 276,172 260,172 C244,172 232,162 230,146 Z" fill="#78350F" />
+    <circle cx="245" cy="122" r="4" fill="#38BDF8" />
+    <circle cx="275" cy="122" r="4" fill="#38BDF8" />
+  </g>
+</svg>
